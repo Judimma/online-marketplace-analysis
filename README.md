@@ -110,7 +110,7 @@ The project follows a structured analytical workflow:
 ![Customer Retention](screenshots/Screenshot%202026-12-03%20141927.png)
 
 ### Delivery Performance
-
+![Delivery Performance](screenshots/Screenshot%202026-12-03%20141849.png)
 
 ## 9. Repository Structure
 
