@@ -103,13 +103,14 @@ The project follows a structured analytical workflow:
 
 ## 8. Dashboard Preview
 
-The Power BI dashboard contains three analytical pages:
+### Overview
+![Marketplace Overview](Screenshot2026-12-03142005.png)
 
-- Overview — marketplace performance.
-- Retention — repeat purchasing and customer retention.
-- Delivery — delivery performance and operational challenges.
+### Customer Retention
+![Customer Retention](Screenshot2026-12-03141927.png)
 
-See the dashboard screenshots in the `screenshots/` folder.
+### Delivery Performance
+![Delivery Performance](Screenshot2026-12-03141849.png)
 
 ## 9. Repository Structure
 
