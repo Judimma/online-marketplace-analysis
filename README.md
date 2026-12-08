@@ -104,7 +104,7 @@ The project follows a structured analytical workflow:
 ## 8. Dashboard Preview
 
 ### Overview
-
+![Market Overview](screenshots/Screenshot%202026-12-03%20142005.png)
 
 ### Customer Retention
 
