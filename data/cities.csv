@@ -1,0 +1,11 @@
+city,country_code,country,currency_code,city_tier,latitude,longitude
+Nairobi,KE,Kenya,KES,Primary,-1.2921,36.8219
+Mombasa,KE,Kenya,KES,Secondary,-4.0435,39.6682
+Kisumu,KE,Kenya,KES,Secondary,-0.0917,34.768
+Nakuru,KE,Kenya,KES,Secondary,-0.3031,36.08
+Kampala,UG,Uganda,UGX,Primary,0.3476,32.5825
+Jinja,UG,Uganda,UGX,Secondary,0.4244,33.2041
+Dar es Salaam,TZ,Tanzania,TZS,Primary,-6.7924,39.2083
+Arusha,TZ,Tanzania,TZS,Secondary,-3.3869,36.683
+Mwanza,TZ,Tanzania,TZS,Secondary,-2.5164,32.9175
+Kigali,RW,Rwanda,RWF,Primary,-1.9441,30.0619

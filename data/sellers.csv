@@ -1,0 +1,401 @@
+seller_id,seller_name,city,country_code,seller_tier,joined_date
+S0001,Lakeside Styles 1,Nairobi,KE,New,2024-04-18
+S0002,Victoria Styles 2,Nakuru,KE,New,2025-08-12
+S0003,Zanzibar Mobile Hub 3,Kampala,UG,Standard,2022-02-06
+S0004,Pearl Beauty 4,Kigali,RW,Standard,2023-12-05
+S0005,Victoria Beauty 5,Kigali,RW,New,2024-10-05
+S0006,Twiga Home Store 6,Mwanza,TZ,New,2024-02-04
+S0007,Swahili Pantry 7,Dar es Salaam,TZ,Standard,2022-04-28
+S0008,Lakeside Pantry 8,Kampala,UG,Standard,2023-02-08
+S0009,Safari Styles 9,Nairobi,KE,Standard,2023-10-07
+S0010,Swahili Home Store 10,Nairobi,KE,Standard,2023-08-20
+S0011,Victoria Mobile Hub 11,Dar es Salaam,TZ,Standard,2023-01-30
+S0012,Pearl Mobile Hub 12,Nairobi,KE,Standard,2023-09-06
+S0013,Simba Home Store 13,Mombasa,KE,Standard,2022-06-27
+S0014,Jambo Styles 14,Kampala,UG,Standard,2022-08-25
+S0015,Rift Home Store 15,Kigali,RW,Gold,2021-11-27
+S0016,Lakeside Home Store 16,Kigali,RW,Standard,2023-10-24
+S0017,Jambo Gadgets 17,Arusha,TZ,Standard,2023-06-03
+S0018,Lakeside Gadgets 18,Nairobi,KE,New,2025-03-19
+S0019,Acacia Styles 19,Mombasa,KE,Standard,2021-10-12
+S0020,Tembo Mobile Hub 20,Kigali,RW,Gold,2022-05-24
+S0021,Tembo Home Store 21,Nairobi,KE,Standard,2022-11-25
+S0022,Twiga Styles 22,Mombasa,KE,Standard,2023-01-14
+S0023,Safari Pantry 23,Kisumu,KE,New,2025-08-13
+S0024,Kilimanjaro Styles 24,Nairobi,KE,New,2025-06-05
+S0025,Pearl Styles 25,Mwanza,TZ,New,2025-04-23
+S0026,Pearl Pantry 26,Nairobi,KE,New,2023-09-18
+S0027,Simba Beauty 27,Nakuru,KE,New,2023-11-16
+S0028,Swahili Pantry 28,Kampala,UG,Standard,2021-12-13
+S0029,Kilimanjaro Gadgets 29,Kampala,UG,Standard,2023-03-25
+S0030,Savanna Mobile Hub 30,Nairobi,KE,Gold,2021-08-11
+S0031,Lakeside Gadgets 31,Mombasa,KE,Standard,2022-08-20
+S0032,Pearl Home Store 32,Nairobi,KE,New,2024-04-16
+S0033,Victoria Pantry 33,Kampala,UG,Standard,2023-11-16
+S0034,Mt Kenya Styles 34,Kampala,UG,Standard,2023-10-22
+S0035,Kivu Beauty 35,Nairobi,KE,New,2025-01-14
+S0036,Victoria Styles 36,Kigali,RW,Standard,2022-07-16
+S0037,Kivu Styles 37,Dar es Salaam,TZ,Standard,2022-12-04
+S0038,Savanna Styles 38,Dar es Salaam,TZ,Standard,2022-10-01
+S0039,Savanna Styles 39,Nairobi,KE,Standard,2022-02-17
+S0040,Twiga Gadgets 40,Nairobi,KE,Gold,2022-02-11
+S0041,Simba Mobile Hub 41,Kisumu,KE,Gold,2022-01-22
+S0042,Tembo Gadgets 42,Arusha,TZ,Gold,2023-07-26
+S0043,Rift Beauty 43,Dar es Salaam,TZ,New,2024-01-10
+S0044,Swahili Mobile Hub 44,Nakuru,KE,Standard,2023-04-20
+S0045,Jambo Gadgets 45,Dar es Salaam,TZ,Standard,2023-08-30
+S0046,Jambo Gadgets 46,Dar es Salaam,TZ,Standard,2022-07-11
+S0047,Jambo Home Store 47,Kampala,UG,Standard,2021-08-05
+S0048,Tembo Styles 48,Dar es Salaam,TZ,Standard,2023-08-24
+S0049,Jambo Pantry 49,Mwanza,TZ,New,2023-10-16
+S0050,Tembo Mobile Hub 50,Nairobi,KE,Standard,2022-05-15
+S0051,Kivu Styles 51,Dar es Salaam,TZ,Gold,2022-11-30
+S0052,Twiga Styles 52,Mombasa,KE,Gold,2023-08-30
+S0053,Tembo Home Store 53,Kampala,UG,Standard,2023-03-20
+S0054,Savanna Beauty 54,Kampala,UG,New,2025-01-22
+S0055,Pearl Mobile Hub 55,Nairobi,KE,Standard,2022-10-23
+S0056,Safari Mobile Hub 56,Mombasa,KE,Gold,2022-03-11
+S0057,Baobab Mobile Hub 57,Dar es Salaam,TZ,New,2024-02-14
+S0058,Acacia Beauty 58,Nairobi,KE,New,2024-06-13
+S0059,Savanna Beauty 59,Mombasa,KE,Standard,2021-09-10
+S0060,Pearl Gadgets 60,Kigali,RW,Standard,2022-05-19
+S0061,Lakeside Styles 61,Dar es Salaam,TZ,Gold,2023-11-27
+S0062,Twiga Mobile Hub 62,Kampala,UG,Standard,2021-09-10
+S0063,Twiga Mobile Hub 63,Nairobi,KE,Standard,2022-12-25
+S0064,Safari Mobile Hub 64,Nairobi,KE,Standard,2023-11-09
+S0065,Swahili Pantry 65,Nairobi,KE,Standard,2023-04-09
+S0066,Tembo Home Store 66,Nairobi,KE,Standard,2022-05-17
+S0067,Zanzibar Pantry 67,Dar es Salaam,TZ,New,2024-01-20
+S0068,Umoja Gadgets 68,Nakuru,KE,Standard,2022-08-26
+S0069,Kivu Gadgets 69,Mombasa,KE,Gold,2023-12-19
+S0070,Umoja Gadgets 70,Nairobi,KE,Standard,2022-09-11
+S0071,Mt Kenya Styles 71,Nairobi,KE,Standard,2021-11-24
+S0072,Acacia Gadgets 72,Nairobi,KE,Gold,2023-07-26
+S0073,Kilimanjaro Mobile Hub 73,Mombasa,KE,New,2025-07-08
+S0074,Pearl Beauty 74,Arusha,TZ,New,2024-11-22
+S0075,Simba Home Store 75,Nairobi,KE,Standard,2022-08-05
+S0076,Zanzibar Pantry 76,Dar es Salaam,TZ,Standard,2021-12-23
+S0077,Baobab Home Store 77,Arusha,TZ,New,2024-07-25
+S0078,Swahili Gadgets 78,Kampala,UG,Gold,2021-11-30
+S0079,Baobab Pantry 79,Kampala,UG,Standard,2021-08-27
+S0080,Kivu Gadgets 80,Kigali,RW,Standard,2022-10-21
+S0081,Mt Kenya Mobile Hub 81,Kampala,UG,New,2023-09-05
+S0082,Jambo Mobile Hub 82,Kampala,UG,Standard,2023-08-04
+S0083,Mt Kenya Mobile Hub 83,Nakuru,KE,New,2025-04-27
+S0084,Acacia Styles 84,Nairobi,KE,Standard,2021-07-15
+S0085,Zanzibar Mobile Hub 85,Dar es Salaam,TZ,Standard,2021-07-23
+S0086,Twiga Styles 86,Nakuru,KE,Standard,2022-09-30
+S0087,Savanna Gadgets 87,Dar es Salaam,TZ,Standard,2023-08-24
+S0088,Twiga Styles 88,Kisumu,KE,Standard,2023-06-30
+S0089,Zanzibar Gadgets 89,Nairobi,KE,Gold,2023-06-29
+S0090,Jambo Beauty 90,Kampala,UG,New,2025-04-01
+S0091,Pearl Home Store 91,Nairobi,KE,Standard,2022-01-17
+S0092,Mt Kenya Home Store 92,Nairobi,KE,New,2023-12-13
+S0093,Savanna Pantry 93,Nairobi,KE,Standard,2022-02-21
+S0094,Zanzibar Home Store 94,Nairobi,KE,Standard,2022-07-24
+S0095,Zanzibar Beauty 95,Nairobi,KE,New,2025-08-14
+S0096,Safari Gadgets 96,Nairobi,KE,Standard,2023-06-09
+S0097,Lakeside Gadgets 97,Jinja,UG,Standard,2023-12-09
+S0098,Acacia Styles 98,Nakuru,KE,New,2025-08-12
+S0099,Zanzibar Mobile Hub 99,Nairobi,KE,Standard,2022-02-28
+S0100,Pearl Styles 100,Dar es Salaam,TZ,Standard,2022-07-12
+S0101,Victoria Gadgets 101,Kampala,UG,New,2024-08-27
+S0102,Rift Mobile Hub 102,Kigali,RW,New,2024-04-29
+S0103,Pearl Mobile Hub 103,Kigali,RW,Gold,2023-11-26
+S0104,Jambo Home Store 104,Nakuru,KE,Standard,2023-04-12
+S0105,Swahili Home Store 105,Arusha,TZ,Standard,2022-11-05
+S0106,Tembo Mobile Hub 106,Dar es Salaam,TZ,New,2024-05-15
+S0107,Baobab Mobile Hub 107,Nakuru,KE,Gold,2023-01-11
+S0108,Savanna Styles 108,Dar es Salaam,TZ,Standard,2023-07-19
+S0109,Safari Gadgets 109,Nairobi,KE,Standard,2021-08-18
+S0110,Pearl Beauty 110,Nairobi,KE,Gold,2022-03-26
+S0111,Baobab Home Store 111,Nairobi,KE,Gold,2022-01-01
+S0112,Pearl Home Store 112,Arusha,TZ,Standard,2023-12-12
+S0113,Mt Kenya Pantry 113,Kisumu,KE,New,2024-08-07
+S0114,Jambo Styles 114,Kigali,RW,New,2025-02-02
+S0115,Kilimanjaro Mobile Hub 115,Kampala,UG,Gold,2021-10-25
+S0116,Savanna Home Store 116,Dar es Salaam,TZ,New,2024-09-27
+S0117,Zanzibar Styles 117,Mwanza,TZ,Gold,2021-12-23
+S0118,Kilimanjaro Styles 118,Dar es Salaam,TZ,New,2024-08-20
+S0119,Safari Home Store 119,Mwanza,TZ,Gold,2023-06-21
+S0120,Simba Beauty 120,Dar es Salaam,TZ,Standard,2021-08-15
+S0121,Rift Home Store 121,Kampala,UG,Standard,2023-07-19
+S0122,Victoria Pantry 122,Kampala,UG,Standard,2021-07-23
+S0123,Pearl Mobile Hub 123,Mombasa,KE,New,2025-05-30
+S0124,Victoria Beauty 124,Nairobi,KE,Standard,2022-11-17
+S0125,Twiga Beauty 125,Kigali,RW,Standard,2021-10-17
+S0126,Pearl Gadgets 126,Dar es Salaam,TZ,Standard,2023-04-11
+S0127,Pearl Styles 127,Kigali,RW,Standard,2023-07-22
+S0128,Safari Mobile Hub 128,Dar es Salaam,TZ,New,2024-02-23
+S0129,Swahili Home Store 129,Dar es Salaam,TZ,New,2024-12-21
+S0130,Zanzibar Styles 130,Kigali,RW,Standard,2023-11-18
+S0131,Victoria Styles 131,Dar es Salaam,TZ,Standard,2023-03-21
+S0132,Umoja Styles 132,Arusha,TZ,Gold,2022-02-14
+S0133,Simba Gadgets 133,Kampala,UG,Standard,2023-12-13
+S0134,Acacia Mobile Hub 134,Nakuru,KE,Standard,2023-12-24
+S0135,Simba Styles 135,Nairobi,KE,New,2025-02-07
+S0136,Simba Pantry 136,Dar es Salaam,TZ,Standard,2022-06-03
+S0137,Safari Home Store 137,Kampala,UG,New,2024-10-25
+S0138,Lakeside Home Store 138,Arusha,TZ,Standard,2022-08-21
+S0139,Swahili Gadgets 139,Nairobi,KE,Standard,2022-03-28
+S0140,Tembo Styles 140,Nairobi,KE,New,2024-07-09
+S0141,Lakeside Home Store 141,Dar es Salaam,TZ,Standard,2023-04-18
+S0142,Baobab Mobile Hub 142,Nairobi,KE,Standard,2023-10-21
+S0143,Mt Kenya Mobile Hub 143,Kisumu,KE,Standard,2023-11-19
+S0144,Umoja Mobile Hub 144,Dar es Salaam,TZ,Standard,2021-12-26
+S0145,Acacia Pantry 145,Nairobi,KE,Standard,2022-07-05
+S0146,Savanna Mobile Hub 146,Kisumu,KE,Gold,2022-09-01
+S0147,Acacia Mobile Hub 147,Nakuru,KE,New,2024-10-21
+S0148,Savanna Mobile Hub 148,Nakuru,KE,Gold,2023-06-17
+S0149,Twiga Gadgets 149,Kampala,UG,New,2025-05-25
+S0150,Safari Gadgets 150,Mombasa,KE,Standard,2023-07-04
+S0151,Kilimanjaro Beauty 151,Mombasa,KE,New,2025-08-05
+S0152,Savanna Styles 152,Nairobi,KE,Standard,2023-12-01
+S0153,Twiga Gadgets 153,Nairobi,KE,Standard,2023-06-02
+S0154,Mt Kenya Pantry 154,Kigali,RW,Standard,2022-02-08
+S0155,Kilimanjaro Styles 155,Nairobi,KE,Standard,2023-04-23
+S0156,Jambo Home Store 156,Kampala,UG,New,2024-02-03
+S0157,Lakeside Mobile Hub 157,Nairobi,KE,New,2025-06-25
+S0158,Simba Mobile Hub 158,Kampala,UG,New,2025-05-15
+S0159,Zanzibar Home Store 159,Nairobi,KE,Standard,2022-04-10
+S0160,Acacia Mobile Hub 160,Mombasa,KE,Standard,2021-10-29
+S0161,Twiga Gadgets 161,Kigali,RW,New,2024-08-28
+S0162,Kivu Pantry 162,Kampala,UG,New,2025-08-13
+S0163,Mt Kenya Home Store 163,Nakuru,KE,New,2024-11-03
+S0164,Acacia Mobile Hub 164,Kigali,RW,Standard,2022-02-05
+S0165,Mt Kenya Pantry 165,Nairobi,KE,Standard,2021-08-27
+S0166,Kilimanjaro Mobile Hub 166,Nairobi,KE,Standard,2023-12-05
+S0167,Safari Home Store 167,Dar es Salaam,TZ,New,2024-01-06
+S0168,Kilimanjaro Home Store 168,Kigali,RW,Standard,2021-08-18
+S0169,Jambo Styles 169,Nairobi,KE,Standard,2023-08-01
+S0170,Victoria Home Store 170,Nairobi,KE,Standard,2022-04-27
+S0171,Victoria Styles 171,Nakuru,KE,Standard,2023-06-26
+S0172,Zanzibar Pantry 172,Dar es Salaam,TZ,Standard,2023-01-17
+S0173,Lakeside Home Store 173,Kigali,RW,Standard,2022-06-25
+S0174,Jambo Beauty 174,Mombasa,KE,New,2025-02-15
+S0175,Victoria Mobile Hub 175,Nakuru,KE,Standard,2023-06-08
+S0176,Safari Styles 176,Kampala,UG,Standard,2022-04-29
+S0177,Savanna Pantry 177,Nairobi,KE,Standard,2022-10-25
+S0178,Swahili Mobile Hub 178,Nairobi,KE,Gold,2023-04-07
+S0179,Victoria Home Store 179,Dar es Salaam,TZ,Standard,2022-06-21
+S0180,Baobab Gadgets 180,Kigali,RW,Gold,2022-02-17
+S0181,Kilimanjaro Gadgets 181,Nairobi,KE,New,2024-10-26
+S0182,Tembo Pantry 182,Nairobi,KE,Standard,2022-04-04
+S0183,Simba Mobile Hub 183,Kigali,RW,Gold,2023-01-25
+S0184,Rift Mobile Hub 184,Dar es Salaam,TZ,Gold,2023-02-09
+S0185,Safari Home Store 185,Nairobi,KE,Standard,2023-06-11
+S0186,Tembo Styles 186,Kampala,UG,Standard,2021-09-02
+S0187,Jambo Styles 187,Kampala,UG,Standard,2022-09-20
+S0188,Twiga Home Store 188,Kigali,RW,Standard,2023-06-08
+S0189,Savanna Mobile Hub 189,Nairobi,KE,Standard,2022-11-02
+S0190,Zanzibar Beauty 190,Dar es Salaam,TZ,Standard,2022-05-11
+S0191,Baobab Mobile Hub 191,Mwanza,TZ,Standard,2022-06-28
+S0192,Zanzibar Mobile Hub 192,Nairobi,KE,Standard,2022-05-14
+S0193,Safari Beauty 193,Nairobi,KE,Gold,2023-02-26
+S0194,Umoja Pantry 194,Dar es Salaam,TZ,Gold,2022-12-17
+S0195,Pearl Mobile Hub 195,Nairobi,KE,Standard,2022-03-01
+S0196,Twiga Home Store 196,Dar es Salaam,TZ,Standard,2022-07-26
+S0197,Twiga Mobile Hub 197,Dar es Salaam,TZ,Standard,2022-02-09
+S0198,Savanna Mobile Hub 198,Kampala,UG,Standard,2023-12-11
+S0199,Acacia Mobile Hub 199,Kampala,UG,Standard,2021-11-28
+S0200,Swahili Pantry 200,Kigali,RW,Standard,2022-01-10
+S0201,Lakeside Home Store 201,Kisumu,KE,Standard,2022-05-29
+S0202,Safari Gadgets 202,Nakuru,KE,New,2024-08-28
+S0203,Simba Mobile Hub 203,Nairobi,KE,Standard,2023-08-30
+S0204,Rift Mobile Hub 204,Kigali,RW,New,2024-09-21
+S0205,Rift Mobile Hub 205,Kampala,UG,Standard,2023-03-09
+S0206,Simba Gadgets 206,Dar es Salaam,TZ,Gold,2023-11-03
+S0207,Mt Kenya Mobile Hub 207,Arusha,TZ,Standard,2022-09-08
+S0208,Savanna Gadgets 208,Mombasa,KE,New,2025-05-01
+S0209,Mt Kenya Styles 209,Dar es Salaam,TZ,Standard,2021-09-12
+S0210,Kilimanjaro Mobile Hub 210,Kampala,UG,Standard,2023-10-22
+S0211,Savanna Home Store 211,Nairobi,KE,Gold,2021-08-19
+S0212,Lakeside Styles 212,Mombasa,KE,Standard,2021-08-26
+S0213,Lakeside Styles 213,Nairobi,KE,New,2024-02-18
+S0214,Umoja Home Store 214,Dar es Salaam,TZ,New,2024-12-05
+S0215,Lakeside Styles 215,Jinja,UG,Standard,2021-08-16
+S0216,Victoria Mobile Hub 216,Dar es Salaam,TZ,Standard,2022-08-20
+S0217,Safari Home Store 217,Nairobi,KE,Standard,2023-01-27
+S0218,Baobab Pantry 218,Nairobi,KE,Standard,2021-09-26
+S0219,Victoria Mobile Hub 219,Mwanza,TZ,Standard,2023-09-07
+S0220,Jambo Home Store 220,Nairobi,KE,Gold,2023-09-21
+S0221,Rift Styles 221,Nairobi,KE,New,2024-05-16
+S0222,Lakeside Beauty 222,Dar es Salaam,TZ,Standard,2023-09-01
+S0223,Baobab Home Store 223,Kisumu,KE,Standard,2022-08-10
+S0224,Kilimanjaro Home Store 224,Arusha,TZ,New,2024-08-16
+S0225,Safari Gadgets 225,Nairobi,KE,New,2024-02-04
+S0226,Swahili Mobile Hub 226,Nairobi,KE,New,2024-09-21
+S0227,Pearl Pantry 227,Nairobi,KE,Standard,2023-12-03
+S0228,Umoja Home Store 228,Mwanza,TZ,Gold,2022-09-03
+S0229,Tembo Beauty 229,Jinja,UG,Standard,2023-02-10
+S0230,Swahili Gadgets 230,Arusha,TZ,Standard,2023-06-19
+S0231,Safari Pantry 231,Nairobi,KE,New,2025-02-11
+S0232,Pearl Styles 232,Nairobi,KE,Gold,2022-01-15
+S0233,Savanna Home Store 233,Arusha,TZ,Standard,2023-12-20
+S0234,Kivu Gadgets 234,Nairobi,KE,Standard,2022-05-31
+S0235,Mt Kenya Styles 235,Nairobi,KE,New,2025-05-30
+S0236,Pearl Styles 236,Mombasa,KE,Gold,2023-04-03
+S0237,Kilimanjaro Beauty 237,Nairobi,KE,Standard,2022-03-10
+S0238,Mt Kenya Mobile Hub 238,Nairobi,KE,New,2025-01-26
+S0239,Victoria Pantry 239,Nairobi,KE,Standard,2023-09-18
+S0240,Kilimanjaro Pantry 240,Kigali,RW,Standard,2022-02-18
+S0241,Pearl Styles 241,Nairobi,KE,New,2025-05-17
+S0242,Safari Pantry 242,Kigali,RW,New,2024-04-24
+S0243,Kivu Mobile Hub 243,Kampala,UG,New,2024-08-19
+S0244,Kivu Pantry 244,Nairobi,KE,Standard,2022-03-04
+S0245,Zanzibar Beauty 245,Mwanza,TZ,Standard,2022-05-21
+S0246,Jambo Styles 246,Mwanza,TZ,New,2023-10-16
+S0247,Twiga Styles 247,Dar es Salaam,TZ,Gold,2023-03-15
+S0248,Simba Mobile Hub 248,Mombasa,KE,Standard,2023-10-24
+S0249,Rift Mobile Hub 249,Nairobi,KE,New,2025-02-04
+S0250,Mt Kenya Home Store 250,Dar es Salaam,TZ,Standard,2023-01-14
+S0251,Savanna Pantry 251,Nairobi,KE,New,2025-08-22
+S0252,Tembo Mobile Hub 252,Nairobi,KE,Standard,2021-11-12
+S0253,Zanzibar Pantry 253,Kigali,RW,Standard,2023-12-17
+S0254,Lakeside Styles 254,Nairobi,KE,Standard,2023-09-01
+S0255,Pearl Mobile Hub 255,Jinja,UG,Standard,2023-04-25
+S0256,Baobab Gadgets 256,Mombasa,KE,Gold,2022-01-13
+S0257,Twiga Gadgets 257,Dar es Salaam,TZ,Standard,2022-03-14
+S0258,Acacia Mobile Hub 258,Nairobi,KE,Standard,2022-04-10
+S0259,Safari Mobile Hub 259,Nairobi,KE,Gold,2023-04-16
+S0260,Jambo Gadgets 260,Kigali,RW,Gold,2023-02-28
+S0261,Savanna Beauty 261,Kigali,RW,Standard,2023-09-03
+S0262,Rift Beauty 262,Dar es Salaam,TZ,Standard,2023-03-08
+S0263,Lakeside Pantry 263,Dar es Salaam,TZ,Standard,2023-12-16
+S0264,Swahili Beauty 264,Mwanza,TZ,Standard,2022-10-19
+S0265,Kivu Home Store 265,Kigali,RW,Standard,2023-07-17
+S0266,Umoja Styles 266,Dar es Salaam,TZ,Standard,2023-05-12
+S0267,Rift Pantry 267,Kampala,UG,Standard,2022-03-26
+S0268,Pearl Pantry 268,Kigali,RW,Gold,2023-04-12
+S0269,Victoria Gadgets 269,Dar es Salaam,TZ,Gold,2022-07-28
+S0270,Baobab Home Store 270,Kampala,UG,Standard,2022-08-31
+S0271,Kivu Mobile Hub 271,Nairobi,KE,Standard,2022-11-12
+S0272,Simba Beauty 272,Jinja,UG,Gold,2022-12-14
+S0273,Tembo Mobile Hub 273,Nakuru,KE,New,2024-10-01
+S0274,Umoja Styles 274,Arusha,TZ,Standard,2022-11-14
+S0275,Zanzibar Pantry 275,Mombasa,KE,Standard,2023-07-10
+S0276,Baobab Beauty 276,Arusha,TZ,Standard,2023-12-30
+S0277,Lakeside Pantry 277,Kampala,UG,Standard,2022-02-23
+S0278,Pearl Mobile Hub 278,Kampala,UG,Standard,2023-11-11
+S0279,Lakeside Styles 279,Kampala,UG,Standard,2022-08-22
+S0280,Lakeside Pantry 280,Nairobi,KE,Standard,2021-12-29
+S0281,Zanzibar Mobile Hub 281,Nakuru,KE,Standard,2022-08-13
+S0282,Simba Home Store 282,Mombasa,KE,Gold,2022-10-03
+S0283,Kivu Pantry 283,Jinja,UG,New,2023-11-10
+S0284,Baobab Mobile Hub 284,Nairobi,KE,Standard,2022-08-12
+S0285,Acacia Pantry 285,Kampala,UG,Standard,2023-05-21
+S0286,Safari Home Store 286,Nakuru,KE,Standard,2022-02-14
+S0287,Acacia Home Store 287,Kisumu,KE,Standard,2023-06-14
+S0288,Umoja Beauty 288,Nairobi,KE,Standard,2023-10-23
+S0289,Umoja Gadgets 289,Mwanza,TZ,Gold,2023-02-10
+S0290,Kilimanjaro Gadgets 290,Kampala,UG,Standard,2022-02-21
+S0291,Tembo Beauty 291,Nairobi,KE,Standard,2022-06-10
+S0292,Jambo Home Store 292,Arusha,TZ,Standard,2021-12-22
+S0293,Simba Styles 293,Nairobi,KE,Standard,2022-12-30
+S0294,Simba Mobile Hub 294,Nairobi,KE,Standard,2023-06-29
+S0295,Baobab Beauty 295,Arusha,TZ,Standard,2021-11-19
+S0296,Mt Kenya Home Store 296,Nairobi,KE,New,2025-04-20
+S0297,Pearl Home Store 297,Nakuru,KE,Standard,2023-02-04
+S0298,Baobab Gadgets 298,Nairobi,KE,Standard,2021-09-11
+S0299,Rift Beauty 299,Dar es Salaam,TZ,Standard,2023-05-01
+S0300,Tembo Pantry 300,Mombasa,KE,Standard,2021-08-16
+S0301,Acacia Pantry 301,Nairobi,KE,Standard,2021-09-04
+S0302,Zanzibar Mobile Hub 302,Kampala,UG,Standard,2023-10-23
+S0303,Kilimanjaro Pantry 303,Nairobi,KE,Standard,2023-02-10
+S0304,Victoria Pantry 304,Kampala,UG,Standard,2022-01-21
+S0305,Rift Gadgets 305,Dar es Salaam,TZ,Standard,2022-01-15
+S0306,Mt Kenya Beauty 306,Nairobi,KE,New,2024-01-21
+S0307,Jambo Styles 307,Kampala,UG,Standard,2023-07-28
+S0308,Tembo Gadgets 308,Kigali,RW,Gold,2023-06-21
+S0309,Umoja Gadgets 309,Nairobi,KE,Standard,2022-03-09
+S0310,Lakeside Home Store 310,Nairobi,KE,New,2024-06-20
+S0311,Kilimanjaro Home Store 311,Nairobi,KE,Standard,2022-01-21
+S0312,Simba Styles 312,Nairobi,KE,Standard,2023-05-25
+S0313,Lakeside Gadgets 313,Nakuru,KE,Gold,2022-03-28
+S0314,Rift Home Store 314,Mombasa,KE,New,2025-03-12
+S0315,Twiga Beauty 315,Kigali,RW,Standard,2022-02-17
+S0316,Swahili Styles 316,Dar es Salaam,TZ,Standard,2023-12-13
+S0317,Safari Mobile Hub 317,Nairobi,KE,New,2024-01-03
+S0318,Zanzibar Styles 318,Nairobi,KE,Gold,2023-05-06
+S0319,Umoja Gadgets 319,Kampala,UG,New,2023-09-24
+S0320,Jambo Beauty 320,Mwanza,TZ,Standard,2022-02-22
+S0321,Tembo Gadgets 321,Dar es Salaam,TZ,New,2024-07-12
+S0322,Simba Mobile Hub 322,Dar es Salaam,TZ,Standard,2022-09-29
+S0323,Umoja Mobile Hub 323,Dar es Salaam,TZ,New,2024-05-03
+S0324,Pearl Home Store 324,Nairobi,KE,Standard,2022-10-25
+S0325,Umoja Home Store 325,Kampala,UG,Standard,2022-04-14
+S0326,Mt Kenya Beauty 326,Nairobi,KE,New,2025-04-24
+S0327,Zanzibar Pantry 327,Dar es Salaam,TZ,Standard,2021-09-06
+S0328,Rift Mobile Hub 328,Kigali,RW,New,2024-12-10
+S0329,Savanna Styles 329,Nairobi,KE,Standard,2021-08-09
+S0330,Acacia Gadgets 330,Kigali,RW,Gold,2022-09-09
+S0331,Baobab Styles 331,Kampala,UG,Standard,2023-12-25
+S0332,Tembo Mobile Hub 332,Nairobi,KE,Standard,2022-03-12
+S0333,Safari Mobile Hub 333,Nairobi,KE,Standard,2023-01-24
+S0334,Safari Styles 334,Kigali,RW,Standard,2022-09-10
+S0335,Twiga Styles 335,Mombasa,KE,Gold,2023-08-11
+S0336,Swahili Mobile Hub 336,Kigali,RW,New,2024-11-16
+S0337,Pearl Styles 337,Nairobi,KE,New,2024-04-24
+S0338,Rift Pantry 338,Dar es Salaam,TZ,Gold,2023-12-07
+S0339,Victoria Styles 339,Kampala,UG,New,2023-12-06
+S0340,Simba Gadgets 340,Nairobi,KE,New,2024-06-25
+S0341,Umoja Mobile Hub 341,Nakuru,KE,Standard,2023-11-20
+S0342,Umoja Beauty 342,Dar es Salaam,TZ,Standard,2022-12-18
+S0343,Swahili Mobile Hub 343,Nairobi,KE,Standard,2023-08-28
+S0344,Rift Home Store 344,Kampala,UG,Gold,2023-08-24
+S0345,Umoja Mobile Hub 345,Nairobi,KE,Standard,2023-01-03
+S0346,Acacia Styles 346,Nairobi,KE,New,2025-03-21
+S0347,Jambo Home Store 347,Nairobi,KE,Standard,2023-04-26
+S0348,Mt Kenya Gadgets 348,Kisumu,KE,Standard,2023-10-02
+S0349,Kilimanjaro Beauty 349,Kigali,RW,Standard,2022-06-17
+S0350,Simba Beauty 350,Nairobi,KE,Standard,2022-09-07
+S0351,Simba Beauty 351,Nairobi,KE,Standard,2021-08-28
+S0352,Jambo Styles 352,Jinja,UG,Standard,2022-08-02
+S0353,Zanzibar Mobile Hub 353,Mombasa,KE,New,2025-04-04
+S0354,Pearl Beauty 354,Dar es Salaam,TZ,New,2024-04-14
+S0355,Savanna Mobile Hub 355,Mombasa,KE,Standard,2022-07-02
+S0356,Jambo Home Store 356,Mombasa,KE,New,2025-03-06
+S0357,Twiga Gadgets 357,Dar es Salaam,TZ,Standard,2022-06-22
+S0358,Tembo Gadgets 358,Dar es Salaam,TZ,Standard,2022-05-13
+S0359,Mt Kenya Pantry 359,Nairobi,KE,New,2024-09-07
+S0360,Kivu Styles 360,Nakuru,KE,Standard,2023-05-25
+S0361,Rift Home Store 361,Nairobi,KE,Standard,2021-12-03
+S0362,Kilimanjaro Beauty 362,Nairobi,KE,Standard,2022-02-10
+S0363,Lakeside Mobile Hub 363,Nairobi,KE,Gold,2023-08-24
+S0364,Twiga Gadgets 364,Dar es Salaam,TZ,Standard,2023-02-27
+S0365,Baobab Pantry 365,Mombasa,KE,Standard,2023-03-09
+S0366,Lakeside Styles 366,Nairobi,KE,New,2024-08-27
+S0367,Rift Mobile Hub 367,Kisumu,KE,Gold,2022-02-17
+S0368,Umoja Beauty 368,Arusha,TZ,Standard,2022-02-17
+S0369,Baobab Beauty 369,Kisumu,KE,Gold,2023-03-18
+S0370,Swahili Gadgets 370,Nairobi,KE,Standard,2023-03-26
+S0371,Simba Styles 371,Nakuru,KE,New,2025-01-29
+S0372,Pearl Gadgets 372,Kigali,RW,Gold,2021-09-13
+S0373,Mt Kenya Beauty 373,Kigali,RW,Standard,2023-10-20
+S0374,Swahili Pantry 374,Kisumu,KE,Standard,2023-12-28
+S0375,Acacia Styles 375,Kampala,UG,Gold,2022-05-08
+S0376,Savanna Pantry 376,Kampala,UG,New,2024-06-19
+S0377,Jambo Mobile Hub 377,Kampala,UG,Standard,2021-08-13
+S0378,Pearl Mobile Hub 378,Nairobi,KE,Standard,2022-05-17
+S0379,Kilimanjaro Gadgets 379,Dar es Salaam,TZ,Standard,2021-09-06
+S0380,Victoria Pantry 380,Nairobi,KE,Standard,2022-08-25
+S0381,Kilimanjaro Gadgets 381,Dar es Salaam,TZ,Standard,2023-10-17
+S0382,Acacia Home Store 382,Kampala,UG,New,2023-10-03
+S0383,Kivu Beauty 383,Kigali,RW,Standard,2021-11-14
+S0384,Zanzibar Pantry 384,Dar es Salaam,TZ,Standard,2022-12-22
+S0385,Baobab Home Store 385,Nairobi,KE,New,2024-02-18
+S0386,Zanzibar Mobile Hub 386,Mombasa,KE,Gold,2023-12-01
+S0387,Tembo Beauty 387,Nairobi,KE,Gold,2023-07-30
+S0388,Jambo Mobile Hub 388,Dar es Salaam,TZ,New,2024-09-18
+S0389,Lakeside Mobile Hub 389,Kigali,RW,New,2023-11-19
+S0390,Kivu Home Store 390,Dar es Salaam,TZ,New,2024-06-08
+S0391,Simba Mobile Hub 391,Mombasa,KE,Standard,2022-10-31
+S0392,Rift Home Store 392,Dar es Salaam,TZ,Standard,2023-10-26
+S0393,Lakeside Gadgets 393,Dar es Salaam,TZ,New,2025-04-30
+S0394,Pearl Mobile Hub 394,Dar es Salaam,TZ,New,2024-07-04
+S0395,Pearl Home Store 395,Mombasa,KE,Standard,2023-02-12
+S0396,Acacia Styles 396,Kigali,RW,New,2024-01-22
+S0397,Baobab Pantry 397,Kampala,UG,Standard,2023-10-17
+S0398,Baobab Styles 398,Nairobi,KE,Gold,2022-12-09
+S0399,Savanna Styles 399,Nairobi,KE,Standard,2023-09-22
+S0400,Savanna Mobile Hub 400,Nakuru,KE,Standard,2023-03-16

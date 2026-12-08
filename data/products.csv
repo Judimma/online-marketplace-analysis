@@ -1,0 +1,3144 @@
+product_id,product_name,category,seller_id,base_price_kes,weight_kg
+P000001,Fashion item 000001,Fashion,S0001,4190,1.17
+P000002,Fashion item 000002,Fashion,S0001,1100,0.4
+P000003,Fashion item 000003,Fashion,S0001,2780,0.29
+P000004,Fashion item 000004,Fashion,S0001,1710,0.77
+P000005,Fashion item 000005,Fashion,S0001,1730,0.41
+P000006,Fashion item 000006,Fashion,S0001,4250,0.85
+P000007,Fashion item 000007,Fashion,S0001,4960,0.93
+P000008,Fashion item 000008,Fashion,S0001,2370,0.69
+P000009,Fashion item 000009,Fashion,S0001,2150,1.21
+P000010,Fashion item 000010,Fashion,S0001,4120,0.35
+P000011,Fashion item 000011,Fashion,S0001,2530,1.2
+P000012,Fashion item 000012,Fashion,S0001,2000,0.7
+P000013,Fashion item 000013,Fashion,S0002,2350,0.91
+P000014,Fashion item 000014,Fashion,S0002,3620,1.06
+P000015,Fashion item 000015,Fashion,S0002,550,0.49
+P000016,Fashion item 000016,Fashion,S0002,4250,0.26
+P000017,Fashion item 000017,Fashion,S0002,2530,0.53
+P000018,Fashion item 000018,Fashion,S0002,1310,0.68
+P000019,Fashion item 000019,Fashion,S0002,2410,0.23
+P000020,Fashion item 000020,Fashion,S0002,4070,0.34
+P000021,Fashion item 000021,Fashion,S0002,1950,1.12
+P000022,Fashion item 000022,Fashion,S0002,870,0.66
+P000023,Fashion item 000023,Fashion,S0002,2190,0.57
+P000024,Phones item 000024,Phones & Accessories,S0003,2150,0.72
+P000025,Phones item 000025,Phones & Accessories,S0003,2660,0.5
+P000026,Phones item 000026,Phones & Accessories,S0003,6700,0.28
+P000027,Phones item 000027,Phones & Accessories,S0003,5010,0.44
+P000028,Phones item 000028,Phones & Accessories,S0003,5350,0.44
+P000029,Beauty item 000029,Beauty & Personal Care,S0004,980,0.55
+P000030,Beauty item 000030,Beauty & Personal Care,S0004,1830,0.28
+P000031,Beauty item 000031,Beauty & Personal Care,S0004,1960,0.52
+P000032,Beauty item 000032,Beauty & Personal Care,S0004,550,0.89
+P000033,Beauty item 000033,Beauty & Personal Care,S0004,1890,0.27
+P000034,Beauty item 000034,Beauty & Personal Care,S0004,1170,0.32
+P000035,Beauty item 000035,Beauty & Personal Care,S0004,880,0.33
+P000036,Beauty item 000036,Beauty & Personal Care,S0004,1130,0.58
+P000037,Beauty item 000037,Beauty & Personal Care,S0004,3030,0.25
+P000038,Beauty item 000038,Beauty & Personal Care,S0005,2750,0.23
+P000039,Beauty item 000039,Beauty & Personal Care,S0005,1120,0.43
+P000040,Beauty item 000040,Beauty & Personal Care,S0005,1690,0.72
+P000041,Beauty item 000041,Beauty & Personal Care,S0005,1810,0.35
+P000042,Beauty item 000042,Beauty & Personal Care,S0005,3370,0.6
+P000043,Beauty item 000043,Beauty & Personal Care,S0005,1720,0.45
+P000044,Beauty item 000044,Beauty & Personal Care,S0005,1870,0.9
+P000045,Beauty item 000045,Beauty & Personal Care,S0005,1140,0.5
+P000046,Phones item 000046,Phones & Accessories,S0006,22300,0.46
+P000047,Home item 000047,Home & Kitchen,S0006,2270,2.06
+P000048,Phones item 000048,Phones & Accessories,S0006,2460,0.79
+P000049,Home item 000049,Home & Kitchen,S0006,3600,1.67
+P000050,Home item 000050,Home & Kitchen,S0006,4000,5.25
+P000051,Phones item 000051,Phones & Accessories,S0006,112120,0.31
+P000052,Home item 000052,Home & Kitchen,S0006,1480,2.65
+P000053,Home item 000053,Home & Kitchen,S0006,1690,2.64
+P000054,Phones item 000054,Phones & Accessories,S0006,1350,0.29
+P000055,Home item 000055,Home & Kitchen,S0006,2310,4.07
+P000056,Groceries item 000056,Groceries,S0007,790,1.22
+P000057,Fashion item 000057,Fashion,S0007,2780,0.55
+P000058,Fashion item 000058,Fashion,S0007,4240,1.65
+P000059,Fashion item 000059,Fashion,S0007,3080,0.37
+P000060,Fashion item 000060,Fashion,S0007,370,0.65
+P000061,Fashion item 000061,Fashion,S0007,870,0.27
+P000062,Fashion item 000062,Fashion,S0007,5060,0.32
+P000063,Groceries item 000063,Groceries,S0008,830,1.49
+P000064,Groceries item 000064,Groceries,S0008,1380,1.44
+P000065,Groceries item 000065,Groceries,S0008,1070,1.56
+P000066,Groceries item 000066,Groceries,S0008,1370,1.65
+P000067,Groceries item 000067,Groceries,S0008,1390,1.34
+P000068,Groceries item 000068,Groceries,S0008,2330,2.82
+P000069,Groceries item 000069,Groceries,S0008,660,3.34
+P000070,Groceries item 000070,Groceries,S0008,1340,1.19
+P000071,Fashion item 000071,Fashion,S0009,1270,0.46
+P000072,Fashion item 000072,Fashion,S0009,2820,0.36
+P000073,Fashion item 000073,Fashion,S0009,2160,0.27
+P000074,Fashion item 000074,Fashion,S0009,780,0.35
+P000075,Fashion item 000075,Fashion,S0009,1360,0.86
+P000076,Fashion item 000076,Fashion,S0009,2670,0.62
+P000077,Fashion item 000077,Fashion,S0009,1400,0.51
+P000078,Fashion item 000078,Fashion,S0009,1330,0.33
+P000079,Fashion item 000079,Fashion,S0009,5990,0.19
+P000080,Fashion item 000080,Fashion,S0009,1470,0.55
+P000081,Home item 000081,Home & Kitchen,S0010,2060,3.44
+P000082,Home item 000082,Home & Kitchen,S0010,1750,4.86
+P000083,Home item 000083,Home & Kitchen,S0010,2280,1.76
+P000084,Home item 000084,Home & Kitchen,S0010,2550,1.61
+P000085,Phones item 000085,Phones & Accessories,S0011,9350,0.16
+P000086,Phones item 000086,Phones & Accessories,S0011,5310,0.62
+P000087,Phones item 000087,Phones & Accessories,S0011,8160,0.21
+P000088,Phones item 000088,Phones & Accessories,S0011,41290,0.26
+P000089,Phones item 000089,Phones & Accessories,S0012,11770,1.31
+P000090,Phones item 000090,Phones & Accessories,S0012,5360,0.3
+P000091,Phones item 000091,Phones & Accessories,S0012,150000,0.27
+P000092,Phones item 000092,Phones & Accessories,S0012,6280,0.4
+P000093,Phones item 000093,Phones & Accessories,S0012,12770,0.44
+P000094,Phones item 000094,Phones & Accessories,S0012,10450,0.69
+P000095,Home item 000095,Home & Kitchen,S0013,3170,0.99
+P000096,Home item 000096,Home & Kitchen,S0013,20980,2.12
+P000097,Home item 000097,Home & Kitchen,S0013,1000,2.41
+P000098,Home item 000098,Home & Kitchen,S0013,3350,2.18
+P000099,Fashion item 000099,Fashion,S0014,2200,0.76
+P000100,Fashion item 000100,Fashion,S0014,480,0.25
+P000101,Fashion item 000101,Fashion,S0014,690,0.27
+P000102,Fashion item 000102,Fashion,S0014,4710,0.55
+P000103,Fashion item 000103,Fashion,S0014,3010,0.36
+P000104,Fashion item 000104,Fashion,S0014,4490,1.07
+P000105,Fashion item 000105,Fashion,S0014,620,1.05
+P000106,Fashion item 000106,Fashion,S0014,660,0.56
+P000107,Fashion item 000107,Fashion,S0014,2450,0.52
+P000108,Fashion item 000108,Fashion,S0014,4520,0.34
+P000109,Fashion item 000109,Fashion,S0014,1930,0.6
+P000110,Fashion item 000110,Fashion,S0014,1430,0.72
+P000111,Home item 000111,Home & Kitchen,S0015,6270,4.25
+P000112,Home item 000112,Home & Kitchen,S0015,1260,3.5
+P000113,Home item 000113,Home & Kitchen,S0015,3070,4.16
+P000114,Home item 000114,Home & Kitchen,S0015,1810,1.83
+P000115,Home item 000115,Home & Kitchen,S0015,1830,4.63
+P000116,Home item 000116,Home & Kitchen,S0015,5620,1.65
+P000117,Home item 000117,Home & Kitchen,S0016,3650,2.25
+P000118,Home item 000118,Home & Kitchen,S0016,2050,2.37
+P000119,Home item 000119,Home & Kitchen,S0016,6140,1.37
+P000120,Home item 000120,Home & Kitchen,S0016,2630,4.28
+P000121,Home item 000121,Home & Kitchen,S0016,4890,1.94
+P000122,Home item 000122,Home & Kitchen,S0016,1040,3.19
+P000123,Fashion item 000123,Fashion,S0017,5510,0.43
+P000124,Fashion item 000124,Fashion,S0017,1280,0.36
+P000125,Fashion item 000125,Fashion,S0017,2690,0.75
+P000126,Electronics item 000126,Electronics,S0017,31080,4.15
+P000127,Electronics item 000127,Electronics,S0017,16450,5.13
+P000128,Fashion item 000128,Fashion,S0017,3720,0.44
+P000129,Fashion item 000129,Fashion,S0017,2300,0.85
+P000130,Electronics item 000130,Electronics,S0017,13900,1.45
+P000131,Fashion item 000131,Fashion,S0017,2250,0.29
+P000132,Fashion item 000132,Fashion,S0017,2930,0.45
+P000133,Electronics item 000133,Electronics,S0017,9000,3.39
+P000134,Electronics item 000134,Electronics,S0017,22380,2.54
+P000135,Electronics item 000135,Electronics,S0018,10900,2.76
+P000136,Electronics item 000136,Electronics,S0018,9350,3.11
+P000137,Electronics item 000137,Electronics,S0018,2940,1.44
+P000138,Electronics item 000138,Electronics,S0018,50980,1.88
+P000139,Electronics item 000139,Electronics,S0018,21070,2.55
+P000140,Electronics item 000140,Electronics,S0018,1150,3.13
+P000141,Electronics item 000141,Electronics,S0018,12740,4.26
+P000142,Electronics item 000142,Electronics,S0018,24240,2.39
+P000143,Electronics item 000143,Electronics,S0018,19470,1.84
+P000144,Electronics item 000144,Electronics,S0018,18690,4.48
+P000145,Fashion item 000145,Fashion,S0019,930,0.74
+P000146,Fashion item 000146,Fashion,S0019,1220,0.37
+P000147,Fashion item 000147,Fashion,S0019,1300,1.18
+P000148,Fashion item 000148,Fashion,S0019,3250,0.56
+P000149,Fashion item 000149,Fashion,S0019,1100,0.2
+P000150,Fashion item 000150,Fashion,S0019,940,1.48
+P000151,Fashion item 000151,Fashion,S0019,1900,1.04
+P000152,Fashion item 000152,Fashion,S0019,4690,0.22
+P000153,Phones item 000153,Phones & Accessories,S0020,7010,0.42
+P000154,Phones item 000154,Phones & Accessories,S0020,20070,0.14
+P000155,Phones item 000155,Phones & Accessories,S0020,5240,0.43
+P000156,Phones item 000156,Phones & Accessories,S0020,4160,0.32
+P000157,Phones item 000157,Phones & Accessories,S0020,4770,0.2
+P000158,Phones item 000158,Phones & Accessories,S0020,15540,0.16
+P000159,Phones item 000159,Phones & Accessories,S0020,4790,0.24
+P000160,Phones item 000160,Phones & Accessories,S0020,11630,0.1
+P000161,Phones item 000161,Phones & Accessories,S0020,5750,0.37
+P000162,Phones item 000162,Phones & Accessories,S0020,1880,0.44
+P000163,Home item 000163,Home & Kitchen,S0021,2190,3.24
+P000164,Fashion item 000164,Fashion,S0021,1680,0.36
+P000165,Home item 000165,Home & Kitchen,S0021,1150,2.03
+P000166,Fashion item 000166,Fashion,S0021,3320,0.55
+P000167,Fashion item 000167,Fashion,S0021,5300,0.42
+P000168,Fashion item 000168,Fashion,S0022,7620,0.77
+P000169,Fashion item 000169,Fashion,S0022,2560,0.2
+P000170,Fashion item 000170,Fashion,S0022,1600,0.37
+P000171,Fashion item 000171,Fashion,S0022,1930,0.52
+P000172,Fashion item 000172,Fashion,S0022,1370,0.56
+P000173,Fashion item 000173,Fashion,S0022,640,0.53
+P000174,Fashion item 000174,Fashion,S0022,1800,0.29
+P000175,Fashion item 000175,Fashion,S0022,1540,0.99
+P000176,Fashion item 000176,Fashion,S0022,3140,0.64
+P000177,Fashion item 000177,Fashion,S0022,660,0.36
+P000178,Groceries item 000178,Groceries,S0023,1180,1.09
+P000179,Fashion item 000179,Fashion,S0023,3390,0.18
+P000180,Groceries item 000180,Groceries,S0023,1880,3.38
+P000181,Fashion item 000181,Fashion,S0023,3260,0.53
+P000182,Fashion item 000182,Fashion,S0023,1930,0.41
+P000183,Fashion item 000183,Fashion,S0024,830,0.88
+P000184,Fashion item 000184,Fashion,S0024,2070,0.85
+P000185,Phones item 000185,Phones & Accessories,S0024,4980,0.27
+P000186,Fashion item 000186,Fashion,S0024,2040,0.6
+P000187,Phones item 000187,Phones & Accessories,S0024,29870,0.26
+P000188,Fashion item 000188,Fashion,S0024,2770,0.29
+P000189,Fashion item 000189,Fashion,S0024,1440,0.47
+P000190,Phones item 000190,Phones & Accessories,S0024,8850,0.15
+P000191,Fashion item 000191,Fashion,S0024,5320,1.47
+P000192,Fashion item 000192,Fashion,S0025,2680,0.27
+P000193,Fashion item 000193,Fashion,S0025,2230,0.53
+P000194,Fashion item 000194,Fashion,S0025,2100,0.27
+P000195,Fashion item 000195,Fashion,S0025,3150,0.5
+P000196,Fashion item 000196,Fashion,S0025,2440,0.52
+P000197,Fashion item 000197,Fashion,S0025,3090,1.01
+P000198,Groceries item 000198,Groceries,S0026,1680,2.25
+P000199,Groceries item 000199,Groceries,S0026,900,1.28
+P000200,Groceries item 000200,Groceries,S0026,2800,2.61
+P000201,Groceries item 000201,Groceries,S0026,570,2.64
+P000202,Groceries item 000202,Groceries,S0026,700,1.7
+P000203,Groceries item 000203,Groceries,S0026,2350,1.3
+P000204,Groceries item 000204,Groceries,S0026,2340,0.88
+P000205,Groceries item 000205,Groceries,S0026,1920,2.29
+P000206,Groceries item 000206,Groceries,S0026,1350,1.39
+P000207,Groceries item 000207,Groceries,S0026,510,1.44
+P000208,Groceries item 000208,Groceries,S0026,970,1.59
+P000209,Groceries item 000209,Groceries,S0026,1150,4.85
+P000210,Beauty item 000210,Beauty & Personal Care,S0027,750,0.23
+P000211,Beauty item 000211,Beauty & Personal Care,S0027,1200,0.25
+P000212,Beauty item 000212,Beauty & Personal Care,S0027,910,0.25
+P000213,Beauty item 000213,Beauty & Personal Care,S0027,930,0.94
+P000214,Beauty item 000214,Beauty & Personal Care,S0027,2640,0.27
+P000215,Groceries item 000215,Groceries,S0028,3120,5.86
+P000216,Groceries item 000216,Groceries,S0028,1180,3.18
+P000217,Electronics item 000217,Electronics,S0028,1100,2.22
+P000218,Electronics item 000218,Electronics,S0028,8140,1.72
+P000219,Electronics item 000219,Electronics,S0028,27280,7.51
+P000220,Electronics item 000220,Electronics,S0029,6910,5.3
+P000221,Electronics item 000221,Electronics,S0029,8180,3.2
+P000222,Electronics item 000222,Electronics,S0029,7540,1.86
+P000223,Electronics item 000223,Electronics,S0029,3980,2.91
+P000224,Electronics item 000224,Electronics,S0029,7480,4.5
+P000225,Electronics item 000225,Electronics,S0029,35290,1.49
+P000226,Electronics item 000226,Electronics,S0029,27380,2.27
+P000227,Electronics item 000227,Electronics,S0029,8190,2.51
+P000228,Electronics item 000228,Electronics,S0029,6070,7.73
+P000229,Electronics item 000229,Electronics,S0029,13960,2.99
+P000230,Electronics item 000230,Electronics,S0029,29250,4.54
+P000231,Phones item 000231,Phones & Accessories,S0030,2140,0.23
+P000232,Phones item 000232,Phones & Accessories,S0030,9240,0.42
+P000233,Phones item 000233,Phones & Accessories,S0030,5900,0.19
+P000234,Phones item 000234,Phones & Accessories,S0030,27760,0.2
+P000235,Phones item 000235,Phones & Accessories,S0030,17380,0.19
+P000236,Phones item 000236,Phones & Accessories,S0030,6930,0.7
+P000237,Phones item 000237,Phones & Accessories,S0030,5610,0.59
+P000238,Phones item 000238,Phones & Accessories,S0030,26820,0.14
+P000239,Phones item 000239,Phones & Accessories,S0030,2810,0.45
+P000240,Phones item 000240,Phones & Accessories,S0030,98420,0.45
+P000241,Phones item 000241,Phones & Accessories,S0030,4650,0.3
+P000242,Electronics item 000242,Electronics,S0031,8290,2.4
+P000243,Electronics item 000243,Electronics,S0031,4230,5.16
+P000244,Electronics item 000244,Electronics,S0031,39270,3.13
+P000245,Electronics item 000245,Electronics,S0031,19480,6.42
+P000246,Electronics item 000246,Electronics,S0031,10340,4.26
+P000247,Electronics item 000247,Electronics,S0031,41980,7.27
+P000248,Electronics item 000248,Electronics,S0031,910,2.34
+P000249,Electronics item 000249,Electronics,S0031,7740,3.95
+P000250,Electronics item 000250,Electronics,S0031,5870,5.26
+P000251,Electronics item 000251,Electronics,S0031,14020,8.7
+P000252,Home item 000252,Home & Kitchen,S0032,1730,2.77
+P000253,Phones item 000253,Phones & Accessories,S0032,12860,0.23
+P000254,Phones item 000254,Phones & Accessories,S0032,2480,0.69
+P000255,Phones item 000255,Phones & Accessories,S0032,5900,0.24
+P000256,Home item 000256,Home & Kitchen,S0032,4360,3.92
+P000257,Home item 000257,Home & Kitchen,S0032,1340,2.24
+P000258,Phones item 000258,Phones & Accessories,S0032,10830,0.27
+P000259,Home item 000259,Home & Kitchen,S0032,5010,1.66
+P000260,Home item 000260,Home & Kitchen,S0032,5760,1.43
+P000261,Phones item 000261,Phones & Accessories,S0032,8080,0.63
+P000262,Phones item 000262,Phones & Accessories,S0032,11610,0.46
+P000263,Groceries item 000263,Groceries,S0033,1190,3.28
+P000264,Groceries item 000264,Groceries,S0033,660,2.88
+P000265,Groceries item 000265,Groceries,S0033,2230,1.82
+P000266,Groceries item 000266,Groceries,S0033,960,2.49
+P000267,Groceries item 000267,Groceries,S0033,2930,3.75
+P000268,Groceries item 000268,Groceries,S0033,1550,1.62
+P000269,Groceries item 000269,Groceries,S0033,1510,1.56
+P000270,Groceries item 000270,Groceries,S0033,1550,3.38
+P000271,Groceries item 000271,Groceries,S0033,1020,2.79
+P000272,Groceries item 000272,Groceries,S0033,1510,3.54
+P000273,Fashion item 000273,Fashion,S0034,1550,0.51
+P000274,Fashion item 000274,Fashion,S0034,950,0.37
+P000275,Fashion item 000275,Fashion,S0034,1400,0.41
+P000276,Fashion item 000276,Fashion,S0034,2090,2.47
+P000277,Fashion item 000277,Fashion,S0034,2990,0.54
+P000278,Fashion item 000278,Fashion,S0034,2690,0.79
+P000279,Fashion item 000279,Fashion,S0034,1770,0.42
+P000280,Fashion item 000280,Fashion,S0034,870,0.5
+P000281,Fashion item 000281,Fashion,S0034,1820,1.17
+P000282,Fashion item 000282,Fashion,S0034,2150,0.48
+P000283,Beauty item 000283,Beauty & Personal Care,S0035,570,0.57
+P000284,Beauty item 000284,Beauty & Personal Care,S0035,1810,0.29
+P000285,Beauty item 000285,Beauty & Personal Care,S0035,2440,0.69
+P000286,Beauty item 000286,Beauty & Personal Care,S0035,910,0.31
+P000287,Electronics item 000287,Electronics,S0035,36270,1.33
+P000288,Beauty item 000288,Beauty & Personal Care,S0035,3460,0.52
+P000289,Beauty item 000289,Beauty & Personal Care,S0035,600,0.95
+P000290,Beauty item 000290,Beauty & Personal Care,S0035,870,0.75
+P000291,Beauty item 000291,Beauty & Personal Care,S0035,1810,0.39
+P000292,Electronics item 000292,Electronics,S0035,6530,3.46
+P000293,Beauty item 000293,Beauty & Personal Care,S0035,1490,0.19
+P000294,Fashion item 000294,Fashion,S0036,610,0.17
+P000295,Fashion item 000295,Fashion,S0036,1230,0.72
+P000296,Electronics item 000296,Electronics,S0036,2530,1.73
+P000297,Electronics item 000297,Electronics,S0036,6490,3.21
+P000298,Electronics item 000298,Electronics,S0036,7600,3.49
+P000299,Electronics item 000299,Electronics,S0036,54850,1.52
+P000300,Fashion item 000300,Fashion,S0036,13920,0.53
+P000301,Fashion item 000301,Fashion,S0036,2790,0.28
+P000302,Fashion item 000302,Fashion,S0036,810,0.46
+P000303,Electronics item 000303,Electronics,S0036,12700,1.64
+P000304,Fashion item 000304,Fashion,S0036,2130,0.36
+P000305,Fashion item 000305,Fashion,S0036,3930,0.68
+P000306,Phones item 000306,Phones & Accessories,S0037,8490,0.23
+P000307,Fashion item 000307,Fashion,S0037,1720,0.43
+P000308,Fashion item 000308,Fashion,S0037,1670,0.28
+P000309,Phones item 000309,Phones & Accessories,S0037,12540,0.24
+P000310,Phones item 000310,Phones & Accessories,S0037,32290,0.57
+P000311,Fashion item 000311,Fashion,S0037,2320,0.28
+P000312,Fashion item 000312,Fashion,S0038,2520,0.29
+P000313,Fashion item 000313,Fashion,S0038,1020,0.41
+P000314,Fashion item 000314,Fashion,S0038,1670,0.46
+P000315,Fashion item 000315,Fashion,S0038,2200,0.47
+P000316,Fashion item 000316,Fashion,S0038,2850,0.41
+P000317,Fashion item 000317,Fashion,S0038,1150,0.4
+P000318,Fashion item 000318,Fashion,S0038,810,0.34
+P000319,Fashion item 000319,Fashion,S0038,3120,0.41
+P000320,Fashion item 000320,Fashion,S0038,2740,0.34
+P000321,Fashion item 000321,Fashion,S0038,1730,0.61
+P000322,Fashion item 000322,Fashion,S0038,1670,0.52
+P000323,Fashion item 000323,Fashion,S0039,1870,0.43
+P000324,Fashion item 000324,Fashion,S0039,1960,0.28
+P000325,Fashion item 000325,Fashion,S0039,1260,0.7
+P000326,Fashion item 000326,Fashion,S0039,2980,0.75
+P000327,Phones item 000327,Phones & Accessories,S0039,5560,0.38
+P000328,Phones item 000328,Phones & Accessories,S0039,20120,0.6
+P000329,Phones item 000329,Phones & Accessories,S0039,3990,0.16
+P000330,Phones item 000330,Phones & Accessories,S0039,3120,0.53
+P000331,Electronics item 000331,Electronics,S0040,18880,2.77
+P000332,Electronics item 000332,Electronics,S0040,7130,1.98
+P000333,Electronics item 000333,Electronics,S0040,3370,7.26
+P000334,Electronics item 000334,Electronics,S0040,11880,2.44
+P000335,Electronics item 000335,Electronics,S0040,5650,4.69
+P000336,Electronics item 000336,Electronics,S0040,9280,2.65
+P000337,Electronics item 000337,Electronics,S0040,13180,2.28
+P000338,Electronics item 000338,Electronics,S0040,8530,4.73
+P000339,Fashion item 000339,Fashion,S0041,810,0.4
+P000340,Fashion item 000340,Fashion,S0041,2450,0.5
+P000341,Fashion item 000341,Fashion,S0041,3550,0.59
+P000342,Fashion item 000342,Fashion,S0041,2770,0.22
+P000343,Phones item 000343,Phones & Accessories,S0041,13740,0.54
+P000344,Groceries item 000344,Groceries,S0042,1980,2.35
+P000345,Electronics item 000345,Electronics,S0042,23700,3.05
+P000346,Electronics item 000346,Electronics,S0042,51570,2.56
+P000347,Groceries item 000347,Groceries,S0042,1350,0.96
+P000348,Electronics item 000348,Electronics,S0042,5930,1.92
+P000349,Beauty item 000349,Beauty & Personal Care,S0043,2260,0.74
+P000350,Beauty item 000350,Beauty & Personal Care,S0043,540,0.19
+P000351,Beauty item 000351,Beauty & Personal Care,S0043,660,0.17
+P000352,Beauty item 000352,Beauty & Personal Care,S0043,940,0.26
+P000353,Beauty item 000353,Beauty & Personal Care,S0043,490,1.06
+P000354,Beauty item 000354,Beauty & Personal Care,S0043,2560,0.17
+P000355,Beauty item 000355,Beauty & Personal Care,S0043,3660,0.22
+P000356,Phones item 000356,Phones & Accessories,S0044,15920,0.5
+P000357,Phones item 000357,Phones & Accessories,S0044,5700,0.39
+P000358,Phones item 000358,Phones & Accessories,S0044,9600,0.19
+P000359,Phones item 000359,Phones & Accessories,S0044,19480,0.43
+P000360,Phones item 000360,Phones & Accessories,S0044,13680,0.5
+P000361,Electronics item 000361,Electronics,S0045,12600,3.2
+P000362,Electronics item 000362,Electronics,S0045,4910,2.73
+P000363,Electronics item 000363,Electronics,S0045,64790,3.19
+P000364,Electronics item 000364,Electronics,S0045,44300,7.3
+P000365,Electronics item 000365,Electronics,S0045,11560,3.42
+P000366,Electronics item 000366,Electronics,S0045,5470,3.5
+P000367,Electronics item 000367,Electronics,S0045,31000,1.09
+P000368,Electronics item 000368,Electronics,S0045,3670,1.36
+P000369,Electronics item 000369,Electronics,S0045,17090,4.26
+P000370,Electronics item 000370,Electronics,S0046,3150,2.25
+P000371,Electronics item 000371,Electronics,S0046,25440,2.55
+P000372,Electronics item 000372,Electronics,S0046,8440,3.0
+P000373,Electronics item 000373,Electronics,S0046,30890,2.53
+P000374,Electronics item 000374,Electronics,S0046,3040,2.91
+P000375,Electronics item 000375,Electronics,S0046,4020,3.24
+P000376,Electronics item 000376,Electronics,S0046,19500,3.2
+P000377,Electronics item 000377,Electronics,S0046,7870,1.21
+P000378,Home item 000378,Home & Kitchen,S0047,25230,2.13
+P000379,Home item 000379,Home & Kitchen,S0047,5840,2.76
+P000380,Home item 000380,Home & Kitchen,S0047,2800,3.75
+P000381,Home item 000381,Home & Kitchen,S0047,3190,1.7
+P000382,Home item 000382,Home & Kitchen,S0047,1760,1.2
+P000383,Home item 000383,Home & Kitchen,S0047,6270,3.72
+P000384,Home item 000384,Home & Kitchen,S0047,5370,1.99
+P000385,Home item 000385,Home & Kitchen,S0047,2370,5.19
+P000386,Home item 000386,Home & Kitchen,S0047,3160,5.74
+P000387,Home item 000387,Home & Kitchen,S0047,1800,0.88
+P000388,Fashion item 000388,Fashion,S0048,5150,0.27
+P000389,Fashion item 000389,Fashion,S0048,670,0.63
+P000390,Fashion item 000390,Fashion,S0048,2880,0.75
+P000391,Fashion item 000391,Fashion,S0048,1300,0.53
+P000392,Fashion item 000392,Fashion,S0048,2460,0.65
+P000393,Groceries item 000393,Groceries,S0049,2290,1.13
+P000394,Groceries item 000394,Groceries,S0049,2510,1.47
+P000395,Groceries item 000395,Groceries,S0049,620,2.26
+P000396,Groceries item 000396,Groceries,S0049,1930,2.52
+P000397,Groceries item 000397,Groceries,S0049,1280,3.78
+P000398,Groceries item 000398,Groceries,S0049,1840,1.34
+P000399,Groceries item 000399,Groceries,S0049,2030,4.72
+P000400,Phones item 000400,Phones & Accessories,S0050,5530,0.37
+P000401,Phones item 000401,Phones & Accessories,S0050,17300,0.6
+P000402,Phones item 000402,Phones & Accessories,S0050,15080,0.12
+P000403,Phones item 000403,Phones & Accessories,S0050,1200,0.32
+P000404,Fashion item 000404,Fashion,S0051,2740,0.52
+P000405,Fashion item 000405,Fashion,S0051,5770,0.67
+P000406,Fashion item 000406,Fashion,S0051,3090,0.74
+P000407,Fashion item 000407,Fashion,S0051,750,0.34
+P000408,Fashion item 000408,Fashion,S0051,1120,0.46
+P000409,Fashion item 000409,Fashion,S0052,2630,0.46
+P000410,Fashion item 000410,Fashion,S0052,1060,0.53
+P000411,Fashion item 000411,Fashion,S0052,3190,1.18
+P000412,Fashion item 000412,Fashion,S0052,2670,0.49
+P000413,Fashion item 000413,Fashion,S0052,1750,0.43
+P000414,Fashion item 000414,Fashion,S0052,1280,0.62
+P000415,Fashion item 000415,Fashion,S0052,1740,0.56
+P000416,Fashion item 000416,Fashion,S0052,1940,0.27
+P000417,Fashion item 000417,Fashion,S0052,2290,0.25
+P000418,Fashion item 000418,Fashion,S0052,1200,0.53
+P000419,Fashion item 000419,Fashion,S0052,2220,0.48
+P000420,Fashion item 000420,Fashion,S0052,1050,0.55
+P000421,Home item 000421,Home & Kitchen,S0053,4010,2.03
+P000422,Home item 000422,Home & Kitchen,S0053,1470,2.02
+P000423,Home item 000423,Home & Kitchen,S0053,1850,2.57
+P000424,Home item 000424,Home & Kitchen,S0053,8540,4.02
+P000425,Home item 000425,Home & Kitchen,S0053,4440,5.23
+P000426,Home item 000426,Home & Kitchen,S0053,2670,3.12
+P000427,Home item 000427,Home & Kitchen,S0053,700,2.76
+P000428,Home item 000428,Home & Kitchen,S0053,570,2.85
+P000429,Home item 000429,Home & Kitchen,S0053,3000,1.74
+P000430,Home item 000430,Home & Kitchen,S0053,3990,4.54
+P000431,Home item 000431,Home & Kitchen,S0053,2860,3.51
+P000432,Home item 000432,Home & Kitchen,S0053,1010,2.01
+P000433,Beauty item 000433,Beauty & Personal Care,S0054,5740,0.31
+P000434,Beauty item 000434,Beauty & Personal Care,S0054,3630,0.29
+P000435,Beauty item 000435,Beauty & Personal Care,S0054,3850,0.55
+P000436,Beauty item 000436,Beauty & Personal Care,S0054,830,0.42
+P000437,Beauty item 000437,Beauty & Personal Care,S0054,1180,0.28
+P000438,Beauty item 000438,Beauty & Personal Care,S0054,1040,0.48
+P000439,Beauty item 000439,Beauty & Personal Care,S0054,1840,0.37
+P000440,Phones item 000440,Phones & Accessories,S0055,8000,0.53
+P000441,Phones item 000441,Phones & Accessories,S0055,14420,0.47
+P000442,Phones item 000442,Phones & Accessories,S0055,22320,0.31
+P000443,Phones item 000443,Phones & Accessories,S0055,3300,0.44
+P000444,Phones item 000444,Phones & Accessories,S0055,12190,0.13
+P000445,Phones item 000445,Phones & Accessories,S0055,21490,0.4
+P000446,Phones item 000446,Phones & Accessories,S0056,10650,0.6
+P000447,Phones item 000447,Phones & Accessories,S0056,5650,0.14
+P000448,Phones item 000448,Phones & Accessories,S0056,1590,0.62
+P000449,Phones item 000449,Phones & Accessories,S0056,22270,0.22
+P000450,Phones item 000450,Phones & Accessories,S0056,19790,0.33
+P000451,Phones item 000451,Phones & Accessories,S0057,16420,0.24
+P000452,Phones item 000452,Phones & Accessories,S0057,16780,0.23
+P000453,Phones item 000453,Phones & Accessories,S0057,18520,0.3
+P000454,Phones item 000454,Phones & Accessories,S0057,1940,0.22
+P000455,Phones item 000455,Phones & Accessories,S0057,6630,0.26
+P000456,Phones item 000456,Phones & Accessories,S0057,9950,0.21
+P000457,Phones item 000457,Phones & Accessories,S0057,18350,0.42
+P000458,Beauty item 000458,Beauty & Personal Care,S0058,1610,0.28
+P000459,Beauty item 000459,Beauty & Personal Care,S0058,4510,0.88
+P000460,Beauty item 000460,Beauty & Personal Care,S0058,1160,0.25
+P000461,Beauty item 000461,Beauty & Personal Care,S0058,1920,0.28
+P000462,Beauty item 000462,Beauty & Personal Care,S0058,370,0.19
+P000463,Beauty item 000463,Beauty & Personal Care,S0058,500,0.32
+P000464,Beauty item 000464,Beauty & Personal Care,S0059,610,0.61
+P000465,Beauty item 000465,Beauty & Personal Care,S0059,2390,0.35
+P000466,Beauty item 000466,Beauty & Personal Care,S0059,1950,0.16
+P000467,Beauty item 000467,Beauty & Personal Care,S0059,1780,0.63
+P000468,Beauty item 000468,Beauty & Personal Care,S0059,1520,0.59
+P000469,Beauty item 000469,Beauty & Personal Care,S0059,770,0.31
+P000470,Beauty item 000470,Beauty & Personal Care,S0059,4160,0.73
+P000471,Beauty item 000471,Beauty & Personal Care,S0059,1220,0.4
+P000472,Beauty item 000472,Beauty & Personal Care,S0059,2880,0.14
+P000473,Beauty item 000473,Beauty & Personal Care,S0059,2450,0.29
+P000474,Electronics item 000474,Electronics,S0060,19110,2.48
+P000475,Electronics item 000475,Electronics,S0060,1170,2.93
+P000476,Electronics item 000476,Electronics,S0060,1670,2.8
+P000477,Electronics item 000477,Electronics,S0060,18780,8.49
+P000478,Electronics item 000478,Electronics,S0060,9970,1.44
+P000479,Electronics item 000479,Electronics,S0060,58820,2.07
+P000480,Electronics item 000480,Electronics,S0060,10840,3.14
+P000481,Electronics item 000481,Electronics,S0060,17320,1.62
+P000482,Fashion item 000482,Fashion,S0061,7760,0.6
+P000483,Fashion item 000483,Fashion,S0061,2330,0.35
+P000484,Fashion item 000484,Fashion,S0061,7030,0.69
+P000485,Fashion item 000485,Fashion,S0061,1730,0.44
+P000486,Fashion item 000486,Fashion,S0061,1570,0.47
+P000487,Fashion item 000487,Fashion,S0061,3600,0.37
+P000488,Phones item 000488,Phones & Accessories,S0062,12950,0.37
+P000489,Phones item 000489,Phones & Accessories,S0062,37220,0.81
+P000490,Phones item 000490,Phones & Accessories,S0062,3010,0.47
+P000491,Phones item 000491,Phones & Accessories,S0062,28600,0.37
+P000492,Phones item 000492,Phones & Accessories,S0062,4400,0.34
+P000493,Phones item 000493,Phones & Accessories,S0062,10000,0.49
+P000494,Phones item 000494,Phones & Accessories,S0062,49950,0.3
+P000495,Phones item 000495,Phones & Accessories,S0062,37880,0.63
+P000496,Phones item 000496,Phones & Accessories,S0062,5150,0.19
+P000497,Phones item 000497,Phones & Accessories,S0062,17160,0.11
+P000498,Phones item 000498,Phones & Accessories,S0062,18670,0.24
+P000499,Phones item 000499,Phones & Accessories,S0062,4690,0.17
+P000500,Phones item 000500,Phones & Accessories,S0063,10600,0.75
+P000501,Phones item 000501,Phones & Accessories,S0063,3760,0.34
+P000502,Phones item 000502,Phones & Accessories,S0063,9290,0.11
+P000503,Phones item 000503,Phones & Accessories,S0063,3680,0.14
+P000504,Phones item 000504,Phones & Accessories,S0063,6560,0.26
+P000505,Phones item 000505,Phones & Accessories,S0063,13980,0.2
+P000506,Phones item 000506,Phones & Accessories,S0063,5560,0.24
+P000507,Phones item 000507,Phones & Accessories,S0063,2250,0.48
+P000508,Phones item 000508,Phones & Accessories,S0063,16120,0.14
+P000509,Phones item 000509,Phones & Accessories,S0063,3700,0.32
+P000510,Phones item 000510,Phones & Accessories,S0063,4080,0.35
+P000511,Phones item 000511,Phones & Accessories,S0064,1700,0.23
+P000512,Phones item 000512,Phones & Accessories,S0064,3640,0.26
+P000513,Phones item 000513,Phones & Accessories,S0064,7170,0.22
+P000514,Phones item 000514,Phones & Accessories,S0064,1240,0.23
+P000515,Phones item 000515,Phones & Accessories,S0064,21420,0.24
+P000516,Phones item 000516,Phones & Accessories,S0064,8990,0.16
+P000517,Phones item 000517,Phones & Accessories,S0064,3850,0.23
+P000518,Phones item 000518,Phones & Accessories,S0064,18880,0.2
+P000519,Phones item 000519,Phones & Accessories,S0064,13510,0.4
+P000520,Phones item 000520,Phones & Accessories,S0064,3930,0.63
+P000521,Phones item 000521,Phones & Accessories,S0064,35490,0.3
+P000522,Groceries item 000522,Groceries,S0065,1050,1.75
+P000523,Groceries item 000523,Groceries,S0065,1590,0.75
+P000524,Groceries item 000524,Groceries,S0065,1780,1.2
+P000525,Groceries item 000525,Groceries,S0065,3140,3.24
+P000526,Groceries item 000526,Groceries,S0065,2150,4.11
+P000527,Groceries item 000527,Groceries,S0065,720,2.68
+P000528,Groceries item 000528,Groceries,S0065,1300,2.5
+P000529,Groceries item 000529,Groceries,S0065,1100,1.52
+P000530,Groceries item 000530,Groceries,S0065,510,3.09
+P000531,Home item 000531,Home & Kitchen,S0066,740,2.09
+P000532,Home item 000532,Home & Kitchen,S0066,4000,3.82
+P000533,Home item 000533,Home & Kitchen,S0066,1200,2.78
+P000534,Home item 000534,Home & Kitchen,S0066,2550,1.23
+P000535,Home item 000535,Home & Kitchen,S0066,11160,2.31
+P000536,Home item 000536,Home & Kitchen,S0066,1280,1.41
+P000537,Home item 000537,Home & Kitchen,S0066,950,1.51
+P000538,Home item 000538,Home & Kitchen,S0066,4070,3.46
+P000539,Home item 000539,Home & Kitchen,S0066,1430,1.22
+P000540,Home item 000540,Home & Kitchen,S0066,5490,2.22
+P000541,Home item 000541,Home & Kitchen,S0066,1970,1.16
+P000542,Phones item 000542,Phones & Accessories,S0067,6690,0.29
+P000543,Phones item 000543,Phones & Accessories,S0067,16780,0.33
+P000544,Groceries item 000544,Groceries,S0067,620,1.52
+P000545,Phones item 000545,Phones & Accessories,S0067,8770,0.34
+P000546,Phones item 000546,Phones & Accessories,S0067,13230,0.25
+P000547,Groceries item 000547,Groceries,S0067,1050,2.68
+P000548,Groceries item 000548,Groceries,S0067,1590,1.22
+P000549,Groceries item 000549,Groceries,S0067,1250,1.26
+P000550,Groceries item 000550,Groceries,S0067,1990,1.53
+P000551,Electronics item 000551,Electronics,S0068,3020,3.08
+P000552,Electronics item 000552,Electronics,S0068,17790,6.66
+P000553,Electronics item 000553,Electronics,S0068,2740,2.49
+P000554,Electronics item 000554,Electronics,S0068,30070,4.34
+P000555,Electronics item 000555,Electronics,S0068,6630,1.75
+P000556,Electronics item 000556,Electronics,S0068,17850,2.32
+P000557,Electronics item 000557,Electronics,S0069,28980,1.19
+P000558,Electronics item 000558,Electronics,S0069,10300,3.01
+P000559,Electronics item 000559,Electronics,S0069,4510,7.66
+P000560,Electronics item 000560,Electronics,S0069,81680,1.15
+P000561,Electronics item 000561,Electronics,S0069,1290,2.44
+P000562,Electronics item 000562,Electronics,S0070,52740,3.3
+P000563,Phones item 000563,Phones & Accessories,S0070,12550,0.26
+P000564,Electronics item 000564,Electronics,S0070,16640,1.78
+P000565,Electronics item 000565,Electronics,S0070,1800,1.02
+P000566,Phones item 000566,Phones & Accessories,S0070,4940,0.16
+P000567,Phones item 000567,Phones & Accessories,S0070,2380,0.25
+P000568,Electronics item 000568,Electronics,S0070,13490,2.49
+P000569,Phones item 000569,Phones & Accessories,S0070,7180,0.24
+P000570,Phones item 000570,Phones & Accessories,S0070,20220,0.24
+P000571,Fashion item 000571,Fashion,S0071,1060,0.41
+P000572,Fashion item 000572,Fashion,S0071,990,0.82
+P000573,Fashion item 000573,Fashion,S0071,500,0.63
+P000574,Fashion item 000574,Fashion,S0071,5310,0.62
+P000575,Fashion item 000575,Fashion,S0071,4960,0.46
+P000576,Fashion item 000576,Fashion,S0071,1720,0.43
+P000577,Fashion item 000577,Fashion,S0071,2270,0.26
+P000578,Electronics item 000578,Electronics,S0072,19550,1.48
+P000579,Electronics item 000579,Electronics,S0072,2730,3.59
+P000580,Electronics item 000580,Electronics,S0072,1740,2.97
+P000581,Electronics item 000581,Electronics,S0072,7570,2.83
+P000582,Electronics item 000582,Electronics,S0072,65980,4.19
+P000583,Electronics item 000583,Electronics,S0072,4100,6.67
+P000584,Electronics item 000584,Electronics,S0072,12870,2.19
+P000585,Electronics item 000585,Electronics,S0072,8660,4.6
+P000586,Electronics item 000586,Electronics,S0072,28590,4.96
+P000587,Phones item 000587,Phones & Accessories,S0073,86060,0.47
+P000588,Phones item 000588,Phones & Accessories,S0073,32770,0.38
+P000589,Phones item 000589,Phones & Accessories,S0073,15630,0.39
+P000590,Phones item 000590,Phones & Accessories,S0073,12730,0.22
+P000591,Phones item 000591,Phones & Accessories,S0073,8530,0.12
+P000592,Phones item 000592,Phones & Accessories,S0073,2630,0.2
+P000593,Phones item 000593,Phones & Accessories,S0073,10740,0.4
+P000594,Beauty item 000594,Beauty & Personal Care,S0074,3700,0.4
+P000595,Beauty item 000595,Beauty & Personal Care,S0074,970,0.35
+P000596,Beauty item 000596,Beauty & Personal Care,S0074,1950,0.47
+P000597,Beauty item 000597,Beauty & Personal Care,S0074,6110,0.36
+P000598,Beauty item 000598,Beauty & Personal Care,S0074,1570,0.38
+P000599,Beauty item 000599,Beauty & Personal Care,S0074,5280,0.28
+P000600,Beauty item 000600,Beauty & Personal Care,S0074,1170,0.24
+P000601,Beauty item 000601,Beauty & Personal Care,S0074,1960,0.6
+P000602,Beauty item 000602,Beauty & Personal Care,S0074,8150,0.51
+P000603,Beauty item 000603,Beauty & Personal Care,S0074,1970,0.29
+P000604,Home item 000604,Home & Kitchen,S0075,3790,3.7
+P000605,Home item 000605,Home & Kitchen,S0075,1280,3.0
+P000606,Home item 000606,Home & Kitchen,S0075,3010,1.62
+P000607,Home item 000607,Home & Kitchen,S0075,5370,3.39
+P000608,Home item 000608,Home & Kitchen,S0075,8540,7.2
+P000609,Home item 000609,Home & Kitchen,S0075,7460,3.04
+P000610,Home item 000610,Home & Kitchen,S0075,670,1.54
+P000611,Home item 000611,Home & Kitchen,S0075,3050,1.98
+P000612,Home item 000612,Home & Kitchen,S0075,7270,4.5
+P000613,Home item 000613,Home & Kitchen,S0075,5380,1.16
+P000614,Groceries item 000614,Groceries,S0076,1100,1.49
+P000615,Groceries item 000615,Groceries,S0076,1060,3.39
+P000616,Groceries item 000616,Groceries,S0076,1590,1.71
+P000617,Groceries item 000617,Groceries,S0076,860,1.49
+P000618,Groceries item 000618,Groceries,S0076,3110,0.95
+P000619,Groceries item 000619,Groceries,S0076,840,2.48
+P000620,Groceries item 000620,Groceries,S0076,900,2.97
+P000621,Groceries item 000621,Groceries,S0076,1690,2.13
+P000622,Groceries item 000622,Groceries,S0076,3220,2.74
+P000623,Home item 000623,Home & Kitchen,S0077,8250,3.4
+P000624,Home item 000624,Home & Kitchen,S0077,4080,3.08
+P000625,Home item 000625,Home & Kitchen,S0077,3570,4.4
+P000626,Home item 000626,Home & Kitchen,S0077,650,3.05
+P000627,Home item 000627,Home & Kitchen,S0077,2520,1.96
+P000628,Home item 000628,Home & Kitchen,S0077,2420,0.95
+P000629,Home item 000629,Home & Kitchen,S0077,9040,2.57
+P000630,Home item 000630,Home & Kitchen,S0077,2100,0.7
+P000631,Electronics item 000631,Electronics,S0078,8060,2.6
+P000632,Electronics item 000632,Electronics,S0078,4580,2.28
+P000633,Electronics item 000633,Electronics,S0078,25590,3.51
+P000634,Electronics item 000634,Electronics,S0078,6220,4.07
+P000635,Electronics item 000635,Electronics,S0078,24010,1.9
+P000636,Groceries item 000636,Groceries,S0079,1640,1.26
+P000637,Groceries item 000637,Groceries,S0079,1510,1.7
+P000638,Groceries item 000638,Groceries,S0079,290,1.44
+P000639,Groceries item 000639,Groceries,S0079,1650,0.99
+P000640,Groceries item 000640,Groceries,S0079,1480,1.38
+P000641,Phones item 000641,Phones & Accessories,S0080,3780,0.46
+P000642,Phones item 000642,Phones & Accessories,S0080,19130,0.32
+P000643,Electronics item 000643,Electronics,S0080,5120,2.11
+P000644,Electronics item 000644,Electronics,S0080,36010,3.23
+P000645,Phones item 000645,Phones & Accessories,S0080,6140,0.24
+P000646,Phones item 000646,Phones & Accessories,S0081,6850,0.37
+P000647,Phones item 000647,Phones & Accessories,S0081,10470,0.16
+P000648,Home item 000648,Home & Kitchen,S0081,5550,3.1
+P000649,Phones item 000649,Phones & Accessories,S0081,21810,0.2
+P000650,Home item 000650,Home & Kitchen,S0081,5190,3.54
+P000651,Phones item 000651,Phones & Accessories,S0081,1920,0.26
+P000652,Home item 000652,Home & Kitchen,S0081,3470,3.61
+P000653,Phones item 000653,Phones & Accessories,S0081,51790,0.35
+P000654,Phones item 000654,Phones & Accessories,S0081,5740,0.29
+P000655,Phones item 000655,Phones & Accessories,S0081,3280,0.4
+P000656,Phones item 000656,Phones & Accessories,S0082,19870,0.46
+P000657,Phones item 000657,Phones & Accessories,S0082,45710,0.38
+P000658,Phones item 000658,Phones & Accessories,S0082,2520,0.21
+P000659,Phones item 000659,Phones & Accessories,S0082,7410,0.42
+P000660,Phones item 000660,Phones & Accessories,S0082,3890,0.55
+P000661,Phones item 000661,Phones & Accessories,S0082,150000,0.41
+P000662,Phones item 000662,Phones & Accessories,S0082,19410,0.42
+P000663,Phones item 000663,Phones & Accessories,S0082,5650,0.4
+P000664,Phones item 000664,Phones & Accessories,S0082,1900,0.24
+P000665,Phones item 000665,Phones & Accessories,S0082,3540,0.55
+P000666,Phones item 000666,Phones & Accessories,S0082,14010,0.29
+P000667,Phones item 000667,Phones & Accessories,S0083,12200,0.5
+P000668,Phones item 000668,Phones & Accessories,S0083,11690,0.5
+P000669,Phones item 000669,Phones & Accessories,S0083,19520,0.43
+P000670,Phones item 000670,Phones & Accessories,S0083,8190,0.53
+P000671,Fashion item 000671,Fashion,S0084,2360,0.66
+P000672,Fashion item 000672,Fashion,S0084,1730,0.43
+P000673,Fashion item 000673,Fashion,S0084,4270,0.65
+P000674,Fashion item 000674,Fashion,S0084,3540,0.4
+P000675,Phones item 000675,Phones & Accessories,S0085,26700,0.43
+P000676,Phones item 000676,Phones & Accessories,S0085,15010,0.21
+P000677,Phones item 000677,Phones & Accessories,S0085,16740,0.32
+P000678,Phones item 000678,Phones & Accessories,S0085,4600,0.26
+P000679,Phones item 000679,Phones & Accessories,S0085,67730,0.29
+P000680,Phones item 000680,Phones & Accessories,S0085,33300,0.14
+P000681,Fashion item 000681,Fashion,S0086,2190,0.42
+P000682,Fashion item 000682,Fashion,S0086,2340,0.98
+P000683,Fashion item 000683,Fashion,S0086,2970,1.03
+P000684,Fashion item 000684,Fashion,S0086,770,0.42
+P000685,Fashion item 000685,Fashion,S0086,2960,0.41
+P000686,Fashion item 000686,Fashion,S0086,2330,0.65
+P000687,Fashion item 000687,Fashion,S0086,2780,0.77
+P000688,Fashion item 000688,Fashion,S0086,4330,0.39
+P000689,Electronics item 000689,Electronics,S0087,11400,3.32
+P000690,Electronics item 000690,Electronics,S0087,11330,3.34
+P000691,Electronics item 000691,Electronics,S0087,116390,6.6
+P000692,Electronics item 000692,Electronics,S0087,8760,2.45
+P000693,Electronics item 000693,Electronics,S0087,15550,2.38
+P000694,Fashion item 000694,Fashion,S0088,1530,0.32
+P000695,Fashion item 000695,Fashion,S0088,5320,0.26
+P000696,Fashion item 000696,Fashion,S0088,2910,0.25
+P000697,Fashion item 000697,Fashion,S0088,5260,0.42
+P000698,Home item 000698,Home & Kitchen,S0089,2740,1.29
+P000699,Electronics item 000699,Electronics,S0089,24180,6.0
+P000700,Home item 000700,Home & Kitchen,S0089,840,0.8
+P000701,Home item 000701,Home & Kitchen,S0089,870,3.08
+P000702,Beauty item 000702,Beauty & Personal Care,S0090,1010,1.35
+P000703,Beauty item 000703,Beauty & Personal Care,S0090,1560,0.31
+P000704,Beauty item 000704,Beauty & Personal Care,S0090,2490,0.47
+P000705,Beauty item 000705,Beauty & Personal Care,S0090,2340,0.64
+P000706,Beauty item 000706,Beauty & Personal Care,S0090,8170,0.6
+P000707,Beauty item 000707,Beauty & Personal Care,S0090,5840,0.23
+P000708,Beauty item 000708,Beauty & Personal Care,S0090,1260,0.47
+P000709,Beauty item 000709,Beauty & Personal Care,S0090,1080,0.33
+P000710,Beauty item 000710,Beauty & Personal Care,S0090,1260,0.25
+P000711,Beauty item 000711,Beauty & Personal Care,S0090,1350,0.3
+P000712,Home item 000712,Home & Kitchen,S0091,1320,3.11
+P000713,Home item 000713,Home & Kitchen,S0091,1140,1.41
+P000714,Home item 000714,Home & Kitchen,S0091,1400,1.18
+P000715,Home item 000715,Home & Kitchen,S0091,2090,1.46
+P000716,Home item 000716,Home & Kitchen,S0091,1600,2.18
+P000717,Home item 000717,Home & Kitchen,S0091,9490,1.71
+P000718,Home item 000718,Home & Kitchen,S0092,2960,2.33
+P000719,Home item 000719,Home & Kitchen,S0092,2420,2.63
+P000720,Home item 000720,Home & Kitchen,S0092,4460,1.24
+P000721,Home item 000721,Home & Kitchen,S0092,2240,2.6
+P000722,Home item 000722,Home & Kitchen,S0092,4210,2.29
+P000723,Home item 000723,Home & Kitchen,S0092,1780,1.57
+P000724,Home item 000724,Home & Kitchen,S0092,6560,2.76
+P000725,Home item 000725,Home & Kitchen,S0092,2220,3.2
+P000726,Home item 000726,Home & Kitchen,S0092,2340,1.78
+P000727,Home item 000727,Home & Kitchen,S0092,1850,5.35
+P000728,Groceries item 000728,Groceries,S0093,840,0.74
+P000729,Groceries item 000729,Groceries,S0093,450,2.47
+P000730,Groceries item 000730,Groceries,S0093,2840,2.04
+P000731,Groceries item 000731,Groceries,S0093,1170,2.12
+P000732,Home item 000732,Home & Kitchen,S0094,4740,3.58
+P000733,Home item 000733,Home & Kitchen,S0094,1680,1.41
+P000734,Home item 000734,Home & Kitchen,S0094,5340,2.24
+P000735,Home item 000735,Home & Kitchen,S0094,1160,2.02
+P000736,Home item 000736,Home & Kitchen,S0094,4250,2.09
+P000737,Home item 000737,Home & Kitchen,S0094,3510,3.62
+P000738,Home item 000738,Home & Kitchen,S0094,1200,0.91
+P000739,Home item 000739,Home & Kitchen,S0094,2730,5.34
+P000740,Home item 000740,Home & Kitchen,S0094,1910,4.49
+P000741,Home item 000741,Home & Kitchen,S0094,740,1.78
+P000742,Beauty item 000742,Beauty & Personal Care,S0095,6120,0.29
+P000743,Beauty item 000743,Beauty & Personal Care,S0095,1410,0.19
+P000744,Beauty item 000744,Beauty & Personal Care,S0095,1030,0.38
+P000745,Beauty item 000745,Beauty & Personal Care,S0095,1810,0.3
+P000746,Beauty item 000746,Beauty & Personal Care,S0095,4390,0.28
+P000747,Beauty item 000747,Beauty & Personal Care,S0095,1570,0.22
+P000748,Beauty item 000748,Beauty & Personal Care,S0095,2810,0.13
+P000749,Electronics item 000749,Electronics,S0096,3400,3.82
+P000750,Electronics item 000750,Electronics,S0096,36800,3.46
+P000751,Electronics item 000751,Electronics,S0096,53220,0.96
+P000752,Electronics item 000752,Electronics,S0096,1590,2.39
+P000753,Electronics item 000753,Electronics,S0097,16320,2.7
+P000754,Electronics item 000754,Electronics,S0097,6750,4.71
+P000755,Electronics item 000755,Electronics,S0097,22650,7.52
+P000756,Electronics item 000756,Electronics,S0097,24420,3.42
+P000757,Electronics item 000757,Electronics,S0097,10850,11.06
+P000758,Electronics item 000758,Electronics,S0097,12010,2.61
+P000759,Electronics item 000759,Electronics,S0097,39340,2.52
+P000760,Electronics item 000760,Electronics,S0097,22470,6.68
+P000761,Fashion item 000761,Fashion,S0098,1510,0.57
+P000762,Fashion item 000762,Fashion,S0098,1760,0.48
+P000763,Home item 000763,Home & Kitchen,S0098,4440,4.59
+P000764,Fashion item 000764,Fashion,S0098,3360,0.33
+P000765,Phones item 000765,Phones & Accessories,S0099,11830,0.34
+P000766,Phones item 000766,Phones & Accessories,S0099,8960,0.34
+P000767,Phones item 000767,Phones & Accessories,S0099,53820,0.18
+P000768,Phones item 000768,Phones & Accessories,S0099,4120,0.13
+P000769,Phones item 000769,Phones & Accessories,S0099,2960,0.24
+P000770,Fashion item 000770,Fashion,S0100,1010,0.32
+P000771,Fashion item 000771,Fashion,S0100,1000,0.67
+P000772,Fashion item 000772,Fashion,S0100,1090,1.04
+P000773,Fashion item 000773,Fashion,S0100,3360,0.52
+P000774,Fashion item 000774,Fashion,S0100,1690,0.51
+P000775,Electronics item 000775,Electronics,S0100,14480,1.88
+P000776,Fashion item 000776,Fashion,S0100,1700,1.55
+P000777,Fashion item 000777,Fashion,S0100,1920,0.43
+P000778,Electronics item 000778,Electronics,S0100,21990,3.15
+P000779,Electronics item 000779,Electronics,S0101,23650,1.22
+P000780,Electronics item 000780,Electronics,S0101,9510,2.67
+P000781,Electronics item 000781,Electronics,S0101,19570,1.14
+P000782,Electronics item 000782,Electronics,S0101,4860,2.4
+P000783,Electronics item 000783,Electronics,S0101,14880,1.67
+P000784,Phones item 000784,Phones & Accessories,S0102,9110,0.13
+P000785,Phones item 000785,Phones & Accessories,S0102,17640,0.32
+P000786,Phones item 000786,Phones & Accessories,S0102,16610,0.44
+P000787,Phones item 000787,Phones & Accessories,S0102,8670,0.27
+P000788,Phones item 000788,Phones & Accessories,S0102,1710,0.62
+P000789,Phones item 000789,Phones & Accessories,S0102,2930,0.16
+P000790,Phones item 000790,Phones & Accessories,S0102,6340,0.68
+P000791,Phones item 000791,Phones & Accessories,S0102,14540,0.67
+P000792,Phones item 000792,Phones & Accessories,S0102,18160,0.45
+P000793,Phones item 000793,Phones & Accessories,S0102,45240,0.22
+P000794,Phones item 000794,Phones & Accessories,S0102,15210,0.27
+P000795,Phones item 000795,Phones & Accessories,S0102,12720,0.53
+P000796,Fashion item 000796,Fashion,S0103,2130,0.83
+P000797,Fashion item 000797,Fashion,S0103,990,1.08
+P000798,Phones item 000798,Phones & Accessories,S0103,9690,0.2
+P000799,Phones item 000799,Phones & Accessories,S0103,23640,0.27
+P000800,Phones item 000800,Phones & Accessories,S0103,12490,0.23
+P000801,Fashion item 000801,Fashion,S0103,1580,0.4
+P000802,Fashion item 000802,Fashion,S0103,4750,0.33
+P000803,Fashion item 000803,Fashion,S0103,2980,0.43
+P000804,Fashion item 000804,Fashion,S0103,3980,0.8
+P000805,Home item 000805,Home & Kitchen,S0104,8390,1.12
+P000806,Home item 000806,Home & Kitchen,S0104,2380,1.77
+P000807,Home item 000807,Home & Kitchen,S0104,2080,7.32
+P000808,Home item 000808,Home & Kitchen,S0104,2050,1.01
+P000809,Home item 000809,Home & Kitchen,S0104,4740,2.05
+P000810,Home item 000810,Home & Kitchen,S0104,2230,7.62
+P000811,Home item 000811,Home & Kitchen,S0105,1000,2.11
+P000812,Phones item 000812,Phones & Accessories,S0105,13440,0.19
+P000813,Phones item 000813,Phones & Accessories,S0105,18870,0.25
+P000814,Phones item 000814,Phones & Accessories,S0105,16000,0.25
+P000815,Home item 000815,Home & Kitchen,S0105,840,4.35
+P000816,Home item 000816,Home & Kitchen,S0105,1340,2.69
+P000817,Phones item 000817,Phones & Accessories,S0106,2830,0.52
+P000818,Phones item 000818,Phones & Accessories,S0106,13020,0.32
+P000819,Phones item 000819,Phones & Accessories,S0106,5200,0.15
+P000820,Phones item 000820,Phones & Accessories,S0106,9550,0.66
+P000821,Phones item 000821,Phones & Accessories,S0106,13480,0.12
+P000822,Phones item 000822,Phones & Accessories,S0106,12890,0.26
+P000823,Phones item 000823,Phones & Accessories,S0106,65330,0.48
+P000824,Phones item 000824,Phones & Accessories,S0106,4750,0.24
+P000825,Phones item 000825,Phones & Accessories,S0106,3830,0.3
+P000826,Phones item 000826,Phones & Accessories,S0107,11330,0.35
+P000827,Phones item 000827,Phones & Accessories,S0107,12640,0.06
+P000828,Fashion item 000828,Fashion,S0107,1870,0.45
+P000829,Phones item 000829,Phones & Accessories,S0107,3820,0.25
+P000830,Fashion item 000830,Fashion,S0107,1210,0.72
+P000831,Phones item 000831,Phones & Accessories,S0107,7880,0.26
+P000832,Phones item 000832,Phones & Accessories,S0107,18700,0.86
+P000833,Phones item 000833,Phones & Accessories,S0108,1630,0.1
+P000834,Phones item 000834,Phones & Accessories,S0108,3230,0.71
+P000835,Phones item 000835,Phones & Accessories,S0108,32570,0.32
+P000836,Fashion item 000836,Fashion,S0108,2140,1.53
+P000837,Fashion item 000837,Fashion,S0108,3670,0.25
+P000838,Fashion item 000838,Fashion,S0108,2330,0.36
+P000839,Phones item 000839,Phones & Accessories,S0108,3610,0.19
+P000840,Fashion item 000840,Fashion,S0108,2770,0.21
+P000841,Electronics item 000841,Electronics,S0109,2800,1.81
+P000842,Electronics item 000842,Electronics,S0109,6360,4.23
+P000843,Electronics item 000843,Electronics,S0109,34870,2.52
+P000844,Electronics item 000844,Electronics,S0109,6470,2.02
+P000845,Electronics item 000845,Electronics,S0109,3890,2.21
+P000846,Electronics item 000846,Electronics,S0109,5510,2.57
+P000847,Electronics item 000847,Electronics,S0109,18850,1.67
+P000848,Beauty item 000848,Beauty & Personal Care,S0110,3230,0.24
+P000849,Beauty item 000849,Beauty & Personal Care,S0110,3160,0.65
+P000850,Beauty item 000850,Beauty & Personal Care,S0110,3980,0.25
+P000851,Beauty item 000851,Beauty & Personal Care,S0110,2550,0.44
+P000852,Beauty item 000852,Beauty & Personal Care,S0110,2320,0.5
+P000853,Beauty item 000853,Beauty & Personal Care,S0110,2510,0.32
+P000854,Beauty item 000854,Beauty & Personal Care,S0110,1340,0.48
+P000855,Beauty item 000855,Beauty & Personal Care,S0110,1100,0.15
+P000856,Beauty item 000856,Beauty & Personal Care,S0111,730,0.19
+P000857,Beauty item 000857,Beauty & Personal Care,S0111,1070,0.25
+P000858,Home item 000858,Home & Kitchen,S0111,12320,1.79
+P000859,Home item 000859,Home & Kitchen,S0111,6100,2.45
+P000860,Home item 000860,Home & Kitchen,S0111,1410,1.69
+P000861,Home item 000861,Home & Kitchen,S0111,2410,1.3
+P000862,Home item 000862,Home & Kitchen,S0111,2930,1.94
+P000863,Home item 000863,Home & Kitchen,S0111,2930,3.52
+P000864,Home item 000864,Home & Kitchen,S0111,3250,1.73
+P000865,Home item 000865,Home & Kitchen,S0112,5190,2.36
+P000866,Home item 000866,Home & Kitchen,S0112,2850,1.45
+P000867,Home item 000867,Home & Kitchen,S0112,5610,1.76
+P000868,Home item 000868,Home & Kitchen,S0112,5020,2.53
+P000869,Home item 000869,Home & Kitchen,S0112,2430,0.89
+P000870,Beauty item 000870,Beauty & Personal Care,S0113,2970,0.3
+P000871,Groceries item 000871,Groceries,S0113,1200,2.16
+P000872,Groceries item 000872,Groceries,S0113,1200,1.71
+P000873,Beauty item 000873,Beauty & Personal Care,S0113,1200,0.31
+P000874,Groceries item 000874,Groceries,S0113,1400,2.37
+P000875,Beauty item 000875,Beauty & Personal Care,S0113,2920,0.64
+P000876,Groceries item 000876,Groceries,S0113,1850,1.37
+P000877,Beauty item 000877,Beauty & Personal Care,S0113,1690,0.41
+P000878,Groceries item 000878,Groceries,S0113,1180,5.17
+P000879,Beauty item 000879,Beauty & Personal Care,S0113,2210,0.27
+P000880,Groceries item 000880,Groceries,S0113,1580,1.47
+P000881,Beauty item 000881,Beauty & Personal Care,S0113,3060,0.42
+P000882,Fashion item 000882,Fashion,S0114,1250,0.77
+P000883,Groceries item 000883,Groceries,S0114,740,7.09
+P000884,Groceries item 000884,Groceries,S0114,2510,3.55
+P000885,Fashion item 000885,Fashion,S0114,4560,0.32
+P000886,Groceries item 000886,Groceries,S0114,300,2.83
+P000887,Fashion item 000887,Fashion,S0114,1480,0.77
+P000888,Groceries item 000888,Groceries,S0114,1190,2.69
+P000889,Groceries item 000889,Groceries,S0114,1450,1.51
+P000890,Groceries item 000890,Groceries,S0114,1080,0.91
+P000891,Fashion item 000891,Fashion,S0114,3430,1.28
+P000892,Groceries item 000892,Groceries,S0114,1630,3.06
+P000893,Groceries item 000893,Groceries,S0114,1310,2.41
+P000894,Phones item 000894,Phones & Accessories,S0115,4500,0.32
+P000895,Fashion item 000895,Fashion,S0115,1630,0.46
+P000896,Phones item 000896,Phones & Accessories,S0115,3070,0.57
+P000897,Phones item 000897,Phones & Accessories,S0115,14500,0.16
+P000898,Fashion item 000898,Fashion,S0115,3250,0.55
+P000899,Home item 000899,Home & Kitchen,S0116,1680,1.93
+P000900,Home item 000900,Home & Kitchen,S0116,26630,4.01
+P000901,Home item 000901,Home & Kitchen,S0116,3550,4.44
+P000902,Home item 000902,Home & Kitchen,S0116,4440,5.42
+P000903,Home item 000903,Home & Kitchen,S0116,7200,1.11
+P000904,Home item 000904,Home & Kitchen,S0116,1710,2.87
+P000905,Home item 000905,Home & Kitchen,S0116,2610,2.01
+P000906,Home item 000906,Home & Kitchen,S0116,1970,2.01
+P000907,Home item 000907,Home & Kitchen,S0116,1350,1.59
+P000908,Fashion item 000908,Fashion,S0117,1660,0.2
+P000909,Fashion item 000909,Fashion,S0117,1810,0.89
+P000910,Fashion item 000910,Fashion,S0117,780,1.42
+P000911,Fashion item 000911,Fashion,S0117,7830,0.29
+P000912,Fashion item 000912,Fashion,S0117,3700,0.64
+P000913,Fashion item 000913,Fashion,S0117,3800,0.46
+P000914,Fashion item 000914,Fashion,S0117,2970,0.5
+P000915,Fashion item 000915,Fashion,S0118,3610,0.72
+P000916,Fashion item 000916,Fashion,S0118,1010,0.6
+P000917,Fashion item 000917,Fashion,S0118,2870,0.64
+P000918,Fashion item 000918,Fashion,S0118,2260,0.33
+P000919,Fashion item 000919,Fashion,S0118,1130,0.68
+P000920,Home item 000920,Home & Kitchen,S0119,4000,6.36
+P000921,Home item 000921,Home & Kitchen,S0119,3390,1.07
+P000922,Home item 000922,Home & Kitchen,S0119,1630,2.31
+P000923,Home item 000923,Home & Kitchen,S0119,1540,2.01
+P000924,Home item 000924,Home & Kitchen,S0119,4910,1.03
+P000925,Home item 000925,Home & Kitchen,S0119,3650,3.5
+P000926,Home item 000926,Home & Kitchen,S0119,1510,3.09
+P000927,Home item 000927,Home & Kitchen,S0119,4060,5.23
+P000928,Beauty item 000928,Beauty & Personal Care,S0120,1490,1.25
+P000929,Beauty item 000929,Beauty & Personal Care,S0120,2110,0.33
+P000930,Beauty item 000930,Beauty & Personal Care,S0120,1580,0.75
+P000931,Beauty item 000931,Beauty & Personal Care,S0120,1510,0.78
+P000932,Beauty item 000932,Beauty & Personal Care,S0120,2560,0.33
+P000933,Beauty item 000933,Beauty & Personal Care,S0120,2290,1.41
+P000934,Beauty item 000934,Beauty & Personal Care,S0120,3570,0.19
+P000935,Beauty item 000935,Beauty & Personal Care,S0120,310,0.28
+P000936,Beauty item 000936,Beauty & Personal Care,S0120,1760,0.29
+P000937,Beauty item 000937,Beauty & Personal Care,S0120,2290,0.56
+P000938,Beauty item 000938,Beauty & Personal Care,S0120,1410,0.64
+P000939,Home item 000939,Home & Kitchen,S0121,1110,2.87
+P000940,Home item 000940,Home & Kitchen,S0121,1050,4.12
+P000941,Home item 000941,Home & Kitchen,S0121,2510,3.47
+P000942,Home item 000942,Home & Kitchen,S0121,1210,2.08
+P000943,Home item 000943,Home & Kitchen,S0121,7020,1.98
+P000944,Home item 000944,Home & Kitchen,S0121,2650,2.42
+P000945,Home item 000945,Home & Kitchen,S0121,4500,2.25
+P000946,Home item 000946,Home & Kitchen,S0121,2580,2.4
+P000947,Home item 000947,Home & Kitchen,S0121,1320,3.15
+P000948,Home item 000948,Home & Kitchen,S0121,1390,2.59
+P000949,Home item 000949,Home & Kitchen,S0121,7500,2.77
+P000950,Groceries item 000950,Groceries,S0122,920,1.43
+P000951,Groceries item 000951,Groceries,S0122,1190,2.39
+P000952,Groceries item 000952,Groceries,S0122,1700,1.22
+P000953,Groceries item 000953,Groceries,S0122,1150,2.55
+P000954,Groceries item 000954,Groceries,S0122,2050,1.15
+P000955,Groceries item 000955,Groceries,S0122,3460,3.42
+P000956,Groceries item 000956,Groceries,S0122,740,3.09
+P000957,Phones item 000957,Phones & Accessories,S0123,40980,0.5
+P000958,Phones item 000958,Phones & Accessories,S0123,29670,0.28
+P000959,Phones item 000959,Phones & Accessories,S0123,10680,0.14
+P000960,Electronics item 000960,Electronics,S0123,2660,14.55
+P000961,Electronics item 000961,Electronics,S0123,9380,9.77
+P000962,Phones item 000962,Phones & Accessories,S0123,4160,0.4
+P000963,Electronics item 000963,Electronics,S0123,8120,1.35
+P000964,Beauty item 000964,Beauty & Personal Care,S0124,830,0.14
+P000965,Beauty item 000965,Beauty & Personal Care,S0124,630,0.33
+P000966,Beauty item 000966,Beauty & Personal Care,S0124,2680,0.46
+P000967,Beauty item 000967,Beauty & Personal Care,S0124,1390,0.21
+P000968,Beauty item 000968,Beauty & Personal Care,S0124,430,0.33
+P000969,Beauty item 000969,Beauty & Personal Care,S0124,2670,0.18
+P000970,Beauty item 000970,Beauty & Personal Care,S0124,1670,0.62
+P000971,Beauty item 000971,Beauty & Personal Care,S0125,1820,1.23
+P000972,Beauty item 000972,Beauty & Personal Care,S0125,1000,0.31
+P000973,Beauty item 000973,Beauty & Personal Care,S0125,980,0.35
+P000974,Beauty item 000974,Beauty & Personal Care,S0125,2210,0.58
+P000975,Beauty item 000975,Beauty & Personal Care,S0125,1180,0.29
+P000976,Beauty item 000976,Beauty & Personal Care,S0125,1850,0.3
+P000977,Beauty item 000977,Beauty & Personal Care,S0125,2170,0.23
+P000978,Beauty item 000978,Beauty & Personal Care,S0125,1230,0.34
+P000979,Beauty item 000979,Beauty & Personal Care,S0125,770,0.49
+P000980,Beauty item 000980,Beauty & Personal Care,S0125,1230,0.32
+P000981,Beauty item 000981,Beauty & Personal Care,S0125,640,0.53
+P000982,Home item 000982,Home & Kitchen,S0126,5810,2.0
+P000983,Home item 000983,Home & Kitchen,S0126,2190,2.59
+P000984,Electronics item 000984,Electronics,S0126,9180,2.51
+P000985,Electronics item 000985,Electronics,S0126,17740,4.83
+P000986,Home item 000986,Home & Kitchen,S0126,2820,2.66
+P000987,Home item 000987,Home & Kitchen,S0126,910,2.96
+P000988,Electronics item 000988,Electronics,S0126,16020,3.18
+P000989,Electronics item 000989,Electronics,S0126,15830,2.0
+P000990,Home item 000990,Home & Kitchen,S0126,9150,2.25
+P000991,Electronics item 000991,Electronics,S0126,6440,1.82
+P000992,Home item 000992,Home & Kitchen,S0126,7090,1.86
+P000993,Home item 000993,Home & Kitchen,S0126,2530,3.34
+P000994,Fashion item 000994,Fashion,S0127,1390,0.29
+P000995,Fashion item 000995,Fashion,S0127,2760,1.07
+P000996,Fashion item 000996,Fashion,S0127,1820,0.67
+P000997,Fashion item 000997,Fashion,S0127,1240,0.83
+P000998,Fashion item 000998,Fashion,S0127,1410,0.54
+P000999,Fashion item 000999,Fashion,S0127,4630,0.27
+P001000,Fashion item 001000,Fashion,S0127,2090,0.33
+P001001,Fashion item 001001,Fashion,S0127,1380,0.39
+P001002,Fashion item 001002,Fashion,S0127,1170,0.3
+P001003,Fashion item 001003,Fashion,S0127,2780,0.58
+P001004,Fashion item 001004,Fashion,S0127,2140,0.34
+P001005,Phones item 001005,Phones & Accessories,S0128,7730,0.3
+P001006,Phones item 001006,Phones & Accessories,S0128,12420,0.49
+P001007,Phones item 001007,Phones & Accessories,S0128,9790,0.18
+P001008,Phones item 001008,Phones & Accessories,S0128,4550,0.33
+P001009,Phones item 001009,Phones & Accessories,S0128,50370,0.5
+P001010,Electronics item 001010,Electronics,S0129,8030,3.44
+P001011,Electronics item 001011,Electronics,S0129,8750,1.67
+P001012,Electronics item 001012,Electronics,S0129,27850,3.19
+P001013,Home item 001013,Home & Kitchen,S0129,1190,2.67
+P001014,Home item 001014,Home & Kitchen,S0129,1130,2.3
+P001015,Electronics item 001015,Electronics,S0129,3090,3.85
+P001016,Home item 001016,Home & Kitchen,S0129,8960,1.52
+P001017,Home item 001017,Home & Kitchen,S0129,2890,2.26
+P001018,Home item 001018,Home & Kitchen,S0129,7050,2.34
+P001019,Electronics item 001019,Electronics,S0129,19050,6.31
+P001020,Fashion item 001020,Fashion,S0130,950,0.35
+P001021,Fashion item 001021,Fashion,S0130,1290,0.47
+P001022,Fashion item 001022,Fashion,S0130,1470,0.61
+P001023,Fashion item 001023,Fashion,S0130,2710,0.46
+P001024,Fashion item 001024,Fashion,S0130,1240,0.43
+P001025,Fashion item 001025,Fashion,S0130,2130,0.21
+P001026,Fashion item 001026,Fashion,S0130,4390,0.4
+P001027,Fashion item 001027,Fashion,S0130,5320,0.66
+P001028,Fashion item 001028,Fashion,S0131,2440,0.3
+P001029,Fashion item 001029,Fashion,S0131,2240,0.37
+P001030,Fashion item 001030,Fashion,S0131,7880,0.82
+P001031,Fashion item 001031,Fashion,S0131,1880,1.19
+P001032,Fashion item 001032,Fashion,S0131,3330,2.1
+P001033,Fashion item 001033,Fashion,S0131,1620,0.58
+P001034,Fashion item 001034,Fashion,S0131,970,0.43
+P001035,Fashion item 001035,Fashion,S0131,970,0.48
+P001036,Fashion item 001036,Fashion,S0132,3700,0.73
+P001037,Groceries item 001037,Groceries,S0132,1830,4.42
+P001038,Fashion item 001038,Fashion,S0132,1670,0.35
+P001039,Fashion item 001039,Fashion,S0132,2430,0.6
+P001040,Electronics item 001040,Electronics,S0133,1940,1.84
+P001041,Electronics item 001041,Electronics,S0133,14650,6.1
+P001042,Electronics item 001042,Electronics,S0133,3490,5.13
+P001043,Electronics item 001043,Electronics,S0133,22440,3.29
+P001044,Electronics item 001044,Electronics,S0133,2210,2.49
+P001045,Electronics item 001045,Electronics,S0133,2760,2.24
+P001046,Electronics item 001046,Electronics,S0133,2900,2.34
+P001047,Phones item 001047,Phones & Accessories,S0134,1280,0.34
+P001048,Phones item 001048,Phones & Accessories,S0134,5680,0.43
+P001049,Phones item 001049,Phones & Accessories,S0134,17350,0.19
+P001050,Phones item 001050,Phones & Accessories,S0134,17570,0.16
+P001051,Fashion item 001051,Fashion,S0135,2130,0.9
+P001052,Fashion item 001052,Fashion,S0135,920,0.83
+P001053,Fashion item 001053,Fashion,S0135,680,0.4
+P001054,Fashion item 001054,Fashion,S0135,3600,0.37
+P001055,Fashion item 001055,Fashion,S0135,870,0.78
+P001056,Fashion item 001056,Fashion,S0135,2410,0.37
+P001057,Fashion item 001057,Fashion,S0135,790,0.71
+P001058,Fashion item 001058,Fashion,S0135,1950,0.52
+P001059,Fashion item 001059,Fashion,S0135,2670,0.49
+P001060,Fashion item 001060,Fashion,S0135,3040,0.95
+P001061,Groceries item 001061,Groceries,S0136,1870,1.0
+P001062,Groceries item 001062,Groceries,S0136,2190,2.02
+P001063,Groceries item 001063,Groceries,S0136,710,0.87
+P001064,Groceries item 001064,Groceries,S0136,1050,1.12
+P001065,Groceries item 001065,Groceries,S0136,1490,4.35
+P001066,Groceries item 001066,Groceries,S0136,1170,3.17
+P001067,Groceries item 001067,Groceries,S0136,610,2.03
+P001068,Groceries item 001068,Groceries,S0136,1550,2.24
+P001069,Groceries item 001069,Groceries,S0137,1440,0.85
+P001070,Groceries item 001070,Groceries,S0137,1400,1.53
+P001071,Groceries item 001071,Groceries,S0137,860,0.87
+P001072,Groceries item 001072,Groceries,S0137,1170,2.28
+P001073,Home item 001073,Home & Kitchen,S0137,1400,1.63
+P001074,Home item 001074,Home & Kitchen,S0138,5200,1.61
+P001075,Home item 001075,Home & Kitchen,S0138,3200,2.2
+P001076,Home item 001076,Home & Kitchen,S0138,3790,4.85
+P001077,Home item 001077,Home & Kitchen,S0138,7750,2.18
+P001078,Home item 001078,Home & Kitchen,S0138,4330,2.17
+P001079,Home item 001079,Home & Kitchen,S0138,4840,2.46
+P001080,Electronics item 001080,Electronics,S0139,13290,2.56
+P001081,Electronics item 001081,Electronics,S0139,5800,2.78
+P001082,Electronics item 001082,Electronics,S0139,6210,1.65
+P001083,Electronics item 001083,Electronics,S0139,9070,2.5
+P001084,Electronics item 001084,Electronics,S0139,12370,6.68
+P001085,Electronics item 001085,Electronics,S0139,5230,1.44
+P001086,Electronics item 001086,Electronics,S0139,150000,1.94
+P001087,Electronics item 001087,Electronics,S0139,6460,3.83
+P001088,Electronics item 001088,Electronics,S0139,23530,1.47
+P001089,Electronics item 001089,Electronics,S0139,7290,3.92
+P001090,Fashion item 001090,Fashion,S0140,3340,0.58
+P001091,Fashion item 001091,Fashion,S0140,1990,0.53
+P001092,Fashion item 001092,Fashion,S0140,1290,0.31
+P001093,Fashion item 001093,Fashion,S0140,3520,0.63
+P001094,Home item 001094,Home & Kitchen,S0141,4670,1.91
+P001095,Home item 001095,Home & Kitchen,S0141,3060,8.54
+P001096,Home item 001096,Home & Kitchen,S0141,2010,3.34
+P001097,Home item 001097,Home & Kitchen,S0141,4100,2.31
+P001098,Home item 001098,Home & Kitchen,S0141,4970,2.02
+P001099,Home item 001099,Home & Kitchen,S0141,3200,2.05
+P001100,Phones item 001100,Phones & Accessories,S0142,2050,0.26
+P001101,Phones item 001101,Phones & Accessories,S0142,4470,0.5
+P001102,Phones item 001102,Phones & Accessories,S0142,3900,0.31
+P001103,Phones item 001103,Phones & Accessories,S0142,3620,0.44
+P001104,Phones item 001104,Phones & Accessories,S0142,7740,0.21
+P001105,Phones item 001105,Phones & Accessories,S0142,6150,0.28
+P001106,Phones item 001106,Phones & Accessories,S0142,37960,0.22
+P001107,Phones item 001107,Phones & Accessories,S0142,21350,0.15
+P001108,Phones item 001108,Phones & Accessories,S0143,1180,0.19
+P001109,Groceries item 001109,Groceries,S0143,920,2.76
+P001110,Groceries item 001110,Groceries,S0143,1480,0.88
+P001111,Phones item 001111,Phones & Accessories,S0143,4090,0.38
+P001112,Groceries item 001112,Groceries,S0143,2710,2.89
+P001113,Phones item 001113,Phones & Accessories,S0143,7970,0.23
+P001114,Phones item 001114,Phones & Accessories,S0144,1510,0.23
+P001115,Phones item 001115,Phones & Accessories,S0144,16280,0.28
+P001116,Groceries item 001116,Groceries,S0144,2690,2.71
+P001117,Phones item 001117,Phones & Accessories,S0144,3430,0.32
+P001118,Groceries item 001118,Groceries,S0144,1080,1.86
+P001119,Phones item 001119,Phones & Accessories,S0144,7570,0.19
+P001120,Groceries item 001120,Groceries,S0144,1190,1.71
+P001121,Phones item 001121,Phones & Accessories,S0144,10970,0.16
+P001122,Groceries item 001122,Groceries,S0145,1860,2.76
+P001123,Electronics item 001123,Electronics,S0145,32670,1.58
+P001124,Electronics item 001124,Electronics,S0145,4810,2.46
+P001125,Groceries item 001125,Groceries,S0145,1250,1.55
+P001126,Groceries item 001126,Groceries,S0145,1500,1.7
+P001127,Electronics item 001127,Electronics,S0145,22620,3.04
+P001128,Groceries item 001128,Groceries,S0145,1710,2.73
+P001129,Phones item 001129,Phones & Accessories,S0146,3000,0.14
+P001130,Fashion item 001130,Fashion,S0146,3630,0.79
+P001131,Fashion item 001131,Fashion,S0146,3460,0.41
+P001132,Phones item 001132,Phones & Accessories,S0146,5480,0.88
+P001133,Fashion item 001133,Fashion,S0146,860,1.04
+P001134,Phones item 001134,Phones & Accessories,S0146,16140,0.43
+P001135,Fashion item 001135,Fashion,S0146,6260,0.31
+P001136,Fashion item 001136,Fashion,S0146,1890,1.45
+P001137,Phones item 001137,Phones & Accessories,S0146,6530,0.58
+P001138,Phones item 001138,Phones & Accessories,S0146,32320,0.7
+P001139,Phones item 001139,Phones & Accessories,S0146,14720,0.71
+P001140,Phones item 001140,Phones & Accessories,S0147,19210,0.21
+P001141,Phones item 001141,Phones & Accessories,S0147,5360,0.37
+P001142,Phones item 001142,Phones & Accessories,S0147,9170,0.27
+P001143,Phones item 001143,Phones & Accessories,S0147,8890,0.36
+P001144,Phones item 001144,Phones & Accessories,S0147,4980,0.17
+P001145,Phones item 001145,Phones & Accessories,S0147,5600,0.16
+P001146,Phones item 001146,Phones & Accessories,S0147,50860,0.52
+P001147,Phones item 001147,Phones & Accessories,S0147,7120,0.17
+P001148,Phones item 001148,Phones & Accessories,S0148,19050,0.35
+P001149,Phones item 001149,Phones & Accessories,S0148,30760,0.18
+P001150,Phones item 001150,Phones & Accessories,S0148,3610,0.11
+P001151,Phones item 001151,Phones & Accessories,S0148,7000,0.27
+P001152,Phones item 001152,Phones & Accessories,S0148,34690,0.09
+P001153,Electronics item 001153,Electronics,S0149,9140,2.55
+P001154,Electronics item 001154,Electronics,S0149,2450,2.27
+P001155,Electronics item 001155,Electronics,S0149,20000,3.66
+P001156,Electronics item 001156,Electronics,S0149,8150,6.99
+P001157,Electronics item 001157,Electronics,S0149,4540,0.83
+P001158,Electronics item 001158,Electronics,S0149,15010,4.61
+P001159,Electronics item 001159,Electronics,S0149,2580,3.16
+P001160,Electronics item 001160,Electronics,S0149,12250,2.65
+P001161,Home item 001161,Home & Kitchen,S0150,1150,2.37
+P001162,Electronics item 001162,Electronics,S0150,14540,5.02
+P001163,Home item 001163,Home & Kitchen,S0150,2560,1.74
+P001164,Home item 001164,Home & Kitchen,S0150,6950,1.16
+P001165,Electronics item 001165,Electronics,S0150,48640,2.59
+P001166,Home item 001166,Home & Kitchen,S0150,7840,1.62
+P001167,Home item 001167,Home & Kitchen,S0150,5330,1.06
+P001168,Electronics item 001168,Electronics,S0150,26940,2.01
+P001169,Home item 001169,Home & Kitchen,S0150,3310,3.73
+P001170,Beauty item 001170,Beauty & Personal Care,S0151,4200,0.3
+P001171,Beauty item 001171,Beauty & Personal Care,S0151,1740,0.51
+P001172,Beauty item 001172,Beauty & Personal Care,S0151,890,0.39
+P001173,Beauty item 001173,Beauty & Personal Care,S0151,1680,0.33
+P001174,Beauty item 001174,Beauty & Personal Care,S0151,740,0.41
+P001175,Beauty item 001175,Beauty & Personal Care,S0151,530,0.32
+P001176,Beauty item 001176,Beauty & Personal Care,S0151,970,0.28
+P001177,Beauty item 001177,Beauty & Personal Care,S0151,2140,1.03
+P001178,Beauty item 001178,Beauty & Personal Care,S0151,910,0.53
+P001179,Beauty item 001179,Beauty & Personal Care,S0151,1220,0.21
+P001180,Beauty item 001180,Beauty & Personal Care,S0151,1250,0.59
+P001181,Beauty item 001181,Beauty & Personal Care,S0151,1090,0.34
+P001182,Fashion item 001182,Fashion,S0152,5730,0.84
+P001183,Fashion item 001183,Fashion,S0152,2930,0.41
+P001184,Fashion item 001184,Fashion,S0152,900,0.38
+P001185,Fashion item 001185,Fashion,S0152,4050,0.74
+P001186,Fashion item 001186,Fashion,S0152,1370,0.48
+P001187,Fashion item 001187,Fashion,S0152,2550,0.86
+P001188,Fashion item 001188,Fashion,S0152,2360,0.25
+P001189,Fashion item 001189,Fashion,S0152,4150,0.67
+P001190,Fashion item 001190,Fashion,S0152,2230,0.42
+P001191,Fashion item 001191,Fashion,S0152,3230,0.48
+P001192,Beauty item 001192,Beauty & Personal Care,S0153,2520,0.13
+P001193,Electronics item 001193,Electronics,S0153,22950,1.74
+P001194,Electronics item 001194,Electronics,S0153,2530,2.76
+P001195,Beauty item 001195,Beauty & Personal Care,S0153,2640,0.08
+P001196,Beauty item 001196,Beauty & Personal Care,S0153,1350,0.58
+P001197,Electronics item 001197,Electronics,S0153,27950,1.83
+P001198,Electronics item 001198,Electronics,S0153,8750,1.24
+P001199,Beauty item 001199,Beauty & Personal Care,S0153,4210,0.94
+P001200,Home item 001200,Home & Kitchen,S0154,7570,5.31
+P001201,Groceries item 001201,Groceries,S0154,1960,3.25
+P001202,Home item 001202,Home & Kitchen,S0154,3710,1.79
+P001203,Home item 001203,Home & Kitchen,S0154,4110,2.94
+P001204,Phones item 001204,Phones & Accessories,S0155,30060,0.23
+P001205,Fashion item 001205,Fashion,S0155,2160,0.77
+P001206,Fashion item 001206,Fashion,S0155,2330,0.7
+P001207,Fashion item 001207,Fashion,S0155,2970,0.49
+P001208,Fashion item 001208,Fashion,S0155,1720,0.31
+P001209,Fashion item 001209,Fashion,S0155,960,0.46
+P001210,Fashion item 001210,Fashion,S0155,1780,0.18
+P001211,Fashion item 001211,Fashion,S0155,4680,0.56
+P001212,Fashion item 001212,Fashion,S0155,1230,0.4
+P001213,Home item 001213,Home & Kitchen,S0156,5290,2.41
+P001214,Home item 001214,Home & Kitchen,S0156,1130,8.14
+P001215,Home item 001215,Home & Kitchen,S0156,2710,4.48
+P001216,Home item 001216,Home & Kitchen,S0156,1430,3.58
+P001217,Home item 001217,Home & Kitchen,S0156,6150,2.34
+P001218,Home item 001218,Home & Kitchen,S0156,2200,1.87
+P001219,Home item 001219,Home & Kitchen,S0156,510,1.68
+P001220,Home item 001220,Home & Kitchen,S0156,5200,1.7
+P001221,Electronics item 001221,Electronics,S0157,82570,3.64
+P001222,Electronics item 001222,Electronics,S0157,13090,4.55
+P001223,Phones item 001223,Phones & Accessories,S0157,14170,0.68
+P001224,Electronics item 001224,Electronics,S0157,14670,2.36
+P001225,Electronics item 001225,Electronics,S0157,6190,2.54
+P001226,Phones item 001226,Phones & Accessories,S0157,8810,0.38
+P001227,Electronics item 001227,Electronics,S0157,3270,2.52
+P001228,Electronics item 001228,Electronics,S0157,12980,6.12
+P001229,Electronics item 001229,Electronics,S0157,31330,2.24
+P001230,Electronics item 001230,Electronics,S0157,15210,3.89
+P001231,Phones item 001231,Phones & Accessories,S0157,7610,0.47
+P001232,Phones item 001232,Phones & Accessories,S0158,3930,0.17
+P001233,Phones item 001233,Phones & Accessories,S0158,15680,0.18
+P001234,Phones item 001234,Phones & Accessories,S0158,17210,0.37
+P001235,Phones item 001235,Phones & Accessories,S0158,8970,0.1
+P001236,Phones item 001236,Phones & Accessories,S0158,18800,0.4
+P001237,Phones item 001237,Phones & Accessories,S0158,81530,0.23
+P001238,Phones item 001238,Phones & Accessories,S0158,28500,0.64
+P001239,Phones item 001239,Phones & Accessories,S0158,52060,0.43
+P001240,Phones item 001240,Phones & Accessories,S0158,33790,0.3
+P001241,Phones item 001241,Phones & Accessories,S0158,11310,0.18
+P001242,Phones item 001242,Phones & Accessories,S0158,1340,0.45
+P001243,Home item 001243,Home & Kitchen,S0159,3830,4.92
+P001244,Home item 001244,Home & Kitchen,S0159,2330,5.93
+P001245,Home item 001245,Home & Kitchen,S0159,8060,6.41
+P001246,Home item 001246,Home & Kitchen,S0159,1900,0.97
+P001247,Phones item 001247,Phones & Accessories,S0160,8190,0.43
+P001248,Phones item 001248,Phones & Accessories,S0160,4620,0.55
+P001249,Phones item 001249,Phones & Accessories,S0160,27210,0.2
+P001250,Phones item 001250,Phones & Accessories,S0160,9450,0.29
+P001251,Phones item 001251,Phones & Accessories,S0160,7540,0.41
+P001252,Phones item 001252,Phones & Accessories,S0160,12100,0.34
+P001253,Phones item 001253,Phones & Accessories,S0160,2770,0.44
+P001254,Electronics item 001254,Electronics,S0161,2940,1.94
+P001255,Electronics item 001255,Electronics,S0161,150000,1.35
+P001256,Electronics item 001256,Electronics,S0161,2900,2.42
+P001257,Electronics item 001257,Electronics,S0161,13930,1.72
+P001258,Groceries item 001258,Groceries,S0162,1130,0.45
+P001259,Groceries item 001259,Groceries,S0162,4500,1.2
+P001260,Groceries item 001260,Groceries,S0162,3840,4.02
+P001261,Groceries item 001261,Groceries,S0162,1490,2.01
+P001262,Groceries item 001262,Groceries,S0162,1110,1.84
+P001263,Groceries item 001263,Groceries,S0162,2370,4.56
+P001264,Home item 001264,Home & Kitchen,S0163,1900,2.06
+P001265,Home item 001265,Home & Kitchen,S0163,4700,1.32
+P001266,Home item 001266,Home & Kitchen,S0163,4900,2.99
+P001267,Home item 001267,Home & Kitchen,S0163,7510,2.86
+P001268,Home item 001268,Home & Kitchen,S0163,3700,2.08
+P001269,Home item 001269,Home & Kitchen,S0163,960,2.48
+P001270,Home item 001270,Home & Kitchen,S0163,6830,2.79
+P001271,Home item 001271,Home & Kitchen,S0163,5420,1.86
+P001272,Home item 001272,Home & Kitchen,S0163,4140,4.83
+P001273,Home item 001273,Home & Kitchen,S0163,1940,1.34
+P001274,Home item 001274,Home & Kitchen,S0163,830,3.03
+P001275,Home item 001275,Home & Kitchen,S0163,6970,1.62
+P001276,Home item 001276,Home & Kitchen,S0164,880,1.21
+P001277,Phones item 001277,Phones & Accessories,S0164,10500,0.39
+P001278,Home item 001278,Home & Kitchen,S0164,3420,1.98
+P001279,Phones item 001279,Phones & Accessories,S0164,75190,0.36
+P001280,Home item 001280,Home & Kitchen,S0164,1210,1.64
+P001281,Home item 001281,Home & Kitchen,S0164,1920,3.35
+P001282,Home item 001282,Home & Kitchen,S0164,2450,1.04
+P001283,Groceries item 001283,Groceries,S0165,1900,2.15
+P001284,Groceries item 001284,Groceries,S0165,930,0.8
+P001285,Groceries item 001285,Groceries,S0165,3010,2.46
+P001286,Groceries item 001286,Groceries,S0165,690,1.72
+P001287,Groceries item 001287,Groceries,S0165,2360,4.26
+P001288,Groceries item 001288,Groceries,S0165,1220,1.42
+P001289,Groceries item 001289,Groceries,S0165,2760,2.47
+P001290,Groceries item 001290,Groceries,S0165,1980,1.31
+P001291,Groceries item 001291,Groceries,S0165,1100,3.9
+P001292,Groceries item 001292,Groceries,S0165,1410,2.61
+P001293,Home item 001293,Home & Kitchen,S0166,3970,1.31
+P001294,Home item 001294,Home & Kitchen,S0166,4210,2.58
+P001295,Phones item 001295,Phones & Accessories,S0166,1190,0.31
+P001296,Phones item 001296,Phones & Accessories,S0166,8290,0.51
+P001297,Home item 001297,Home & Kitchen,S0166,3840,1.53
+P001298,Home item 001298,Home & Kitchen,S0167,3350,2.21
+P001299,Home item 001299,Home & Kitchen,S0167,1750,1.68
+P001300,Home item 001300,Home & Kitchen,S0167,2860,1.63
+P001301,Home item 001301,Home & Kitchen,S0167,14960,1.89
+P001302,Home item 001302,Home & Kitchen,S0167,4450,1.66
+P001303,Home item 001303,Home & Kitchen,S0167,3020,1.95
+P001304,Home item 001304,Home & Kitchen,S0167,1840,3.53
+P001305,Groceries item 001305,Groceries,S0168,2000,3.51
+P001306,Groceries item 001306,Groceries,S0168,2170,2.1
+P001307,Home item 001307,Home & Kitchen,S0168,2610,1.38
+P001308,Home item 001308,Home & Kitchen,S0168,2510,2.45
+P001309,Electronics item 001309,Electronics,S0169,4170,1.78
+P001310,Fashion item 001310,Fashion,S0169,590,0.38
+P001311,Fashion item 001311,Fashion,S0169,980,0.69
+P001312,Fashion item 001312,Fashion,S0169,2660,0.43
+P001313,Electronics item 001313,Electronics,S0169,9880,2.43
+P001314,Electronics item 001314,Electronics,S0169,8460,1.46
+P001315,Fashion item 001315,Fashion,S0169,1400,0.79
+P001316,Electronics item 001316,Electronics,S0169,25150,1.66
+P001317,Electronics item 001317,Electronics,S0169,14100,3.07
+P001318,Fashion item 001318,Fashion,S0169,2560,0.7
+P001319,Electronics item 001319,Electronics,S0169,12610,3.68
+P001320,Home item 001320,Home & Kitchen,S0170,8590,3.07
+P001321,Home item 001321,Home & Kitchen,S0170,4060,1.44
+P001322,Home item 001322,Home & Kitchen,S0170,3420,3.1
+P001323,Home item 001323,Home & Kitchen,S0170,1800,2.95
+P001324,Home item 001324,Home & Kitchen,S0170,3060,2.79
+P001325,Home item 001325,Home & Kitchen,S0170,1450,5.42
+P001326,Home item 001326,Home & Kitchen,S0170,1490,1.55
+P001327,Home item 001327,Home & Kitchen,S0170,10460,5.18
+P001328,Home item 001328,Home & Kitchen,S0170,4540,0.69
+P001329,Home item 001329,Home & Kitchen,S0170,3400,1.01
+P001330,Home item 001330,Home & Kitchen,S0170,1840,2.89
+P001331,Beauty item 001331,Beauty & Personal Care,S0171,710,0.17
+P001332,Beauty item 001332,Beauty & Personal Care,S0171,1940,0.33
+P001333,Fashion item 001333,Fashion,S0171,1490,0.54
+P001334,Beauty item 001334,Beauty & Personal Care,S0171,1500,0.35
+P001335,Beauty item 001335,Beauty & Personal Care,S0171,1060,0.26
+P001336,Beauty item 001336,Beauty & Personal Care,S0171,2110,0.4
+P001337,Groceries item 001337,Groceries,S0172,510,1.72
+P001338,Groceries item 001338,Groceries,S0172,1610,3.38
+P001339,Groceries item 001339,Groceries,S0172,1300,1.85
+P001340,Groceries item 001340,Groceries,S0172,1640,1.1
+P001341,Groceries item 001341,Groceries,S0172,1020,2.32
+P001342,Groceries item 001342,Groceries,S0172,880,1.26
+P001343,Groceries item 001343,Groceries,S0172,1130,1.17
+P001344,Groceries item 001344,Groceries,S0172,1970,2.63
+P001345,Groceries item 001345,Groceries,S0172,880,2.71
+P001346,Groceries item 001346,Groceries,S0172,1760,3.65
+P001347,Home item 001347,Home & Kitchen,S0173,4750,1.36
+P001348,Home item 001348,Home & Kitchen,S0173,940,3.17
+P001349,Home item 001349,Home & Kitchen,S0173,3280,1.74
+P001350,Home item 001350,Home & Kitchen,S0173,2620,2.53
+P001351,Home item 001351,Home & Kitchen,S0173,2380,2.2
+P001352,Home item 001352,Home & Kitchen,S0173,2370,0.98
+P001353,Home item 001353,Home & Kitchen,S0173,2060,3.13
+P001354,Home item 001354,Home & Kitchen,S0173,8960,3.13
+P001355,Home item 001355,Home & Kitchen,S0173,1740,2.78
+P001356,Home item 001356,Home & Kitchen,S0173,6900,2.92
+P001357,Beauty item 001357,Beauty & Personal Care,S0174,1080,0.46
+P001358,Beauty item 001358,Beauty & Personal Care,S0174,900,0.66
+P001359,Beauty item 001359,Beauty & Personal Care,S0174,480,0.27
+P001360,Beauty item 001360,Beauty & Personal Care,S0174,1160,0.3
+P001361,Beauty item 001361,Beauty & Personal Care,S0174,5740,0.36
+P001362,Beauty item 001362,Beauty & Personal Care,S0174,1580,0.62
+P001363,Beauty item 001363,Beauty & Personal Care,S0174,270,0.41
+P001364,Home item 001364,Home & Kitchen,S0175,1840,1.91
+P001365,Phones item 001365,Phones & Accessories,S0175,4400,0.19
+P001366,Home item 001366,Home & Kitchen,S0175,1470,3.54
+P001367,Home item 001367,Home & Kitchen,S0175,6630,3.59
+P001368,Phones item 001368,Phones & Accessories,S0175,9460,0.36
+P001369,Phones item 001369,Phones & Accessories,S0175,64130,0.23
+P001370,Fashion item 001370,Fashion,S0176,1650,0.61
+P001371,Fashion item 001371,Fashion,S0176,5700,0.99
+P001372,Fashion item 001372,Fashion,S0176,2620,0.61
+P001373,Fashion item 001373,Fashion,S0176,1300,0.24
+P001374,Fashion item 001374,Fashion,S0176,2710,0.68
+P001375,Fashion item 001375,Fashion,S0176,1510,0.36
+P001376,Fashion item 001376,Fashion,S0176,1180,0.61
+P001377,Fashion item 001377,Fashion,S0176,3080,0.55
+P001378,Fashion item 001378,Fashion,S0176,7680,0.36
+P001379,Fashion item 001379,Fashion,S0176,3150,0.43
+P001380,Fashion item 001380,Fashion,S0176,4450,0.49
+P001381,Fashion item 001381,Fashion,S0176,1730,0.8
+P001382,Groceries item 001382,Groceries,S0177,1470,2.58
+P001383,Groceries item 001383,Groceries,S0177,830,5.48
+P001384,Groceries item 001384,Groceries,S0177,840,2.07
+P001385,Groceries item 001385,Groceries,S0177,2190,1.94
+P001386,Groceries item 001386,Groceries,S0177,950,1.57
+P001387,Phones item 001387,Phones & Accessories,S0178,9400,0.13
+P001388,Phones item 001388,Phones & Accessories,S0178,7200,0.29
+P001389,Phones item 001389,Phones & Accessories,S0178,11210,0.33
+P001390,Phones item 001390,Phones & Accessories,S0178,5050,0.11
+P001391,Phones item 001391,Phones & Accessories,S0178,25710,0.27
+P001392,Phones item 001392,Phones & Accessories,S0178,5350,0.59
+P001393,Phones item 001393,Phones & Accessories,S0178,29190,0.27
+P001394,Phones item 001394,Phones & Accessories,S0178,6990,0.38
+P001395,Phones item 001395,Phones & Accessories,S0178,6680,0.42
+P001396,Phones item 001396,Phones & Accessories,S0178,15230,0.22
+P001397,Phones item 001397,Phones & Accessories,S0178,6560,0.21
+P001398,Phones item 001398,Phones & Accessories,S0178,12730,0.53
+P001399,Home item 001399,Home & Kitchen,S0179,3350,2.86
+P001400,Home item 001400,Home & Kitchen,S0179,550,1.2
+P001401,Home item 001401,Home & Kitchen,S0179,740,2.99
+P001402,Home item 001402,Home & Kitchen,S0179,1360,0.86
+P001403,Home item 001403,Home & Kitchen,S0179,2950,2.52
+P001404,Home item 001404,Home & Kitchen,S0179,1090,1.88
+P001405,Home item 001405,Home & Kitchen,S0179,2000,1.55
+P001406,Electronics item 001406,Electronics,S0180,6990,1.89
+P001407,Electronics item 001407,Electronics,S0180,4210,2.94
+P001408,Electronics item 001408,Electronics,S0180,11750,4.12
+P001409,Electronics item 001409,Electronics,S0180,2600,1.65
+P001410,Electronics item 001410,Electronics,S0180,4320,2.5
+P001411,Electronics item 001411,Electronics,S0180,16150,4.43
+P001412,Electronics item 001412,Electronics,S0180,11000,2.42
+P001413,Electronics item 001413,Electronics,S0180,7660,1.97
+P001414,Electronics item 001414,Electronics,S0181,4720,1.91
+P001415,Electronics item 001415,Electronics,S0181,14780,5.19
+P001416,Fashion item 001416,Fashion,S0181,1700,1.45
+P001417,Electronics item 001417,Electronics,S0181,6280,3.78
+P001418,Fashion item 001418,Fashion,S0181,2770,0.55
+P001419,Electronics item 001419,Electronics,S0181,4400,0.85
+P001420,Fashion item 001420,Fashion,S0181,4780,0.89
+P001421,Electronics item 001421,Electronics,S0181,3860,5.18
+P001422,Electronics item 001422,Electronics,S0181,14060,6.22
+P001423,Fashion item 001423,Fashion,S0181,1160,0.7
+P001424,Fashion item 001424,Fashion,S0181,7310,0.69
+P001425,Groceries item 001425,Groceries,S0182,1480,1.56
+P001426,Groceries item 001426,Groceries,S0182,1120,3.99
+P001427,Groceries item 001427,Groceries,S0182,920,1.22
+P001428,Groceries item 001428,Groceries,S0182,700,2.38
+P001429,Groceries item 001429,Groceries,S0182,810,2.41
+P001430,Groceries item 001430,Groceries,S0182,1040,1.36
+P001431,Groceries item 001431,Groceries,S0182,1650,4.96
+P001432,Phones item 001432,Phones & Accessories,S0183,32080,0.25
+P001433,Phones item 001433,Phones & Accessories,S0183,1960,0.4
+P001434,Phones item 001434,Phones & Accessories,S0183,11060,0.17
+P001435,Phones item 001435,Phones & Accessories,S0183,37310,0.21
+P001436,Phones item 001436,Phones & Accessories,S0183,7350,0.49
+P001437,Phones item 001437,Phones & Accessories,S0184,16160,0.32
+P001438,Phones item 001438,Phones & Accessories,S0184,5810,0.22
+P001439,Phones item 001439,Phones & Accessories,S0184,8800,0.16
+P001440,Phones item 001440,Phones & Accessories,S0184,10320,0.23
+P001441,Phones item 001441,Phones & Accessories,S0184,12030,0.23
+P001442,Home item 001442,Home & Kitchen,S0185,5760,1.59
+P001443,Home item 001443,Home & Kitchen,S0185,1390,0.78
+P001444,Home item 001444,Home & Kitchen,S0185,3020,2.21
+P001445,Home item 001445,Home & Kitchen,S0185,1610,1.93
+P001446,Home item 001446,Home & Kitchen,S0185,1830,3.97
+P001447,Electronics item 001447,Electronics,S0186,5660,4.76
+P001448,Fashion item 001448,Fashion,S0186,4250,1.3
+P001449,Electronics item 001449,Electronics,S0186,25490,3.08
+P001450,Fashion item 001450,Fashion,S0186,2580,0.5
+P001451,Electronics item 001451,Electronics,S0186,4900,1.26
+P001452,Fashion item 001452,Fashion,S0186,2460,0.63
+P001453,Electronics item 001453,Electronics,S0186,2460,2.04
+P001454,Electronics item 001454,Electronics,S0186,10640,2.92
+P001455,Fashion item 001455,Fashion,S0186,3330,0.45
+P001456,Electronics item 001456,Electronics,S0186,4190,5.19
+P001457,Electronics item 001457,Electronics,S0186,4140,1.92
+P001458,Fashion item 001458,Fashion,S0187,2300,2.88
+P001459,Fashion item 001459,Fashion,S0187,4520,0.24
+P001460,Fashion item 001460,Fashion,S0187,1670,0.5
+P001461,Fashion item 001461,Fashion,S0187,1960,0.4
+P001462,Fashion item 001462,Fashion,S0187,2400,0.65
+P001463,Fashion item 001463,Fashion,S0187,2230,0.19
+P001464,Fashion item 001464,Fashion,S0187,1590,0.46
+P001465,Electronics item 001465,Electronics,S0188,3740,2.61
+P001466,Electronics item 001466,Electronics,S0188,6650,2.15
+P001467,Electronics item 001467,Electronics,S0188,42480,2.03
+P001468,Home item 001468,Home & Kitchen,S0188,4390,2.71
+P001469,Electronics item 001469,Electronics,S0188,23060,1.66
+P001470,Home item 001470,Home & Kitchen,S0188,2190,2.94
+P001471,Electronics item 001471,Electronics,S0188,17190,3.48
+P001472,Home item 001472,Home & Kitchen,S0188,4080,1.79
+P001473,Home item 001473,Home & Kitchen,S0188,4920,2.14
+P001474,Electronics item 001474,Electronics,S0188,6320,1.78
+P001475,Electronics item 001475,Electronics,S0188,7850,1.47
+P001476,Phones item 001476,Phones & Accessories,S0189,9390,0.25
+P001477,Phones item 001477,Phones & Accessories,S0189,6900,0.26
+P001478,Phones item 001478,Phones & Accessories,S0189,4220,0.41
+P001479,Phones item 001479,Phones & Accessories,S0189,11390,0.17
+P001480,Beauty item 001480,Beauty & Personal Care,S0190,960,0.91
+P001481,Beauty item 001481,Beauty & Personal Care,S0190,900,0.34
+P001482,Beauty item 001482,Beauty & Personal Care,S0190,430,0.33
+P001483,Beauty item 001483,Beauty & Personal Care,S0190,2210,0.41
+P001484,Beauty item 001484,Beauty & Personal Care,S0190,1060,1.09
+P001485,Beauty item 001485,Beauty & Personal Care,S0190,3530,0.59
+P001486,Beauty item 001486,Beauty & Personal Care,S0190,1920,0.18
+P001487,Beauty item 001487,Beauty & Personal Care,S0190,1560,0.37
+P001488,Phones item 001488,Phones & Accessories,S0191,8410,0.38
+P001489,Phones item 001489,Phones & Accessories,S0191,6100,0.33
+P001490,Phones item 001490,Phones & Accessories,S0191,1960,0.22
+P001491,Phones item 001491,Phones & Accessories,S0191,4100,0.51
+P001492,Phones item 001492,Phones & Accessories,S0191,8720,0.18
+P001493,Phones item 001493,Phones & Accessories,S0191,4910,0.35
+P001494,Phones item 001494,Phones & Accessories,S0191,3230,0.37
+P001495,Phones item 001495,Phones & Accessories,S0191,26210,0.26
+P001496,Phones item 001496,Phones & Accessories,S0191,6370,0.33
+P001497,Phones item 001497,Phones & Accessories,S0191,19010,0.44
+P001498,Phones item 001498,Phones & Accessories,S0191,35140,0.23
+P001499,Phones item 001499,Phones & Accessories,S0191,8050,0.39
+P001500,Home item 001500,Home & Kitchen,S0192,2190,1.48
+P001501,Home item 001501,Home & Kitchen,S0192,4860,2.76
+P001502,Home item 001502,Home & Kitchen,S0192,690,2.01
+P001503,Home item 001503,Home & Kitchen,S0192,2970,4.4
+P001504,Phones item 001504,Phones & Accessories,S0192,3370,0.39
+P001505,Beauty item 001505,Beauty & Personal Care,S0193,1890,0.36
+P001506,Beauty item 001506,Beauty & Personal Care,S0193,1180,0.98
+P001507,Beauty item 001507,Beauty & Personal Care,S0193,1520,0.26
+P001508,Beauty item 001508,Beauty & Personal Care,S0193,980,0.49
+P001509,Beauty item 001509,Beauty & Personal Care,S0193,770,0.31
+P001510,Beauty item 001510,Beauty & Personal Care,S0193,800,0.27
+P001511,Beauty item 001511,Beauty & Personal Care,S0193,2050,0.6
+P001512,Beauty item 001512,Beauty & Personal Care,S0193,1380,0.38
+P001513,Beauty item 001513,Beauty & Personal Care,S0193,2870,0.62
+P001514,Beauty item 001514,Beauty & Personal Care,S0193,3110,0.29
+P001515,Beauty item 001515,Beauty & Personal Care,S0193,5680,0.3
+P001516,Beauty item 001516,Beauty & Personal Care,S0193,970,0.27
+P001517,Home item 001517,Home & Kitchen,S0194,2630,1.74
+P001518,Home item 001518,Home & Kitchen,S0194,1470,5.82
+P001519,Groceries item 001519,Groceries,S0194,1260,2.47
+P001520,Groceries item 001520,Groceries,S0194,930,1.45
+P001521,Home item 001521,Home & Kitchen,S0194,690,2.65
+P001522,Home item 001522,Home & Kitchen,S0194,1850,3.47
+P001523,Home item 001523,Home & Kitchen,S0194,4310,2.36
+P001524,Home item 001524,Home & Kitchen,S0194,3430,5.02
+P001525,Groceries item 001525,Groceries,S0194,900,1.12
+P001526,Groceries item 001526,Groceries,S0194,1210,1.51
+P001527,Groceries item 001527,Groceries,S0194,2150,1.92
+P001528,Home item 001528,Home & Kitchen,S0194,3410,1.43
+P001529,Phones item 001529,Phones & Accessories,S0195,9220,0.21
+P001530,Phones item 001530,Phones & Accessories,S0195,31840,0.32
+P001531,Phones item 001531,Phones & Accessories,S0195,12470,0.13
+P001532,Phones item 001532,Phones & Accessories,S0195,11800,0.6
+P001533,Phones item 001533,Phones & Accessories,S0195,6470,0.43
+P001534,Phones item 001534,Phones & Accessories,S0195,3250,0.13
+P001535,Home item 001535,Home & Kitchen,S0196,2390,1.09
+P001536,Home item 001536,Home & Kitchen,S0196,4590,3.51
+P001537,Home item 001537,Home & Kitchen,S0196,690,2.33
+P001538,Home item 001538,Home & Kitchen,S0196,2720,3.88
+P001539,Home item 001539,Home & Kitchen,S0196,3950,1.56
+P001540,Home item 001540,Home & Kitchen,S0196,4990,2.58
+P001541,Phones item 001541,Phones & Accessories,S0197,7060,0.28
+P001542,Phones item 001542,Phones & Accessories,S0197,5250,0.34
+P001543,Phones item 001543,Phones & Accessories,S0197,18300,0.08
+P001544,Phones item 001544,Phones & Accessories,S0197,8120,0.13
+P001545,Phones item 001545,Phones & Accessories,S0197,35900,0.1
+P001546,Phones item 001546,Phones & Accessories,S0197,1520,0.46
+P001547,Phones item 001547,Phones & Accessories,S0197,7720,0.71
+P001548,Phones item 001548,Phones & Accessories,S0197,7770,0.36
+P001549,Phones item 001549,Phones & Accessories,S0197,2990,0.3
+P001550,Beauty item 001550,Beauty & Personal Care,S0198,1010,0.2
+P001551,Beauty item 001551,Beauty & Personal Care,S0198,2620,0.1
+P001552,Phones item 001552,Phones & Accessories,S0198,41530,0.16
+P001553,Beauty item 001553,Beauty & Personal Care,S0198,2640,0.47
+P001554,Beauty item 001554,Beauty & Personal Care,S0198,3210,0.21
+P001555,Phones item 001555,Phones & Accessories,S0198,24400,0.29
+P001556,Beauty item 001556,Beauty & Personal Care,S0198,3080,0.94
+P001557,Phones item 001557,Phones & Accessories,S0199,16970,0.14
+P001558,Phones item 001558,Phones & Accessories,S0199,10650,0.6
+P001559,Home item 001559,Home & Kitchen,S0199,4210,4.64
+P001560,Phones item 001560,Phones & Accessories,S0199,13720,0.66
+P001561,Phones item 001561,Phones & Accessories,S0199,27300,0.25
+P001562,Home item 001562,Home & Kitchen,S0199,7370,2.15
+P001563,Groceries item 001563,Groceries,S0200,900,1.84
+P001564,Groceries item 001564,Groceries,S0200,2110,2.22
+P001565,Groceries item 001565,Groceries,S0200,810,0.85
+P001566,Groceries item 001566,Groceries,S0200,2060,1.88
+P001567,Groceries item 001567,Groceries,S0200,2280,2.46
+P001568,Groceries item 001568,Groceries,S0200,1150,2.4
+P001569,Home item 001569,Home & Kitchen,S0201,1990,4.13
+P001570,Home item 001570,Home & Kitchen,S0201,2410,2.88
+P001571,Home item 001571,Home & Kitchen,S0201,1090,3.46
+P001572,Home item 001572,Home & Kitchen,S0201,2130,3.8
+P001573,Home item 001573,Home & Kitchen,S0201,4720,4.14
+P001574,Home item 001574,Home & Kitchen,S0201,4610,2.06
+P001575,Electronics item 001575,Electronics,S0202,7520,1.18
+P001576,Electronics item 001576,Electronics,S0202,4760,2.79
+P001577,Electronics item 001577,Electronics,S0202,25030,1.41
+P001578,Electronics item 001578,Electronics,S0202,58570,3.1
+P001579,Phones item 001579,Phones & Accessories,S0203,590,0.75
+P001580,Phones item 001580,Phones & Accessories,S0203,2640,0.32
+P001581,Phones item 001581,Phones & Accessories,S0203,23140,0.14
+P001582,Phones item 001582,Phones & Accessories,S0203,6450,0.3
+P001583,Phones item 001583,Phones & Accessories,S0203,45290,0.1
+P001584,Phones item 001584,Phones & Accessories,S0203,5590,0.25
+P001585,Phones item 001585,Phones & Accessories,S0203,6250,0.6
+P001586,Phones item 001586,Phones & Accessories,S0203,7210,0.61
+P001587,Phones item 001587,Phones & Accessories,S0203,21600,0.24
+P001588,Phones item 001588,Phones & Accessories,S0203,2770,0.34
+P001589,Phones item 001589,Phones & Accessories,S0204,25920,0.15
+P001590,Phones item 001590,Phones & Accessories,S0204,5040,0.45
+P001591,Phones item 001591,Phones & Accessories,S0204,41790,0.3
+P001592,Phones item 001592,Phones & Accessories,S0204,14060,0.28
+P001593,Phones item 001593,Phones & Accessories,S0204,10280,0.21
+P001594,Phones item 001594,Phones & Accessories,S0204,11120,0.63
+P001595,Phones item 001595,Phones & Accessories,S0204,25280,0.59
+P001596,Phones item 001596,Phones & Accessories,S0204,17940,0.3
+P001597,Phones item 001597,Phones & Accessories,S0204,18950,0.19
+P001598,Phones item 001598,Phones & Accessories,S0204,5720,0.32
+P001599,Phones item 001599,Phones & Accessories,S0205,2750,0.54
+P001600,Phones item 001600,Phones & Accessories,S0205,5340,0.43
+P001601,Phones item 001601,Phones & Accessories,S0205,6910,0.79
+P001602,Phones item 001602,Phones & Accessories,S0205,40490,0.34
+P001603,Phones item 001603,Phones & Accessories,S0205,4180,0.36
+P001604,Phones item 001604,Phones & Accessories,S0205,6240,0.16
+P001605,Phones item 001605,Phones & Accessories,S0205,13570,0.34
+P001606,Phones item 001606,Phones & Accessories,S0205,2120,0.42
+P001607,Phones item 001607,Phones & Accessories,S0205,7830,0.71
+P001608,Phones item 001608,Phones & Accessories,S0205,11970,0.49
+P001609,Phones item 001609,Phones & Accessories,S0205,11080,0.95
+P001610,Electronics item 001610,Electronics,S0206,3980,2.07
+P001611,Electronics item 001611,Electronics,S0206,75720,2.1
+P001612,Electronics item 001612,Electronics,S0206,11760,3.09
+P001613,Electronics item 001613,Electronics,S0206,7220,2.61
+P001614,Electronics item 001614,Electronics,S0206,28840,2.61
+P001615,Electronics item 001615,Electronics,S0206,7470,3.62
+P001616,Electronics item 001616,Electronics,S0206,17420,3.71
+P001617,Phones item 001617,Phones & Accessories,S0207,2370,0.35
+P001618,Phones item 001618,Phones & Accessories,S0207,8120,0.28
+P001619,Phones item 001619,Phones & Accessories,S0207,5000,0.23
+P001620,Phones item 001620,Phones & Accessories,S0207,32960,0.19
+P001621,Phones item 001621,Phones & Accessories,S0208,21160,0.26
+P001622,Phones item 001622,Phones & Accessories,S0208,7950,0.49
+P001623,Electronics item 001623,Electronics,S0208,35100,1.84
+P001624,Phones item 001624,Phones & Accessories,S0208,7750,0.56
+P001625,Electronics item 001625,Electronics,S0208,3390,2.62
+P001626,Phones item 001626,Phones & Accessories,S0208,14460,0.29
+P001627,Electronics item 001627,Electronics,S0208,15910,2.28
+P001628,Electronics item 001628,Electronics,S0208,9830,2.74
+P001629,Electronics item 001629,Electronics,S0208,6790,11.7
+P001630,Electronics item 001630,Electronics,S0208,24880,3.66
+P001631,Phones item 001631,Phones & Accessories,S0208,6440,0.24
+P001632,Fashion item 001632,Fashion,S0209,1720,0.14
+P001633,Fashion item 001633,Fashion,S0209,2640,0.36
+P001634,Fashion item 001634,Fashion,S0209,1800,0.49
+P001635,Fashion item 001635,Fashion,S0209,5130,0.22
+P001636,Fashion item 001636,Fashion,S0209,2680,2.39
+P001637,Fashion item 001637,Fashion,S0209,6480,0.64
+P001638,Fashion item 001638,Fashion,S0209,1930,0.22
+P001639,Fashion item 001639,Fashion,S0209,2070,0.3
+P001640,Fashion item 001640,Fashion,S0209,5670,0.5
+P001641,Fashion item 001641,Fashion,S0209,2340,0.55
+P001642,Fashion item 001642,Fashion,S0209,1440,0.66
+P001643,Fashion item 001643,Fashion,S0209,15030,0.53
+P001644,Phones item 001644,Phones & Accessories,S0210,1680,0.31
+P001645,Phones item 001645,Phones & Accessories,S0210,3910,0.29
+P001646,Phones item 001646,Phones & Accessories,S0210,15820,0.65
+P001647,Phones item 001647,Phones & Accessories,S0210,10310,0.11
+P001648,Home item 001648,Home & Kitchen,S0211,7120,1.72
+P001649,Home item 001649,Home & Kitchen,S0211,1560,3.14
+P001650,Home item 001650,Home & Kitchen,S0211,2550,2.65
+P001651,Home item 001651,Home & Kitchen,S0211,2800,1.95
+P001652,Home item 001652,Home & Kitchen,S0211,4370,1.56
+P001653,Fashion item 001653,Fashion,S0212,2750,0.21
+P001654,Fashion item 001654,Fashion,S0212,6740,0.18
+P001655,Fashion item 001655,Fashion,S0212,2490,0.35
+P001656,Fashion item 001656,Fashion,S0212,1700,0.41
+P001657,Fashion item 001657,Fashion,S0212,1830,0.4
+P001658,Fashion item 001658,Fashion,S0212,1010,0.54
+P001659,Fashion item 001659,Fashion,S0212,2340,0.73
+P001660,Fashion item 001660,Fashion,S0212,1610,0.69
+P001661,Fashion item 001661,Fashion,S0212,2010,0.37
+P001662,Fashion item 001662,Fashion,S0213,1810,0.44
+P001663,Fashion item 001663,Fashion,S0213,2200,0.48
+P001664,Fashion item 001664,Fashion,S0213,1580,1.02
+P001665,Fashion item 001665,Fashion,S0213,1930,0.3
+P001666,Fashion item 001666,Fashion,S0213,3050,0.45
+P001667,Fashion item 001667,Fashion,S0213,870,0.47
+P001668,Fashion item 001668,Fashion,S0213,1290,0.45
+P001669,Home item 001669,Home & Kitchen,S0214,5520,1.26
+P001670,Home item 001670,Home & Kitchen,S0214,8640,5.9
+P001671,Home item 001671,Home & Kitchen,S0214,2690,1.97
+P001672,Home item 001672,Home & Kitchen,S0214,3650,1.78
+P001673,Home item 001673,Home & Kitchen,S0214,2390,2.32
+P001674,Home item 001674,Home & Kitchen,S0214,2200,3.95
+P001675,Home item 001675,Home & Kitchen,S0214,3470,1.28
+P001676,Home item 001676,Home & Kitchen,S0214,2230,1.63
+P001677,Home item 001677,Home & Kitchen,S0214,2610,4.97
+P001678,Fashion item 001678,Fashion,S0215,2720,0.57
+P001679,Fashion item 001679,Fashion,S0215,1850,0.39
+P001680,Fashion item 001680,Fashion,S0215,2730,0.3
+P001681,Fashion item 001681,Fashion,S0215,3770,0.37
+P001682,Fashion item 001682,Fashion,S0215,1370,0.49
+P001683,Fashion item 001683,Fashion,S0215,3940,0.58
+P001684,Fashion item 001684,Fashion,S0215,1750,0.72
+P001685,Fashion item 001685,Fashion,S0215,1330,0.67
+P001686,Fashion item 001686,Fashion,S0215,1010,0.54
+P001687,Fashion item 001687,Fashion,S0215,1160,0.99
+P001688,Phones item 001688,Phones & Accessories,S0216,2470,0.29
+P001689,Phones item 001689,Phones & Accessories,S0216,12520,0.36
+P001690,Fashion item 001690,Fashion,S0216,2680,1.24
+P001691,Phones item 001691,Phones & Accessories,S0216,24090,0.15
+P001692,Phones item 001692,Phones & Accessories,S0216,12410,0.31
+P001693,Phones item 001693,Phones & Accessories,S0216,2340,0.47
+P001694,Phones item 001694,Phones & Accessories,S0216,15960,0.47
+P001695,Fashion item 001695,Fashion,S0216,3350,0.35
+P001696,Home item 001696,Home & Kitchen,S0217,1980,1.3
+P001697,Home item 001697,Home & Kitchen,S0217,7330,2.75
+P001698,Home item 001698,Home & Kitchen,S0217,1750,6.93
+P001699,Home item 001699,Home & Kitchen,S0217,2490,6.06
+P001700,Home item 001700,Home & Kitchen,S0217,15020,2.03
+P001701,Home item 001701,Home & Kitchen,S0217,6000,2.36
+P001702,Home item 001702,Home & Kitchen,S0217,1570,3.93
+P001703,Home item 001703,Home & Kitchen,S0217,3880,1.84
+P001704,Home item 001704,Home & Kitchen,S0217,4420,2.89
+P001705,Home item 001705,Home & Kitchen,S0217,2010,2.47
+P001706,Groceries item 001706,Groceries,S0218,2670,2.63
+P001707,Groceries item 001707,Groceries,S0218,670,1.24
+P001708,Groceries item 001708,Groceries,S0218,2110,0.95
+P001709,Groceries item 001709,Groceries,S0218,650,1.99
+P001710,Groceries item 001710,Groceries,S0218,1080,2.87
+P001711,Beauty item 001711,Beauty & Personal Care,S0218,2740,0.28
+P001712,Groceries item 001712,Groceries,S0218,3370,2.55
+P001713,Groceries item 001713,Groceries,S0218,1120,0.96
+P001714,Beauty item 001714,Beauty & Personal Care,S0218,930,0.24
+P001715,Phones item 001715,Phones & Accessories,S0219,8180,0.12
+P001716,Phones item 001716,Phones & Accessories,S0219,27320,0.17
+P001717,Phones item 001717,Phones & Accessories,S0219,8130,0.26
+P001718,Phones item 001718,Phones & Accessories,S0219,30340,0.23
+P001719,Phones item 001719,Phones & Accessories,S0219,31330,0.58
+P001720,Home item 001720,Home & Kitchen,S0220,3210,6.27
+P001721,Home item 001721,Home & Kitchen,S0220,19430,4.2
+P001722,Home item 001722,Home & Kitchen,S0220,2200,1.54
+P001723,Home item 001723,Home & Kitchen,S0220,4440,1.83
+P001724,Home item 001724,Home & Kitchen,S0220,1120,2.93
+P001725,Home item 001725,Home & Kitchen,S0220,4410,1.74
+P001726,Home item 001726,Home & Kitchen,S0220,3200,3.39
+P001727,Home item 001727,Home & Kitchen,S0220,7530,4.96
+P001728,Phones item 001728,Phones & Accessories,S0221,38000,0.41
+P001729,Phones item 001729,Phones & Accessories,S0221,6820,0.25
+P001730,Phones item 001730,Phones & Accessories,S0221,5790,0.66
+P001731,Phones item 001731,Phones & Accessories,S0221,4000,0.34
+P001732,Phones item 001732,Phones & Accessories,S0221,3960,0.18
+P001733,Fashion item 001733,Fashion,S0221,1240,0.6
+P001734,Fashion item 001734,Fashion,S0221,3500,0.25
+P001735,Beauty item 001735,Beauty & Personal Care,S0222,2600,0.35
+P001736,Beauty item 001736,Beauty & Personal Care,S0222,2650,0.47
+P001737,Beauty item 001737,Beauty & Personal Care,S0222,2420,0.38
+P001738,Beauty item 001738,Beauty & Personal Care,S0222,1190,0.56
+P001739,Home item 001739,Home & Kitchen,S0223,3910,3.22
+P001740,Home item 001740,Home & Kitchen,S0223,2400,2.35
+P001741,Home item 001741,Home & Kitchen,S0223,5050,1.82
+P001742,Home item 001742,Home & Kitchen,S0223,2550,2.93
+P001743,Home item 001743,Home & Kitchen,S0223,3230,3.01
+P001744,Home item 001744,Home & Kitchen,S0223,2620,3.2
+P001745,Home item 001745,Home & Kitchen,S0223,970,2.15
+P001746,Home item 001746,Home & Kitchen,S0223,2030,2.07
+P001747,Home item 001747,Home & Kitchen,S0223,3760,4.68
+P001748,Home item 001748,Home & Kitchen,S0223,6600,1.69
+P001749,Home item 001749,Home & Kitchen,S0224,7390,5.14
+P001750,Home item 001750,Home & Kitchen,S0224,960,4.09
+P001751,Home item 001751,Home & Kitchen,S0224,770,1.32
+P001752,Home item 001752,Home & Kitchen,S0224,3820,1.82
+P001753,Home item 001753,Home & Kitchen,S0224,3540,4.96
+P001754,Home item 001754,Home & Kitchen,S0224,4290,4.62
+P001755,Electronics item 001755,Electronics,S0225,25630,1.0
+P001756,Fashion item 001756,Fashion,S0225,2450,0.51
+P001757,Electronics item 001757,Electronics,S0225,2940,1.05
+P001758,Fashion item 001758,Fashion,S0225,1730,0.14
+P001759,Electronics item 001759,Electronics,S0225,27930,4.48
+P001760,Phones item 001760,Phones & Accessories,S0226,7960,0.11
+P001761,Phones item 001761,Phones & Accessories,S0226,16110,0.34
+P001762,Phones item 001762,Phones & Accessories,S0226,15680,0.23
+P001763,Phones item 001763,Phones & Accessories,S0226,6070,0.26
+P001764,Phones item 001764,Phones & Accessories,S0226,27730,0.22
+P001765,Groceries item 001765,Groceries,S0227,1080,2.25
+P001766,Beauty item 001766,Beauty & Personal Care,S0227,810,0.28
+P001767,Groceries item 001767,Groceries,S0227,860,2.84
+P001768,Beauty item 001768,Beauty & Personal Care,S0227,650,0.49
+P001769,Beauty item 001769,Beauty & Personal Care,S0227,1430,0.37
+P001770,Groceries item 001770,Groceries,S0227,1000,2.77
+P001771,Beauty item 001771,Beauty & Personal Care,S0227,430,0.28
+P001772,Beauty item 001772,Beauty & Personal Care,S0227,470,0.55
+P001773,Beauty item 001773,Beauty & Personal Care,S0227,1950,0.19
+P001774,Home item 001774,Home & Kitchen,S0228,1150,0.72
+P001775,Home item 001775,Home & Kitchen,S0228,1780,2.64
+P001776,Home item 001776,Home & Kitchen,S0228,4440,1.04
+P001777,Home item 001777,Home & Kitchen,S0228,3420,4.81
+P001778,Home item 001778,Home & Kitchen,S0228,2720,1.55
+P001779,Home item 001779,Home & Kitchen,S0228,1760,3.88
+P001780,Home item 001780,Home & Kitchen,S0228,1080,1.87
+P001781,Home item 001781,Home & Kitchen,S0228,1120,3.05
+P001782,Home item 001782,Home & Kitchen,S0228,1200,1.41
+P001783,Home item 001783,Home & Kitchen,S0228,7230,1.07
+P001784,Home item 001784,Home & Kitchen,S0228,2270,5.31
+P001785,Beauty item 001785,Beauty & Personal Care,S0229,2900,0.26
+P001786,Beauty item 001786,Beauty & Personal Care,S0229,1040,0.42
+P001787,Beauty item 001787,Beauty & Personal Care,S0229,3580,0.31
+P001788,Beauty item 001788,Beauty & Personal Care,S0229,1050,0.41
+P001789,Beauty item 001789,Beauty & Personal Care,S0229,700,0.62
+P001790,Phones item 001790,Phones & Accessories,S0230,9570,0.17
+P001791,Phones item 001791,Phones & Accessories,S0230,10260,0.5
+P001792,Phones item 001792,Phones & Accessories,S0230,22790,0.42
+P001793,Electronics item 001793,Electronics,S0230,5840,1.76
+P001794,Electronics item 001794,Electronics,S0230,13570,3.75
+P001795,Electronics item 001795,Electronics,S0230,6170,3.41
+P001796,Phones item 001796,Phones & Accessories,S0230,13560,0.32
+P001797,Electronics item 001797,Electronics,S0230,8520,3.78
+P001798,Groceries item 001798,Groceries,S0231,1610,2.58
+P001799,Groceries item 001799,Groceries,S0231,1650,0.78
+P001800,Groceries item 001800,Groceries,S0231,2060,2.23
+P001801,Groceries item 001801,Groceries,S0231,1160,2.98
+P001802,Groceries item 001802,Groceries,S0231,790,0.53
+P001803,Groceries item 001803,Groceries,S0231,2680,3.6
+P001804,Groceries item 001804,Groceries,S0231,2020,0.94
+P001805,Groceries item 001805,Groceries,S0231,680,2.09
+P001806,Fashion item 001806,Fashion,S0232,2630,0.33
+P001807,Fashion item 001807,Fashion,S0232,1630,0.86
+P001808,Fashion item 001808,Fashion,S0232,1330,0.79
+P001809,Fashion item 001809,Fashion,S0232,2720,1.16
+P001810,Home item 001810,Home & Kitchen,S0233,810,2.63
+P001811,Home item 001811,Home & Kitchen,S0233,2070,1.98
+P001812,Home item 001812,Home & Kitchen,S0233,2030,3.13
+P001813,Home item 001813,Home & Kitchen,S0233,4110,1.9
+P001814,Home item 001814,Home & Kitchen,S0233,9020,2.06
+P001815,Home item 001815,Home & Kitchen,S0233,5790,1.68
+P001816,Electronics item 001816,Electronics,S0234,13240,4.74
+P001817,Electronics item 001817,Electronics,S0234,33650,1.04
+P001818,Electronics item 001818,Electronics,S0234,14950,1.93
+P001819,Electronics item 001819,Electronics,S0234,12920,1.75
+P001820,Fashion item 001820,Fashion,S0235,5310,0.5
+P001821,Fashion item 001821,Fashion,S0235,3010,0.26
+P001822,Fashion item 001822,Fashion,S0235,1720,0.57
+P001823,Fashion item 001823,Fashion,S0235,3350,0.51
+P001824,Fashion item 001824,Fashion,S0235,8640,0.3
+P001825,Fashion item 001825,Fashion,S0235,2320,0.87
+P001826,Fashion item 001826,Fashion,S0236,2470,0.75
+P001827,Fashion item 001827,Fashion,S0236,2350,0.37
+P001828,Fashion item 001828,Fashion,S0236,2990,0.83
+P001829,Fashion item 001829,Fashion,S0236,1760,0.14
+P001830,Fashion item 001830,Fashion,S0236,800,0.45
+P001831,Electronics item 001831,Electronics,S0237,5740,2.4
+P001832,Electronics item 001832,Electronics,S0237,4120,2.66
+P001833,Electronics item 001833,Electronics,S0237,17080,3.45
+P001834,Beauty item 001834,Beauty & Personal Care,S0237,1530,0.31
+P001835,Beauty item 001835,Beauty & Personal Care,S0237,1990,0.38
+P001836,Beauty item 001836,Beauty & Personal Care,S0237,330,0.46
+P001837,Electronics item 001837,Electronics,S0237,63520,1.35
+P001838,Electronics item 001838,Electronics,S0237,8310,1.67
+P001839,Beauty item 001839,Beauty & Personal Care,S0237,1760,0.22
+P001840,Electronics item 001840,Electronics,S0237,12250,3.12
+P001841,Beauty item 001841,Beauty & Personal Care,S0237,920,0.45
+P001842,Electronics item 001842,Electronics,S0237,12330,1.09
+P001843,Phones item 001843,Phones & Accessories,S0238,3010,0.2
+P001844,Phones item 001844,Phones & Accessories,S0238,8600,0.24
+P001845,Phones item 001845,Phones & Accessories,S0238,6780,0.43
+P001846,Phones item 001846,Phones & Accessories,S0238,7970,0.1
+P001847,Phones item 001847,Phones & Accessories,S0238,5340,0.4
+P001848,Phones item 001848,Phones & Accessories,S0238,16930,0.33
+P001849,Phones item 001849,Phones & Accessories,S0238,4710,0.98
+P001850,Phones item 001850,Phones & Accessories,S0238,24850,0.38
+P001851,Phones item 001851,Phones & Accessories,S0238,17880,0.44
+P001852,Phones item 001852,Phones & Accessories,S0238,5000,0.27
+P001853,Phones item 001853,Phones & Accessories,S0238,29010,0.48
+P001854,Phones item 001854,Phones & Accessories,S0238,150000,0.34
+P001855,Groceries item 001855,Groceries,S0239,1490,2.68
+P001856,Groceries item 001856,Groceries,S0239,710,1.97
+P001857,Groceries item 001857,Groceries,S0239,640,2.03
+P001858,Groceries item 001858,Groceries,S0239,810,1.19
+P001859,Home item 001859,Home & Kitchen,S0240,1550,4.01
+P001860,Groceries item 001860,Groceries,S0240,2490,2.06
+P001861,Home item 001861,Home & Kitchen,S0240,6940,4.05
+P001862,Home item 001862,Home & Kitchen,S0240,5530,3.96
+P001863,Groceries item 001863,Groceries,S0240,1700,2.28
+P001864,Home item 001864,Home & Kitchen,S0240,5010,4.65
+P001865,Home item 001865,Home & Kitchen,S0240,3290,1.66
+P001866,Groceries item 001866,Groceries,S0240,1130,4.07
+P001867,Groceries item 001867,Groceries,S0240,3200,1.69
+P001868,Groceries item 001868,Groceries,S0240,1480,3.39
+P001869,Groceries item 001869,Groceries,S0240,640,2.12
+P001870,Fashion item 001870,Fashion,S0241,3860,0.8
+P001871,Fashion item 001871,Fashion,S0241,3000,0.33
+P001872,Fashion item 001872,Fashion,S0241,4140,0.43
+P001873,Fashion item 001873,Fashion,S0241,1830,0.19
+P001874,Fashion item 001874,Fashion,S0241,3290,0.23
+P001875,Fashion item 001875,Fashion,S0241,1790,0.54
+P001876,Groceries item 001876,Groceries,S0242,1150,2.36
+P001877,Groceries item 001877,Groceries,S0242,1510,4.43
+P001878,Groceries item 001878,Groceries,S0242,1790,2.28
+P001879,Groceries item 001879,Groceries,S0242,2500,1.2
+P001880,Groceries item 001880,Groceries,S0242,3290,2.2
+P001881,Groceries item 001881,Groceries,S0242,2020,2.65
+P001882,Groceries item 001882,Groceries,S0242,1770,2.76
+P001883,Groceries item 001883,Groceries,S0242,1670,1.21
+P001884,Groceries item 001884,Groceries,S0242,800,2.77
+P001885,Phones item 001885,Phones & Accessories,S0243,26140,0.32
+P001886,Phones item 001886,Phones & Accessories,S0243,10620,0.12
+P001887,Phones item 001887,Phones & Accessories,S0243,37290,0.19
+P001888,Phones item 001888,Phones & Accessories,S0243,5380,0.15
+P001889,Phones item 001889,Phones & Accessories,S0243,14100,0.47
+P001890,Phones item 001890,Phones & Accessories,S0243,3190,0.47
+P001891,Phones item 001891,Phones & Accessories,S0243,12020,0.32
+P001892,Phones item 001892,Phones & Accessories,S0243,8610,0.56
+P001893,Phones item 001893,Phones & Accessories,S0243,40640,0.09
+P001894,Phones item 001894,Phones & Accessories,S0243,4830,0.23
+P001895,Beauty item 001895,Beauty & Personal Care,S0244,1990,0.33
+P001896,Groceries item 001896,Groceries,S0244,960,1.51
+P001897,Beauty item 001897,Beauty & Personal Care,S0244,530,0.8
+P001898,Beauty item 001898,Beauty & Personal Care,S0244,2150,0.52
+P001899,Groceries item 001899,Groceries,S0244,1220,1.86
+P001900,Beauty item 001900,Beauty & Personal Care,S0245,760,0.55
+P001901,Beauty item 001901,Beauty & Personal Care,S0245,1470,0.29
+P001902,Beauty item 001902,Beauty & Personal Care,S0245,1020,0.35
+P001903,Beauty item 001903,Beauty & Personal Care,S0245,1080,0.3
+P001904,Beauty item 001904,Beauty & Personal Care,S0245,2400,0.26
+P001905,Beauty item 001905,Beauty & Personal Care,S0245,990,0.33
+P001906,Beauty item 001906,Beauty & Personal Care,S0245,680,0.93
+P001907,Beauty item 001907,Beauty & Personal Care,S0245,1300,0.67
+P001908,Fashion item 001908,Fashion,S0246,1910,1.22
+P001909,Fashion item 001909,Fashion,S0246,2110,1.51
+P001910,Fashion item 001910,Fashion,S0246,4060,0.29
+P001911,Fashion item 001911,Fashion,S0246,2050,0.39
+P001912,Fashion item 001912,Fashion,S0247,6240,1.07
+P001913,Fashion item 001913,Fashion,S0247,5550,1.27
+P001914,Fashion item 001914,Fashion,S0247,1310,1.05
+P001915,Fashion item 001915,Fashion,S0247,1320,0.48
+P001916,Fashion item 001916,Fashion,S0247,1100,0.48
+P001917,Fashion item 001917,Fashion,S0247,870,0.25
+P001918,Fashion item 001918,Fashion,S0247,3890,0.16
+P001919,Fashion item 001919,Fashion,S0247,7570,0.69
+P001920,Fashion item 001920,Fashion,S0247,3370,0.54
+P001921,Fashion item 001921,Fashion,S0247,3210,0.98
+P001922,Fashion item 001922,Fashion,S0247,4130,0.29
+P001923,Fashion item 001923,Fashion,S0247,820,0.64
+P001924,Phones item 001924,Phones & Accessories,S0248,6070,0.32
+P001925,Phones item 001925,Phones & Accessories,S0248,5350,0.36
+P001926,Phones item 001926,Phones & Accessories,S0248,1140,0.37
+P001927,Phones item 001927,Phones & Accessories,S0248,11430,0.57
+P001928,Phones item 001928,Phones & Accessories,S0248,15990,0.3
+P001929,Phones item 001929,Phones & Accessories,S0248,4390,0.15
+P001930,Phones item 001930,Phones & Accessories,S0248,25200,0.2
+P001931,Phones item 001931,Phones & Accessories,S0248,9020,0.31
+P001932,Phones item 001932,Phones & Accessories,S0248,8730,0.88
+P001933,Phones item 001933,Phones & Accessories,S0248,6870,0.26
+P001934,Phones item 001934,Phones & Accessories,S0248,13450,0.19
+P001935,Phones item 001935,Phones & Accessories,S0249,1370,0.48
+P001936,Phones item 001936,Phones & Accessories,S0249,2360,0.11
+P001937,Phones item 001937,Phones & Accessories,S0249,6850,0.1
+P001938,Phones item 001938,Phones & Accessories,S0249,20430,0.24
+P001939,Phones item 001939,Phones & Accessories,S0249,7720,0.23
+P001940,Phones item 001940,Phones & Accessories,S0249,2940,0.18
+P001941,Phones item 001941,Phones & Accessories,S0249,9660,0.36
+P001942,Phones item 001942,Phones & Accessories,S0249,7920,0.49
+P001943,Phones item 001943,Phones & Accessories,S0249,22200,0.11
+P001944,Home item 001944,Home & Kitchen,S0250,8400,3.27
+P001945,Home item 001945,Home & Kitchen,S0250,13530,3.23
+P001946,Home item 001946,Home & Kitchen,S0250,1330,1.68
+P001947,Home item 001947,Home & Kitchen,S0250,6880,1.85
+P001948,Home item 001948,Home & Kitchen,S0250,2820,2.14
+P001949,Home item 001949,Home & Kitchen,S0250,1780,4.34
+P001950,Home item 001950,Home & Kitchen,S0250,3320,2.43
+P001951,Home item 001951,Home & Kitchen,S0250,4050,3.94
+P001952,Home item 001952,Home & Kitchen,S0250,2000,3.08
+P001953,Home item 001953,Home & Kitchen,S0250,1280,4.17
+P001954,Groceries item 001954,Groceries,S0251,510,2.03
+P001955,Groceries item 001955,Groceries,S0251,1690,2.65
+P001956,Groceries item 001956,Groceries,S0251,2180,1.63
+P001957,Groceries item 001957,Groceries,S0251,1170,2.26
+P001958,Groceries item 001958,Groceries,S0251,1150,3.62
+P001959,Groceries item 001959,Groceries,S0251,790,3.03
+P001960,Phones item 001960,Phones & Accessories,S0252,14850,0.18
+P001961,Phones item 001961,Phones & Accessories,S0252,2640,0.33
+P001962,Phones item 001962,Phones & Accessories,S0252,36400,0.26
+P001963,Phones item 001963,Phones & Accessories,S0252,5630,0.32
+P001964,Phones item 001964,Phones & Accessories,S0252,3260,0.22
+P001965,Groceries item 001965,Groceries,S0253,1090,2.71
+P001966,Groceries item 001966,Groceries,S0253,1360,1.39
+P001967,Groceries item 001967,Groceries,S0253,1650,1.42
+P001968,Groceries item 001968,Groceries,S0253,820,1.94
+P001969,Groceries item 001969,Groceries,S0253,870,1.32
+P001970,Groceries item 001970,Groceries,S0253,600,2.82
+P001971,Groceries item 001971,Groceries,S0253,660,2.15
+P001972,Groceries item 001972,Groceries,S0253,1720,1.78
+P001973,Fashion item 001973,Fashion,S0254,1430,0.86
+P001974,Fashion item 001974,Fashion,S0254,5200,0.51
+P001975,Fashion item 001975,Fashion,S0254,1750,0.37
+P001976,Fashion item 001976,Fashion,S0254,3210,0.24
+P001977,Fashion item 001977,Fashion,S0254,1900,0.59
+P001978,Fashion item 001978,Fashion,S0254,2430,1.64
+P001979,Fashion item 001979,Fashion,S0254,1150,0.57
+P001980,Groceries item 001980,Groceries,S0255,1660,1.67
+P001981,Groceries item 001981,Groceries,S0255,1360,1.25
+P001982,Phones item 001982,Phones & Accessories,S0255,41260,0.22
+P001983,Groceries item 001983,Groceries,S0255,1050,2.25
+P001984,Phones item 001984,Phones & Accessories,S0255,9910,0.34
+P001985,Groceries item 001985,Groceries,S0255,920,3.29
+P001986,Phones item 001986,Phones & Accessories,S0255,23930,0.37
+P001987,Beauty item 001987,Beauty & Personal Care,S0256,2120,0.18
+P001988,Beauty item 001988,Beauty & Personal Care,S0256,2510,0.32
+P001989,Beauty item 001989,Beauty & Personal Care,S0256,2450,0.26
+P001990,Beauty item 001990,Beauty & Personal Care,S0256,2070,0.34
+P001991,Beauty item 001991,Beauty & Personal Care,S0256,1900,0.32
+P001992,Electronics item 001992,Electronics,S0257,93170,5.21
+P001993,Electronics item 001993,Electronics,S0257,17020,2.74
+P001994,Electronics item 001994,Electronics,S0257,4970,3.97
+P001995,Electronics item 001995,Electronics,S0257,43940,3.65
+P001996,Electronics item 001996,Electronics,S0257,20870,2.66
+P001997,Electronics item 001997,Electronics,S0257,19370,6.22
+P001998,Electronics item 001998,Electronics,S0257,6120,5.56
+P001999,Electronics item 001999,Electronics,S0257,4310,2.79
+P002000,Electronics item 002000,Electronics,S0257,4990,1.92
+P002001,Electronics item 002001,Electronics,S0258,17570,3.62
+P002002,Phones item 002002,Phones & Accessories,S0258,1050,0.28
+P002003,Phones item 002003,Phones & Accessories,S0258,10080,0.31
+P002004,Phones item 002004,Phones & Accessories,S0258,5330,0.33
+P002005,Phones item 002005,Phones & Accessories,S0259,14560,0.56
+P002006,Phones item 002006,Phones & Accessories,S0259,19210,0.17
+P002007,Phones item 002007,Phones & Accessories,S0259,7060,0.41
+P002008,Phones item 002008,Phones & Accessories,S0259,2390,0.3
+P002009,Phones item 002009,Phones & Accessories,S0259,16850,0.19
+P002010,Phones item 002010,Phones & Accessories,S0259,11270,0.42
+P002011,Phones item 002011,Phones & Accessories,S0259,23640,0.27
+P002012,Phones item 002012,Phones & Accessories,S0259,10960,0.74
+P002013,Phones item 002013,Phones & Accessories,S0259,6030,0.37
+P002014,Phones item 002014,Phones & Accessories,S0259,25980,0.35
+P002015,Phones item 002015,Phones & Accessories,S0259,9180,0.45
+P002016,Electronics item 002016,Electronics,S0260,14730,7.74
+P002017,Electronics item 002017,Electronics,S0260,8250,0.68
+P002018,Electronics item 002018,Electronics,S0260,9000,2.83
+P002019,Electronics item 002019,Electronics,S0260,7280,1.13
+P002020,Beauty item 002020,Beauty & Personal Care,S0261,1250,0.69
+P002021,Beauty item 002021,Beauty & Personal Care,S0261,1350,0.57
+P002022,Beauty item 002022,Beauty & Personal Care,S0261,960,0.65
+P002023,Beauty item 002023,Beauty & Personal Care,S0261,470,0.37
+P002024,Beauty item 002024,Beauty & Personal Care,S0261,930,0.68
+P002025,Beauty item 002025,Beauty & Personal Care,S0261,1990,0.34
+P002026,Beauty item 002026,Beauty & Personal Care,S0261,3510,0.4
+P002027,Beauty item 002027,Beauty & Personal Care,S0261,3650,0.26
+P002028,Beauty item 002028,Beauty & Personal Care,S0261,1330,0.53
+P002029,Beauty item 002029,Beauty & Personal Care,S0261,810,0.52
+P002030,Beauty item 002030,Beauty & Personal Care,S0262,1540,0.48
+P002031,Beauty item 002031,Beauty & Personal Care,S0262,2040,0.17
+P002032,Beauty item 002032,Beauty & Personal Care,S0262,2860,0.35
+P002033,Beauty item 002033,Beauty & Personal Care,S0262,2200,0.28
+P002034,Beauty item 002034,Beauty & Personal Care,S0262,790,0.49
+P002035,Beauty item 002035,Beauty & Personal Care,S0262,2030,0.44
+P002036,Beauty item 002036,Beauty & Personal Care,S0262,2210,0.27
+P002037,Beauty item 002037,Beauty & Personal Care,S0262,1130,0.62
+P002038,Beauty item 002038,Beauty & Personal Care,S0262,880,0.13
+P002039,Beauty item 002039,Beauty & Personal Care,S0262,2340,0.33
+P002040,Beauty item 002040,Beauty & Personal Care,S0263,1950,0.48
+P002041,Groceries item 002041,Groceries,S0263,2040,1.81
+P002042,Beauty item 002042,Beauty & Personal Care,S0263,1280,0.31
+P002043,Groceries item 002043,Groceries,S0263,960,1.59
+P002044,Beauty item 002044,Beauty & Personal Care,S0264,2020,0.26
+P002045,Beauty item 002045,Beauty & Personal Care,S0264,1560,0.35
+P002046,Beauty item 002046,Beauty & Personal Care,S0264,1440,1.04
+P002047,Beauty item 002047,Beauty & Personal Care,S0264,2960,0.3
+P002048,Beauty item 002048,Beauty & Personal Care,S0264,1080,0.18
+P002049,Beauty item 002049,Beauty & Personal Care,S0264,1470,0.32
+P002050,Beauty item 002050,Beauty & Personal Care,S0264,1130,1.22
+P002051,Beauty item 002051,Beauty & Personal Care,S0264,570,0.36
+P002052,Beauty item 002052,Beauty & Personal Care,S0264,1270,0.36
+P002053,Beauty item 002053,Beauty & Personal Care,S0264,1600,0.39
+P002054,Fashion item 002054,Fashion,S0265,2180,0.55
+P002055,Home item 002055,Home & Kitchen,S0265,7860,0.9
+P002056,Home item 002056,Home & Kitchen,S0265,3360,6.12
+P002057,Fashion item 002057,Fashion,S0265,1540,0.28
+P002058,Fashion item 002058,Fashion,S0266,5980,0.44
+P002059,Beauty item 002059,Beauty & Personal Care,S0266,3490,0.26
+P002060,Beauty item 002060,Beauty & Personal Care,S0266,3530,0.94
+P002061,Fashion item 002061,Fashion,S0266,1110,0.51
+P002062,Groceries item 002062,Groceries,S0267,1720,9.59
+P002063,Groceries item 002063,Groceries,S0267,910,0.51
+P002064,Groceries item 002064,Groceries,S0267,1440,1.66
+P002065,Groceries item 002065,Groceries,S0267,1000,0.87
+P002066,Groceries item 002066,Groceries,S0267,2540,1.64
+P002067,Groceries item 002067,Groceries,S0267,2180,3.29
+P002068,Groceries item 002068,Groceries,S0268,1810,3.07
+P002069,Groceries item 002069,Groceries,S0268,1420,2.56
+P002070,Groceries item 002070,Groceries,S0268,720,1.9
+P002071,Groceries item 002071,Groceries,S0268,1640,4.62
+P002072,Electronics item 002072,Electronics,S0269,24080,2.06
+P002073,Electronics item 002073,Electronics,S0269,5580,1.73
+P002074,Electronics item 002074,Electronics,S0269,17160,2.53
+P002075,Electronics item 002075,Electronics,S0269,54280,4.85
+P002076,Home item 002076,Home & Kitchen,S0270,4810,3.32
+P002077,Home item 002077,Home & Kitchen,S0270,2820,4.02
+P002078,Home item 002078,Home & Kitchen,S0270,5140,0.55
+P002079,Home item 002079,Home & Kitchen,S0270,3040,2.35
+P002080,Home item 002080,Home & Kitchen,S0270,3010,2.78
+P002081,Home item 002081,Home & Kitchen,S0270,1270,0.99
+P002082,Home item 002082,Home & Kitchen,S0270,3140,1.68
+P002083,Home item 002083,Home & Kitchen,S0270,920,1.85
+P002084,Home item 002084,Home & Kitchen,S0270,1120,1.38
+P002085,Groceries item 002085,Groceries,S0271,1680,2.45
+P002086,Phones item 002086,Phones & Accessories,S0271,9010,0.26
+P002087,Groceries item 002087,Groceries,S0271,3150,0.73
+P002088,Groceries item 002088,Groceries,S0271,980,4.83
+P002089,Phones item 002089,Phones & Accessories,S0271,6990,0.29
+P002090,Beauty item 002090,Beauty & Personal Care,S0272,1890,0.24
+P002091,Beauty item 002091,Beauty & Personal Care,S0272,2450,0.29
+P002092,Beauty item 002092,Beauty & Personal Care,S0272,1420,0.74
+P002093,Beauty item 002093,Beauty & Personal Care,S0272,1040,0.29
+P002094,Beauty item 002094,Beauty & Personal Care,S0272,2040,0.4
+P002095,Beauty item 002095,Beauty & Personal Care,S0272,2390,0.15
+P002096,Beauty item 002096,Beauty & Personal Care,S0272,2310,0.29
+P002097,Beauty item 002097,Beauty & Personal Care,S0272,2140,0.36
+P002098,Beauty item 002098,Beauty & Personal Care,S0272,870,0.38
+P002099,Beauty item 002099,Beauty & Personal Care,S0272,3910,0.35
+P002100,Phones item 002100,Phones & Accessories,S0273,12160,0.34
+P002101,Phones item 002101,Phones & Accessories,S0273,4310,0.27
+P002102,Phones item 002102,Phones & Accessories,S0273,19990,0.36
+P002103,Phones item 002103,Phones & Accessories,S0273,4930,0.51
+P002104,Phones item 002104,Phones & Accessories,S0273,6760,0.3
+P002105,Phones item 002105,Phones & Accessories,S0273,8480,0.17
+P002106,Phones item 002106,Phones & Accessories,S0273,4530,0.22
+P002107,Phones item 002107,Phones & Accessories,S0273,12630,0.23
+P002108,Phones item 002108,Phones & Accessories,S0273,4020,0.19
+P002109,Phones item 002109,Phones & Accessories,S0273,4250,0.13
+P002110,Fashion item 002110,Fashion,S0274,1820,0.4
+P002111,Fashion item 002111,Fashion,S0274,1700,0.47
+P002112,Fashion item 002112,Fashion,S0274,1930,0.56
+P002113,Fashion item 002113,Fashion,S0274,820,0.35
+P002114,Fashion item 002114,Fashion,S0274,1670,1.0
+P002115,Fashion item 002115,Fashion,S0274,1390,0.55
+P002116,Fashion item 002116,Fashion,S0274,2600,1.08
+P002117,Fashion item 002117,Fashion,S0274,2770,0.32
+P002118,Fashion item 002118,Fashion,S0274,2270,0.64
+P002119,Fashion item 002119,Fashion,S0274,4100,0.45
+P002120,Fashion item 002120,Fashion,S0274,3000,0.3
+P002121,Fashion item 002121,Fashion,S0274,1620,0.49
+P002122,Groceries item 002122,Groceries,S0275,1990,2.36
+P002123,Groceries item 002123,Groceries,S0275,370,1.84
+P002124,Groceries item 002124,Groceries,S0275,1890,2.1
+P002125,Groceries item 002125,Groceries,S0275,2260,4.86
+P002126,Groceries item 002126,Groceries,S0275,940,1.71
+P002127,Groceries item 002127,Groceries,S0275,870,2.29
+P002128,Groceries item 002128,Groceries,S0275,1300,3.23
+P002129,Groceries item 002129,Groceries,S0275,820,1.16
+P002130,Groceries item 002130,Groceries,S0275,1560,0.5
+P002131,Beauty item 002131,Beauty & Personal Care,S0276,1260,0.27
+P002132,Home item 002132,Home & Kitchen,S0276,1860,2.89
+P002133,Home item 002133,Home & Kitchen,S0276,5150,3.5
+P002134,Beauty item 002134,Beauty & Personal Care,S0276,630,0.9
+P002135,Home item 002135,Home & Kitchen,S0276,2800,2.63
+P002136,Beauty item 002136,Beauty & Personal Care,S0276,5540,0.6
+P002137,Beauty item 002137,Beauty & Personal Care,S0276,2430,0.56
+P002138,Beauty item 002138,Beauty & Personal Care,S0276,430,1.24
+P002139,Beauty item 002139,Beauty & Personal Care,S0276,1050,0.71
+P002140,Beauty item 002140,Beauty & Personal Care,S0276,890,0.2
+P002141,Home item 002141,Home & Kitchen,S0276,4510,1.87
+P002142,Beauty item 002142,Beauty & Personal Care,S0276,1600,0.48
+P002143,Groceries item 002143,Groceries,S0277,1580,2.36
+P002144,Groceries item 002144,Groceries,S0277,610,1.95
+P002145,Groceries item 002145,Groceries,S0277,1330,1.01
+P002146,Groceries item 002146,Groceries,S0277,870,4.72
+P002147,Groceries item 002147,Groceries,S0277,1770,5.14
+P002148,Groceries item 002148,Groceries,S0277,790,2.23
+P002149,Groceries item 002149,Groceries,S0277,1110,4.56
+P002150,Groceries item 002150,Groceries,S0277,1330,3.8
+P002151,Groceries item 002151,Groceries,S0277,1010,2.81
+P002152,Groceries item 002152,Groceries,S0277,2420,0.65
+P002153,Groceries item 002153,Groceries,S0277,1010,2.78
+P002154,Groceries item 002154,Groceries,S0277,760,3.32
+P002155,Groceries item 002155,Groceries,S0278,1210,1.39
+P002156,Phones item 002156,Phones & Accessories,S0278,19030,1.34
+P002157,Groceries item 002157,Groceries,S0278,1450,1.36
+P002158,Groceries item 002158,Groceries,S0278,2230,2.41
+P002159,Groceries item 002159,Groceries,S0278,1030,1.49
+P002160,Phones item 002160,Phones & Accessories,S0278,3790,0.18
+P002161,Groceries item 002161,Groceries,S0278,750,2.97
+P002162,Phones item 002162,Phones & Accessories,S0278,19660,0.24
+P002163,Phones item 002163,Phones & Accessories,S0278,6210,0.15
+P002164,Phones item 002164,Phones & Accessories,S0278,3520,0.42
+P002165,Phones item 002165,Phones & Accessories,S0278,4130,0.68
+P002166,Phones item 002166,Phones & Accessories,S0278,9750,0.29
+P002167,Fashion item 002167,Fashion,S0279,1370,0.23
+P002168,Fashion item 002168,Fashion,S0279,3360,0.27
+P002169,Fashion item 002169,Fashion,S0279,4120,0.28
+P002170,Fashion item 002170,Fashion,S0279,4880,0.83
+P002171,Fashion item 002171,Fashion,S0279,2970,0.24
+P002172,Fashion item 002172,Fashion,S0279,950,0.58
+P002173,Fashion item 002173,Fashion,S0279,2920,0.37
+P002174,Groceries item 002174,Groceries,S0280,1180,1.71
+P002175,Groceries item 002175,Groceries,S0280,6170,1.44
+P002176,Groceries item 002176,Groceries,S0280,2000,0.98
+P002177,Groceries item 002177,Groceries,S0280,1280,4.8
+P002178,Groceries item 002178,Groceries,S0280,1430,1.27
+P002179,Groceries item 002179,Groceries,S0280,2650,0.87
+P002180,Groceries item 002180,Groceries,S0280,2100,4.24
+P002181,Groceries item 002181,Groceries,S0280,1410,2.92
+P002182,Groceries item 002182,Groceries,S0280,580,5.53
+P002183,Groceries item 002183,Groceries,S0280,570,2.58
+P002184,Groceries item 002184,Groceries,S0280,970,1.92
+P002185,Groceries item 002185,Groceries,S0280,1490,2.11
+P002186,Electronics item 002186,Electronics,S0281,1230,1.28
+P002187,Phones item 002187,Phones & Accessories,S0281,42690,0.52
+P002188,Electronics item 002188,Electronics,S0281,9850,8.37
+P002189,Electronics item 002189,Electronics,S0281,4190,1.07
+P002190,Phones item 002190,Phones & Accessories,S0281,15050,0.23
+P002191,Phones item 002191,Phones & Accessories,S0281,6480,0.21
+P002192,Electronics item 002192,Electronics,S0281,27730,1.75
+P002193,Home item 002193,Home & Kitchen,S0282,3420,2.96
+P002194,Home item 002194,Home & Kitchen,S0282,14390,3.32
+P002195,Home item 002195,Home & Kitchen,S0282,4490,2.84
+P002196,Home item 002196,Home & Kitchen,S0282,3360,1.29
+P002197,Home item 002197,Home & Kitchen,S0282,620,3.07
+P002198,Home item 002198,Home & Kitchen,S0282,6240,1.52
+P002199,Groceries item 002199,Groceries,S0283,1530,3.96
+P002200,Groceries item 002200,Groceries,S0283,830,3.0
+P002201,Groceries item 002201,Groceries,S0283,1330,1.7
+P002202,Groceries item 002202,Groceries,S0283,1200,3.48
+P002203,Groceries item 002203,Groceries,S0283,740,1.99
+P002204,Phones item 002204,Phones & Accessories,S0284,11030,0.27
+P002205,Phones item 002205,Phones & Accessories,S0284,10190,0.39
+P002206,Phones item 002206,Phones & Accessories,S0284,18140,0.24
+P002207,Phones item 002207,Phones & Accessories,S0284,5080,0.41
+P002208,Phones item 002208,Phones & Accessories,S0284,4490,0.7
+P002209,Phones item 002209,Phones & Accessories,S0284,2630,0.47
+P002210,Phones item 002210,Phones & Accessories,S0284,2410,0.14
+P002211,Electronics item 002211,Electronics,S0285,27980,6.46
+P002212,Groceries item 002212,Groceries,S0285,610,1.41
+P002213,Groceries item 002213,Groceries,S0285,3080,1.73
+P002214,Electronics item 002214,Electronics,S0285,8800,2.31
+P002215,Electronics item 002215,Electronics,S0285,32040,7.3
+P002216,Groceries item 002216,Groceries,S0285,1290,2.6
+P002217,Groceries item 002217,Groceries,S0285,2300,2.0
+P002218,Groceries item 002218,Groceries,S0285,1450,2.13
+P002219,Electronics item 002219,Electronics,S0285,12800,0.86
+P002220,Electronics item 002220,Electronics,S0285,4240,1.5
+P002221,Electronics item 002221,Electronics,S0285,17480,5.12
+P002222,Groceries item 002222,Groceries,S0285,1450,3.17
+P002223,Home item 002223,Home & Kitchen,S0286,1830,3.54
+P002224,Home item 002224,Home & Kitchen,S0286,1170,3.49
+P002225,Home item 002225,Home & Kitchen,S0286,2300,3.19
+P002226,Home item 002226,Home & Kitchen,S0286,7960,0.85
+P002227,Home item 002227,Home & Kitchen,S0286,11660,2.27
+P002228,Home item 002228,Home & Kitchen,S0287,950,1.83
+P002229,Home item 002229,Home & Kitchen,S0287,1560,2.24
+P002230,Home item 002230,Home & Kitchen,S0287,640,3.63
+P002231,Home item 002231,Home & Kitchen,S0287,1230,1.98
+P002232,Home item 002232,Home & Kitchen,S0287,1510,3.36
+P002233,Home item 002233,Home & Kitchen,S0287,7240,1.88
+P002234,Home item 002234,Home & Kitchen,S0287,1550,2.65
+P002235,Home item 002235,Home & Kitchen,S0287,4190,2.67
+P002236,Home item 002236,Home & Kitchen,S0287,16010,3.48
+P002237,Groceries item 002237,Groceries,S0288,1160,3.83
+P002238,Groceries item 002238,Groceries,S0288,1930,3.14
+P002239,Beauty item 002239,Beauty & Personal Care,S0288,1520,0.27
+P002240,Beauty item 002240,Beauty & Personal Care,S0288,2010,0.21
+P002241,Beauty item 002241,Beauty & Personal Care,S0288,3620,0.86
+P002242,Beauty item 002242,Beauty & Personal Care,S0288,3180,0.82
+P002243,Beauty item 002243,Beauty & Personal Care,S0288,5490,1.32
+P002244,Beauty item 002244,Beauty & Personal Care,S0288,1200,1.0
+P002245,Beauty item 002245,Beauty & Personal Care,S0288,2260,1.66
+P002246,Beauty item 002246,Beauty & Personal Care,S0288,1620,0.72
+P002247,Electronics item 002247,Electronics,S0289,18560,19.37
+P002248,Electronics item 002248,Electronics,S0289,86520,5.88
+P002249,Electronics item 002249,Electronics,S0289,4310,2.87
+P002250,Electronics item 002250,Electronics,S0289,35320,1.65
+P002251,Electronics item 002251,Electronics,S0289,13700,1.77
+P002252,Electronics item 002252,Electronics,S0289,9810,1.28
+P002253,Electronics item 002253,Electronics,S0289,8920,2.77
+P002254,Electronics item 002254,Electronics,S0289,20380,1.35
+P002255,Electronics item 002255,Electronics,S0289,66460,2.8
+P002256,Electronics item 002256,Electronics,S0290,10530,2.23
+P002257,Electronics item 002257,Electronics,S0290,36710,1.68
+P002258,Electronics item 002258,Electronics,S0290,14420,4.34
+P002259,Electronics item 002259,Electronics,S0290,7160,4.46
+P002260,Electronics item 002260,Electronics,S0290,21390,1.17
+P002261,Electronics item 002261,Electronics,S0290,10200,14.27
+P002262,Electronics item 002262,Electronics,S0290,16370,5.23
+P002263,Beauty item 002263,Beauty & Personal Care,S0291,1350,0.77
+P002264,Groceries item 002264,Groceries,S0291,4670,1.81
+P002265,Beauty item 002265,Beauty & Personal Care,S0291,750,0.3
+P002266,Groceries item 002266,Groceries,S0291,780,2.39
+P002267,Groceries item 002267,Groceries,S0291,940,1.39
+P002268,Beauty item 002268,Beauty & Personal Care,S0291,1070,0.46
+P002269,Beauty item 002269,Beauty & Personal Care,S0291,850,0.28
+P002270,Beauty item 002270,Beauty & Personal Care,S0291,1600,0.44
+P002271,Beauty item 002271,Beauty & Personal Care,S0291,2060,0.3
+P002272,Beauty item 002272,Beauty & Personal Care,S0291,1980,0.25
+P002273,Home item 002273,Home & Kitchen,S0292,9450,1.96
+P002274,Home item 002274,Home & Kitchen,S0292,6850,2.16
+P002275,Home item 002275,Home & Kitchen,S0292,4310,0.99
+P002276,Home item 002276,Home & Kitchen,S0292,1390,4.97
+P002277,Home item 002277,Home & Kitchen,S0292,4020,3.68
+P002278,Home item 002278,Home & Kitchen,S0292,4830,2.92
+P002279,Home item 002279,Home & Kitchen,S0292,3140,1.88
+P002280,Home item 002280,Home & Kitchen,S0292,4940,2.93
+P002281,Home item 002281,Home & Kitchen,S0292,1060,2.16
+P002282,Home item 002282,Home & Kitchen,S0292,1260,1.72
+P002283,Home item 002283,Home & Kitchen,S0292,9140,1.82
+P002284,Fashion item 002284,Fashion,S0293,10990,0.27
+P002285,Fashion item 002285,Fashion,S0293,720,1.01
+P002286,Fashion item 002286,Fashion,S0293,1920,0.75
+P002287,Fashion item 002287,Fashion,S0293,3270,0.35
+P002288,Fashion item 002288,Fashion,S0293,4230,0.92
+P002289,Fashion item 002289,Fashion,S0293,3080,0.44
+P002290,Fashion item 002290,Fashion,S0293,5060,0.3
+P002291,Fashion item 002291,Fashion,S0293,2110,0.49
+P002292,Fashion item 002292,Fashion,S0293,1940,0.65
+P002293,Fashion item 002293,Fashion,S0293,2600,0.29
+P002294,Phones item 002294,Phones & Accessories,S0294,9830,0.17
+P002295,Phones item 002295,Phones & Accessories,S0294,29700,0.29
+P002296,Phones item 002296,Phones & Accessories,S0294,1910,0.18
+P002297,Phones item 002297,Phones & Accessories,S0294,18750,0.83
+P002298,Phones item 002298,Phones & Accessories,S0294,9680,0.35
+P002299,Phones item 002299,Phones & Accessories,S0294,63990,0.4
+P002300,Beauty item 002300,Beauty & Personal Care,S0295,2430,0.2
+P002301,Beauty item 002301,Beauty & Personal Care,S0295,1100,0.14
+P002302,Beauty item 002302,Beauty & Personal Care,S0295,1050,0.48
+P002303,Beauty item 002303,Beauty & Personal Care,S0295,1180,0.59
+P002304,Beauty item 002304,Beauty & Personal Care,S0295,1520,0.85
+P002305,Beauty item 002305,Beauty & Personal Care,S0295,800,0.49
+P002306,Beauty item 002306,Beauty & Personal Care,S0295,1960,0.14
+P002307,Beauty item 002307,Beauty & Personal Care,S0295,1010,0.67
+P002308,Beauty item 002308,Beauty & Personal Care,S0295,1070,0.2
+P002309,Beauty item 002309,Beauty & Personal Care,S0295,1620,0.28
+P002310,Beauty item 002310,Beauty & Personal Care,S0295,2590,1.23
+P002311,Beauty item 002311,Beauty & Personal Care,S0296,1560,0.17
+P002312,Home item 002312,Home & Kitchen,S0296,3330,3.0
+P002313,Home item 002313,Home & Kitchen,S0296,4930,3.18
+P002314,Beauty item 002314,Beauty & Personal Care,S0296,940,0.43
+P002315,Home item 002315,Home & Kitchen,S0296,4180,1.11
+P002316,Beauty item 002316,Beauty & Personal Care,S0296,1630,0.14
+P002317,Beauty item 002317,Beauty & Personal Care,S0296,860,0.31
+P002318,Home item 002318,Home & Kitchen,S0296,840,2.89
+P002319,Beauty item 002319,Beauty & Personal Care,S0296,3000,0.53
+P002320,Home item 002320,Home & Kitchen,S0296,1340,1.54
+P002321,Beauty item 002321,Beauty & Personal Care,S0296,1340,0.17
+P002322,Beauty item 002322,Beauty & Personal Care,S0296,1170,0.89
+P002323,Home item 002323,Home & Kitchen,S0297,2250,1.71
+P002324,Home item 002324,Home & Kitchen,S0297,2360,1.97
+P002325,Home item 002325,Home & Kitchen,S0297,4280,1.21
+P002326,Home item 002326,Home & Kitchen,S0297,2840,2.5
+P002327,Home item 002327,Home & Kitchen,S0297,1000,3.22
+P002328,Home item 002328,Home & Kitchen,S0297,3820,2.03
+P002329,Home item 002329,Home & Kitchen,S0297,2850,2.36
+P002330,Home item 002330,Home & Kitchen,S0297,1250,1.34
+P002331,Electronics item 002331,Electronics,S0297,15470,2.96
+P002332,Home item 002332,Home & Kitchen,S0298,3360,3.83
+P002333,Home item 002333,Home & Kitchen,S0298,2010,2.09
+P002334,Electronics item 002334,Electronics,S0298,8870,2.89
+P002335,Home item 002335,Home & Kitchen,S0298,1860,2.1
+P002336,Home item 002336,Home & Kitchen,S0298,2510,0.83
+P002337,Home item 002337,Home & Kitchen,S0298,2470,1.42
+P002338,Home item 002338,Home & Kitchen,S0298,6560,3.59
+P002339,Electronics item 002339,Electronics,S0298,5350,2.57
+P002340,Electronics item 002340,Electronics,S0298,38100,4.0
+P002341,Beauty item 002341,Beauty & Personal Care,S0299,520,0.69
+P002342,Beauty item 002342,Beauty & Personal Care,S0299,1510,0.47
+P002343,Beauty item 002343,Beauty & Personal Care,S0299,1090,0.4
+P002344,Beauty item 002344,Beauty & Personal Care,S0299,2470,0.27
+P002345,Beauty item 002345,Beauty & Personal Care,S0299,1860,0.61
+P002346,Beauty item 002346,Beauty & Personal Care,S0299,780,0.26
+P002347,Beauty item 002347,Beauty & Personal Care,S0299,1370,0.8
+P002348,Beauty item 002348,Beauty & Personal Care,S0299,2670,0.23
+P002349,Groceries item 002349,Groceries,S0300,1110,2.36
+P002350,Groceries item 002350,Groceries,S0300,1500,4.63
+P002351,Groceries item 002351,Groceries,S0300,1530,2.4
+P002352,Groceries item 002352,Groceries,S0300,530,8.44
+P002353,Groceries item 002353,Groceries,S0300,630,2.18
+P002354,Groceries item 002354,Groceries,S0300,1660,2.44
+P002355,Groceries item 002355,Groceries,S0300,1780,0.97
+P002356,Groceries item 002356,Groceries,S0301,1170,3.19
+P002357,Groceries item 002357,Groceries,S0301,2010,1.93
+P002358,Groceries item 002358,Groceries,S0301,2030,3.85
+P002359,Groceries item 002359,Groceries,S0301,1630,3.06
+P002360,Groceries item 002360,Groceries,S0302,1180,2.02
+P002361,Phones item 002361,Phones & Accessories,S0302,4280,0.97
+P002362,Phones item 002362,Phones & Accessories,S0302,16630,0.72
+P002363,Groceries item 002363,Groceries,S0302,1900,1.54
+P002364,Groceries item 002364,Groceries,S0303,1980,2.18
+P002365,Groceries item 002365,Groceries,S0303,1170,1.79
+P002366,Groceries item 002366,Groceries,S0303,1480,2.07
+P002367,Groceries item 002367,Groceries,S0303,1060,1.97
+P002368,Groceries item 002368,Groceries,S0303,1860,2.76
+P002369,Groceries item 002369,Groceries,S0303,1190,2.96
+P002370,Groceries item 002370,Groceries,S0303,1000,1.94
+P002371,Groceries item 002371,Groceries,S0303,1250,2.32
+P002372,Groceries item 002372,Groceries,S0303,1780,0.55
+P002373,Groceries item 002373,Groceries,S0303,700,2.99
+P002374,Groceries item 002374,Groceries,S0303,2300,2.97
+P002375,Groceries item 002375,Groceries,S0304,2430,1.15
+P002376,Groceries item 002376,Groceries,S0304,960,1.37
+P002377,Groceries item 002377,Groceries,S0304,2340,2.85
+P002378,Groceries item 002378,Groceries,S0304,1670,2.62
+P002379,Electronics item 002379,Electronics,S0305,79590,1.87
+P002380,Electronics item 002380,Electronics,S0305,44030,3.3
+P002381,Electronics item 002381,Electronics,S0305,23260,2.29
+P002382,Electronics item 002382,Electronics,S0305,46750,7.83
+P002383,Electronics item 002383,Electronics,S0305,14570,3.04
+P002384,Electronics item 002384,Electronics,S0305,34630,6.62
+P002385,Electronics item 002385,Electronics,S0305,6000,1.02
+P002386,Electronics item 002386,Electronics,S0305,9720,2.29
+P002387,Beauty item 002387,Beauty & Personal Care,S0306,2680,0.47
+P002388,Beauty item 002388,Beauty & Personal Care,S0306,1340,0.53
+P002389,Beauty item 002389,Beauty & Personal Care,S0306,1930,0.51
+P002390,Beauty item 002390,Beauty & Personal Care,S0306,9080,0.36
+P002391,Beauty item 002391,Beauty & Personal Care,S0306,500,0.18
+P002392,Beauty item 002392,Beauty & Personal Care,S0306,1850,0.74
+P002393,Beauty item 002393,Beauty & Personal Care,S0306,2090,0.27
+P002394,Beauty item 002394,Beauty & Personal Care,S0306,2590,0.4
+P002395,Beauty item 002395,Beauty & Personal Care,S0306,2650,0.26
+P002396,Beauty item 002396,Beauty & Personal Care,S0306,4480,0.43
+P002397,Beauty item 002397,Beauty & Personal Care,S0306,1520,0.59
+P002398,Fashion item 002398,Fashion,S0307,1490,0.46
+P002399,Fashion item 002399,Fashion,S0307,2000,0.33
+P002400,Fashion item 002400,Fashion,S0307,3270,0.26
+P002401,Fashion item 002401,Fashion,S0307,1700,0.48
+P002402,Phones item 002402,Phones & Accessories,S0307,17650,0.36
+P002403,Fashion item 002403,Fashion,S0307,930,0.22
+P002404,Phones item 002404,Phones & Accessories,S0307,8770,0.09
+P002405,Fashion item 002405,Fashion,S0307,3530,0.67
+P002406,Phones item 002406,Phones & Accessories,S0307,3680,0.22
+P002407,Beauty item 002407,Beauty & Personal Care,S0308,2940,0.13
+P002408,Electronics item 002408,Electronics,S0308,2950,2.12
+P002409,Beauty item 002409,Beauty & Personal Care,S0308,880,0.39
+P002410,Electronics item 002410,Electronics,S0308,15490,1.64
+P002411,Beauty item 002411,Beauty & Personal Care,S0308,3750,0.58
+P002412,Beauty item 002412,Beauty & Personal Care,S0308,3470,0.43
+P002413,Beauty item 002413,Beauty & Personal Care,S0308,1040,0.34
+P002414,Electronics item 002414,Electronics,S0309,19630,2.8
+P002415,Electronics item 002415,Electronics,S0309,24170,3.53
+P002416,Electronics item 002416,Electronics,S0309,6360,6.11
+P002417,Electronics item 002417,Electronics,S0309,19660,4.11
+P002418,Electronics item 002418,Electronics,S0309,25480,7.5
+P002419,Electronics item 002419,Electronics,S0309,5560,1.41
+P002420,Electronics item 002420,Electronics,S0309,5590,3.65
+P002421,Electronics item 002421,Electronics,S0309,8290,0.96
+P002422,Electronics item 002422,Electronics,S0309,36860,4.03
+P002423,Home item 002423,Home & Kitchen,S0310,2000,2.53
+P002424,Home item 002424,Home & Kitchen,S0310,2720,1.68
+P002425,Home item 002425,Home & Kitchen,S0310,5510,1.56
+P002426,Home item 002426,Home & Kitchen,S0310,2330,1.83
+P002427,Home item 002427,Home & Kitchen,S0310,10200,2.54
+P002428,Home item 002428,Home & Kitchen,S0310,790,2.24
+P002429,Home item 002429,Home & Kitchen,S0310,1780,1.23
+P002430,Home item 002430,Home & Kitchen,S0310,8230,0.89
+P002431,Home item 002431,Home & Kitchen,S0310,2690,1.42
+P002432,Home item 002432,Home & Kitchen,S0310,2330,2.17
+P002433,Fashion item 002433,Fashion,S0311,2290,1.01
+P002434,Fashion item 002434,Fashion,S0311,7350,0.73
+P002435,Fashion item 002435,Fashion,S0311,1540,0.58
+P002436,Home item 002436,Home & Kitchen,S0311,1510,3.75
+P002437,Home item 002437,Home & Kitchen,S0311,5850,1.24
+P002438,Home item 002438,Home & Kitchen,S0311,1130,1.78
+P002439,Fashion item 002439,Fashion,S0311,2380,0.58
+P002440,Fashion item 002440,Fashion,S0311,3850,1.15
+P002441,Fashion item 002441,Fashion,S0311,2490,0.46
+P002442,Fashion item 002442,Fashion,S0311,1940,0.49
+P002443,Fashion item 002443,Fashion,S0311,2970,0.3
+P002444,Fashion item 002444,Fashion,S0311,2670,0.54
+P002445,Fashion item 002445,Fashion,S0312,1920,0.88
+P002446,Fashion item 002446,Fashion,S0312,2340,0.34
+P002447,Fashion item 002447,Fashion,S0312,1190,0.35
+P002448,Fashion item 002448,Fashion,S0312,2520,0.53
+P002449,Fashion item 002449,Fashion,S0312,1280,0.12
+P002450,Electronics item 002450,Electronics,S0313,81670,1.43
+P002451,Electronics item 002451,Electronics,S0313,4830,2.32
+P002452,Electronics item 002452,Electronics,S0313,7920,2.02
+P002453,Electronics item 002453,Electronics,S0313,37200,3.52
+P002454,Electronics item 002454,Electronics,S0313,8550,1.42
+P002455,Electronics item 002455,Electronics,S0313,3120,4.29
+P002456,Electronics item 002456,Electronics,S0313,8330,5.35
+P002457,Electronics item 002457,Electronics,S0313,8790,3.44
+P002458,Home item 002458,Home & Kitchen,S0314,12120,5.56
+P002459,Home item 002459,Home & Kitchen,S0314,2300,2.68
+P002460,Home item 002460,Home & Kitchen,S0314,540,1.45
+P002461,Home item 002461,Home & Kitchen,S0314,4420,2.97
+P002462,Home item 002462,Home & Kitchen,S0314,7830,3.65
+P002463,Home item 002463,Home & Kitchen,S0314,6340,5.4
+P002464,Beauty item 002464,Beauty & Personal Care,S0315,770,0.32
+P002465,Beauty item 002465,Beauty & Personal Care,S0315,1360,0.56
+P002466,Beauty item 002466,Beauty & Personal Care,S0315,1420,1.23
+P002467,Beauty item 002467,Beauty & Personal Care,S0315,600,0.78
+P002468,Beauty item 002468,Beauty & Personal Care,S0315,3630,0.28
+P002469,Beauty item 002469,Beauty & Personal Care,S0315,2940,0.2
+P002470,Beauty item 002470,Beauty & Personal Care,S0315,2940,0.6
+P002471,Beauty item 002471,Beauty & Personal Care,S0315,1210,0.12
+P002472,Beauty item 002472,Beauty & Personal Care,S0315,1410,0.49
+P002473,Beauty item 002473,Beauty & Personal Care,S0315,2470,0.21
+P002474,Fashion item 002474,Fashion,S0316,3420,0.45
+P002475,Fashion item 002475,Fashion,S0316,4200,0.36
+P002476,Fashion item 002476,Fashion,S0316,2560,0.91
+P002477,Fashion item 002477,Fashion,S0316,2520,0.68
+P002478,Fashion item 002478,Fashion,S0316,1170,0.44
+P002479,Groceries item 002479,Groceries,S0317,1490,1.82
+P002480,Phones item 002480,Phones & Accessories,S0317,10850,0.4
+P002481,Phones item 002481,Phones & Accessories,S0317,9380,0.33
+P002482,Groceries item 002482,Groceries,S0317,1600,1.38
+P002483,Phones item 002483,Phones & Accessories,S0317,5190,0.3
+P002484,Phones item 002484,Phones & Accessories,S0317,5480,0.44
+P002485,Groceries item 002485,Groceries,S0317,1870,0.75
+P002486,Phones item 002486,Phones & Accessories,S0317,11330,0.38
+P002487,Phones item 002487,Phones & Accessories,S0317,7550,0.35
+P002488,Groceries item 002488,Groceries,S0317,1790,2.96
+P002489,Phones item 002489,Phones & Accessories,S0317,13260,0.86
+P002490,Beauty item 002490,Beauty & Personal Care,S0318,290,0.65
+P002491,Fashion item 002491,Fashion,S0318,1070,0.34
+P002492,Fashion item 002492,Fashion,S0318,590,0.44
+P002493,Fashion item 002493,Fashion,S0318,1070,0.79
+P002494,Electronics item 002494,Electronics,S0319,1500,1.61
+P002495,Electronics item 002495,Electronics,S0319,4270,7.65
+P002496,Electronics item 002496,Electronics,S0319,6300,1.62
+P002497,Electronics item 002497,Electronics,S0319,2340,3.39
+P002498,Beauty item 002498,Beauty & Personal Care,S0320,2210,0.52
+P002499,Beauty item 002499,Beauty & Personal Care,S0320,4040,0.56
+P002500,Home item 002500,Home & Kitchen,S0320,3090,1.36
+P002501,Beauty item 002501,Beauty & Personal Care,S0320,7300,0.27
+P002502,Home item 002502,Home & Kitchen,S0320,1330,2.4
+P002503,Home item 002503,Home & Kitchen,S0320,7620,1.64
+P002504,Beauty item 002504,Beauty & Personal Care,S0320,1290,0.55
+P002505,Home item 002505,Home & Kitchen,S0320,2390,2.01
+P002506,Electronics item 002506,Electronics,S0321,32810,5.01
+P002507,Electronics item 002507,Electronics,S0321,74950,2.12
+P002508,Electronics item 002508,Electronics,S0321,10520,2.77
+P002509,Electronics item 002509,Electronics,S0321,6760,2.13
+P002510,Electronics item 002510,Electronics,S0321,6540,2.95
+P002511,Electronics item 002511,Electronics,S0321,15910,2.99
+P002512,Electronics item 002512,Electronics,S0321,13600,3.75
+P002513,Electronics item 002513,Electronics,S0321,6960,1.78
+P002514,Electronics item 002514,Electronics,S0321,9340,3.36
+P002515,Electronics item 002515,Electronics,S0321,48400,10.69
+P002516,Electronics item 002516,Electronics,S0321,24400,2.18
+P002517,Electronics item 002517,Electronics,S0321,26700,4.46
+P002518,Phones item 002518,Phones & Accessories,S0322,20270,0.17
+P002519,Phones item 002519,Phones & Accessories,S0322,2040,1.98
+P002520,Phones item 002520,Phones & Accessories,S0322,44980,0.43
+P002521,Phones item 002521,Phones & Accessories,S0322,36450,0.48
+P002522,Phones item 002522,Phones & Accessories,S0322,10160,0.33
+P002523,Phones item 002523,Phones & Accessories,S0322,8340,0.95
+P002524,Fashion item 002524,Fashion,S0323,800,0.56
+P002525,Fashion item 002525,Fashion,S0323,2860,0.67
+P002526,Fashion item 002526,Fashion,S0323,1700,0.75
+P002527,Phones item 002527,Phones & Accessories,S0323,7360,0.25
+P002528,Phones item 002528,Phones & Accessories,S0323,4630,0.21
+P002529,Home item 002529,Home & Kitchen,S0324,9010,2.33
+P002530,Home item 002530,Home & Kitchen,S0324,610,4.35
+P002531,Home item 002531,Home & Kitchen,S0324,4510,5.41
+P002532,Home item 002532,Home & Kitchen,S0324,1380,1.51
+P002533,Home item 002533,Home & Kitchen,S0324,2300,3.56
+P002534,Home item 002534,Home & Kitchen,S0324,1040,3.58
+P002535,Home item 002535,Home & Kitchen,S0325,3770,1.9
+P002536,Home item 002536,Home & Kitchen,S0325,2240,2.59
+P002537,Fashion item 002537,Fashion,S0325,10470,0.84
+P002538,Fashion item 002538,Fashion,S0325,2230,0.37
+P002539,Home item 002539,Home & Kitchen,S0325,3130,3.04
+P002540,Fashion item 002540,Fashion,S0325,1910,0.61
+P002541,Fashion item 002541,Fashion,S0325,1640,0.35
+P002542,Fashion item 002542,Fashion,S0325,1260,0.64
+P002543,Home item 002543,Home & Kitchen,S0325,8450,2.27
+P002544,Fashion item 002544,Fashion,S0325,2840,0.65
+P002545,Beauty item 002545,Beauty & Personal Care,S0326,1670,0.4
+P002546,Beauty item 002546,Beauty & Personal Care,S0326,850,0.19
+P002547,Beauty item 002547,Beauty & Personal Care,S0326,1520,0.47
+P002548,Beauty item 002548,Beauty & Personal Care,S0326,810,1.21
+P002549,Groceries item 002549,Groceries,S0327,1980,1.55
+P002550,Groceries item 002550,Groceries,S0327,1210,2.5
+P002551,Groceries item 002551,Groceries,S0327,1160,1.93
+P002552,Groceries item 002552,Groceries,S0327,1000,2.57
+P002553,Groceries item 002553,Groceries,S0327,990,3.5
+P002554,Groceries item 002554,Groceries,S0327,1760,2.95
+P002555,Groceries item 002555,Groceries,S0327,1180,1.11
+P002556,Phones item 002556,Phones & Accessories,S0328,8060,0.15
+P002557,Phones item 002557,Phones & Accessories,S0328,2910,0.16
+P002558,Phones item 002558,Phones & Accessories,S0328,14920,0.84
+P002559,Phones item 002559,Phones & Accessories,S0328,2510,0.5
+P002560,Phones item 002560,Phones & Accessories,S0328,4730,0.22
+P002561,Phones item 002561,Phones & Accessories,S0328,20970,0.48
+P002562,Phones item 002562,Phones & Accessories,S0328,26320,0.36
+P002563,Fashion item 002563,Fashion,S0329,2410,0.32
+P002564,Fashion item 002564,Fashion,S0329,1230,0.29
+P002565,Fashion item 002565,Fashion,S0329,2120,0.56
+P002566,Fashion item 002566,Fashion,S0329,1050,0.78
+P002567,Electronics item 002567,Electronics,S0330,17610,4.27
+P002568,Electronics item 002568,Electronics,S0330,4280,2.24
+P002569,Electronics item 002569,Electronics,S0330,5040,11.51
+P002570,Electronics item 002570,Electronics,S0330,2670,4.44
+P002571,Electronics item 002571,Electronics,S0330,39880,1.36
+P002572,Fashion item 002572,Fashion,S0331,4620,0.48
+P002573,Fashion item 002573,Fashion,S0331,1250,0.58
+P002574,Fashion item 002574,Fashion,S0331,1630,0.54
+P002575,Fashion item 002575,Fashion,S0331,3190,0.82
+P002576,Fashion item 002576,Fashion,S0331,2600,0.39
+P002577,Fashion item 002577,Fashion,S0331,5080,0.48
+P002578,Fashion item 002578,Fashion,S0331,2710,0.55
+P002579,Fashion item 002579,Fashion,S0331,1990,0.23
+P002580,Fashion item 002580,Fashion,S0331,810,0.83
+P002581,Phones item 002581,Phones & Accessories,S0332,17740,0.18
+P002582,Phones item 002582,Phones & Accessories,S0332,17030,0.31
+P002583,Phones item 002583,Phones & Accessories,S0332,10520,0.4
+P002584,Phones item 002584,Phones & Accessories,S0332,3450,0.21
+P002585,Phones item 002585,Phones & Accessories,S0332,17920,0.14
+P002586,Phones item 002586,Phones & Accessories,S0332,13670,0.29
+P002587,Phones item 002587,Phones & Accessories,S0332,6740,0.43
+P002588,Phones item 002588,Phones & Accessories,S0332,8820,0.38
+P002589,Phones item 002589,Phones & Accessories,S0333,3030,0.39
+P002590,Electronics item 002590,Electronics,S0333,16340,1.51
+P002591,Phones item 002591,Phones & Accessories,S0333,9750,0.41
+P002592,Electronics item 002592,Electronics,S0333,10540,2.25
+P002593,Phones item 002593,Phones & Accessories,S0333,5700,0.3
+P002594,Phones item 002594,Phones & Accessories,S0333,12740,0.32
+P002595,Electronics item 002595,Electronics,S0333,4160,9.73
+P002596,Phones item 002596,Phones & Accessories,S0333,12370,0.38
+P002597,Phones item 002597,Phones & Accessories,S0333,25090,0.61
+P002598,Fashion item 002598,Fashion,S0334,1480,0.56
+P002599,Fashion item 002599,Fashion,S0334,3910,0.57
+P002600,Fashion item 002600,Fashion,S0334,1620,0.52
+P002601,Fashion item 002601,Fashion,S0334,12490,0.48
+P002602,Fashion item 002602,Fashion,S0334,1420,0.5
+P002603,Fashion item 002603,Fashion,S0334,1440,0.62
+P002604,Fashion item 002604,Fashion,S0334,4370,0.43
+P002605,Fashion item 002605,Fashion,S0334,1840,0.26
+P002606,Fashion item 002606,Fashion,S0334,6520,0.46
+P002607,Fashion item 002607,Fashion,S0334,2420,0.36
+P002608,Fashion item 002608,Fashion,S0334,3290,0.3
+P002609,Fashion item 002609,Fashion,S0334,780,1.26
+P002610,Phones item 002610,Phones & Accessories,S0335,2970,0.22
+P002611,Phones item 002611,Phones & Accessories,S0335,1900,0.26
+P002612,Fashion item 002612,Fashion,S0335,1320,0.35
+P002613,Phones item 002613,Phones & Accessories,S0335,3420,0.38
+P002614,Fashion item 002614,Fashion,S0335,5590,0.55
+P002615,Phones item 002615,Phones & Accessories,S0335,9340,0.55
+P002616,Fashion item 002616,Fashion,S0335,4490,0.64
+P002617,Phones item 002617,Phones & Accessories,S0335,15240,0.18
+P002618,Phones item 002618,Phones & Accessories,S0335,3940,0.64
+P002619,Fashion item 002619,Fashion,S0335,730,0.82
+P002620,Fashion item 002620,Fashion,S0335,840,1.18
+P002621,Fashion item 002621,Fashion,S0335,1930,0.45
+P002622,Phones item 002622,Phones & Accessories,S0336,3400,0.46
+P002623,Phones item 002623,Phones & Accessories,S0336,7120,0.41
+P002624,Phones item 002624,Phones & Accessories,S0336,50940,0.6
+P002625,Phones item 002625,Phones & Accessories,S0336,6160,0.32
+P002626,Phones item 002626,Phones & Accessories,S0336,3790,0.42
+P002627,Phones item 002627,Phones & Accessories,S0336,20090,0.75
+P002628,Phones item 002628,Phones & Accessories,S0336,9740,0.35
+P002629,Phones item 002629,Phones & Accessories,S0336,31670,0.14
+P002630,Phones item 002630,Phones & Accessories,S0336,20790,0.25
+P002631,Fashion item 002631,Fashion,S0337,2430,0.42
+P002632,Fashion item 002632,Fashion,S0337,860,0.72
+P002633,Fashion item 002633,Fashion,S0337,2120,0.48
+P002634,Fashion item 002634,Fashion,S0337,1010,0.51
+P002635,Fashion item 002635,Fashion,S0337,430,0.34
+P002636,Fashion item 002636,Fashion,S0337,2170,0.46
+P002637,Fashion item 002637,Fashion,S0337,1020,0.84
+P002638,Fashion item 002638,Fashion,S0337,4880,0.48
+P002639,Fashion item 002639,Fashion,S0337,2520,0.62
+P002640,Fashion item 002640,Fashion,S0337,4710,0.39
+P002641,Fashion item 002641,Fashion,S0337,1040,0.32
+P002642,Groceries item 002642,Groceries,S0338,2040,1.62
+P002643,Groceries item 002643,Groceries,S0338,830,3.26
+P002644,Groceries item 002644,Groceries,S0338,2120,1.98
+P002645,Groceries item 002645,Groceries,S0338,1100,1.36
+P002646,Groceries item 002646,Groceries,S0338,1250,4.18
+P002647,Groceries item 002647,Groceries,S0338,1220,2.37
+P002648,Groceries item 002648,Groceries,S0338,1160,1.76
+P002649,Fashion item 002649,Fashion,S0339,2150,0.6
+P002650,Electronics item 002650,Electronics,S0339,3100,4.33
+P002651,Fashion item 002651,Fashion,S0339,1320,0.37
+P002652,Electronics item 002652,Electronics,S0339,9470,3.3
+P002653,Electronics item 002653,Electronics,S0339,8430,2.58
+P002654,Fashion item 002654,Fashion,S0339,1530,0.33
+P002655,Fashion item 002655,Fashion,S0339,2440,0.45
+P002656,Fashion item 002656,Fashion,S0339,3500,0.56
+P002657,Fashion item 002657,Fashion,S0339,10530,0.62
+P002658,Electronics item 002658,Electronics,S0339,10750,4.13
+P002659,Electronics item 002659,Electronics,S0339,12890,3.74
+P002660,Electronics item 002660,Electronics,S0340,9450,2.55
+P002661,Electronics item 002661,Electronics,S0340,5430,2.26
+P002662,Electronics item 002662,Electronics,S0340,36700,4.22
+P002663,Electronics item 002663,Electronics,S0340,22290,2.41
+P002664,Electronics item 002664,Electronics,S0340,42650,2.81
+P002665,Electronics item 002665,Electronics,S0340,13170,1.87
+P002666,Electronics item 002666,Electronics,S0340,1160,1.98
+P002667,Electronics item 002667,Electronics,S0340,13640,1.73
+P002668,Electronics item 002668,Electronics,S0340,6800,3.73
+P002669,Electronics item 002669,Electronics,S0340,20150,1.65
+P002670,Phones item 002670,Phones & Accessories,S0341,9280,0.4
+P002671,Phones item 002671,Phones & Accessories,S0341,9910,0.36
+P002672,Phones item 002672,Phones & Accessories,S0341,2550,0.45
+P002673,Phones item 002673,Phones & Accessories,S0341,29790,0.53
+P002674,Phones item 002674,Phones & Accessories,S0341,3790,0.63
+P002675,Phones item 002675,Phones & Accessories,S0341,22210,0.22
+P002676,Phones item 002676,Phones & Accessories,S0341,12390,0.25
+P002677,Phones item 002677,Phones & Accessories,S0341,4270,0.22
+P002678,Fashion item 002678,Fashion,S0342,940,0.41
+P002679,Fashion item 002679,Fashion,S0342,1960,0.61
+P002680,Beauty item 002680,Beauty & Personal Care,S0342,1580,0.51
+P002681,Beauty item 002681,Beauty & Personal Care,S0342,1170,0.42
+P002682,Beauty item 002682,Beauty & Personal Care,S0342,990,0.37
+P002683,Fashion item 002683,Fashion,S0342,4800,0.33
+P002684,Phones item 002684,Phones & Accessories,S0343,24150,0.41
+P002685,Phones item 002685,Phones & Accessories,S0343,4320,0.63
+P002686,Phones item 002686,Phones & Accessories,S0343,9820,0.27
+P002687,Phones item 002687,Phones & Accessories,S0343,5790,0.52
+P002688,Phones item 002688,Phones & Accessories,S0343,12590,0.64
+P002689,Phones item 002689,Phones & Accessories,S0343,1050,0.22
+P002690,Phones item 002690,Phones & Accessories,S0343,2750,0.39
+P002691,Phones item 002691,Phones & Accessories,S0343,8520,0.49
+P002692,Phones item 002692,Phones & Accessories,S0343,6080,0.41
+P002693,Home item 002693,Home & Kitchen,S0344,450,1.54
+P002694,Home item 002694,Home & Kitchen,S0344,760,1.2
+P002695,Home item 002695,Home & Kitchen,S0344,9470,2.68
+P002696,Home item 002696,Home & Kitchen,S0344,1150,1.52
+P002697,Home item 002697,Home & Kitchen,S0344,5810,2.12
+P002698,Phones item 002698,Phones & Accessories,S0345,4940,0.31
+P002699,Phones item 002699,Phones & Accessories,S0345,22620,0.16
+P002700,Phones item 002700,Phones & Accessories,S0345,13940,0.85
+P002701,Phones item 002701,Phones & Accessories,S0345,2160,0.4
+P002702,Phones item 002702,Phones & Accessories,S0345,20530,0.15
+P002703,Phones item 002703,Phones & Accessories,S0345,3710,0.23
+P002704,Phones item 002704,Phones & Accessories,S0345,20980,0.42
+P002705,Phones item 002705,Phones & Accessories,S0345,32630,0.31
+P002706,Phones item 002706,Phones & Accessories,S0346,1630,0.25
+P002707,Fashion item 002707,Fashion,S0346,6020,0.33
+P002708,Fashion item 002708,Fashion,S0346,3140,1.36
+P002709,Phones item 002709,Phones & Accessories,S0346,9730,0.21
+P002710,Home item 002710,Home & Kitchen,S0347,3450,2.14
+P002711,Home item 002711,Home & Kitchen,S0347,1420,1.89
+P002712,Home item 002712,Home & Kitchen,S0347,1620,3.93
+P002713,Home item 002713,Home & Kitchen,S0347,2330,8.0
+P002714,Home item 002714,Home & Kitchen,S0347,840,0.71
+P002715,Home item 002715,Home & Kitchen,S0347,2230,1.38
+P002716,Home item 002716,Home & Kitchen,S0347,1760,3.09
+P002717,Home item 002717,Home & Kitchen,S0347,1460,0.94
+P002718,Home item 002718,Home & Kitchen,S0347,5210,3.06
+P002719,Home item 002719,Home & Kitchen,S0347,5700,1.79
+P002720,Home item 002720,Home & Kitchen,S0347,2420,0.91
+P002721,Electronics item 002721,Electronics,S0348,12490,2.39
+P002722,Electronics item 002722,Electronics,S0348,4950,2.41
+P002723,Electronics item 002723,Electronics,S0348,7730,3.29
+P002724,Electronics item 002724,Electronics,S0348,4420,2.17
+P002725,Electronics item 002725,Electronics,S0348,3000,4.11
+P002726,Beauty item 002726,Beauty & Personal Care,S0349,430,0.2
+P002727,Beauty item 002727,Beauty & Personal Care,S0349,1020,0.43
+P002728,Beauty item 002728,Beauty & Personal Care,S0349,2490,0.27
+P002729,Beauty item 002729,Beauty & Personal Care,S0349,3560,0.23
+P002730,Beauty item 002730,Beauty & Personal Care,S0350,1630,0.44
+P002731,Beauty item 002731,Beauty & Personal Care,S0350,1290,0.65
+P002732,Beauty item 002732,Beauty & Personal Care,S0350,2660,0.62
+P002733,Beauty item 002733,Beauty & Personal Care,S0350,1020,0.22
+P002734,Beauty item 002734,Beauty & Personal Care,S0351,2780,0.73
+P002735,Beauty item 002735,Beauty & Personal Care,S0351,1040,0.91
+P002736,Beauty item 002736,Beauty & Personal Care,S0351,970,0.37
+P002737,Beauty item 002737,Beauty & Personal Care,S0351,2140,0.41
+P002738,Beauty item 002738,Beauty & Personal Care,S0351,660,0.39
+P002739,Fashion item 002739,Fashion,S0352,1800,0.38
+P002740,Fashion item 002740,Fashion,S0352,1080,0.38
+P002741,Fashion item 002741,Fashion,S0352,2030,0.2
+P002742,Fashion item 002742,Fashion,S0352,3600,1.02
+P002743,Phones item 002743,Phones & Accessories,S0353,46270,0.29
+P002744,Phones item 002744,Phones & Accessories,S0353,2860,0.27
+P002745,Phones item 002745,Phones & Accessories,S0353,34630,0.38
+P002746,Phones item 002746,Phones & Accessories,S0353,12830,0.35
+P002747,Phones item 002747,Phones & Accessories,S0353,10470,0.19
+P002748,Phones item 002748,Phones & Accessories,S0353,2520,0.1
+P002749,Phones item 002749,Phones & Accessories,S0353,280,0.45
+P002750,Phones item 002750,Phones & Accessories,S0353,3960,0.58
+P002751,Phones item 002751,Phones & Accessories,S0353,23050,0.87
+P002752,Phones item 002752,Phones & Accessories,S0353,2910,0.48
+P002753,Phones item 002753,Phones & Accessories,S0353,7020,0.23
+P002754,Beauty item 002754,Beauty & Personal Care,S0354,2700,0.25
+P002755,Beauty item 002755,Beauty & Personal Care,S0354,2390,0.3
+P002756,Beauty item 002756,Beauty & Personal Care,S0354,1320,0.41
+P002757,Beauty item 002757,Beauty & Personal Care,S0354,990,0.55
+P002758,Beauty item 002758,Beauty & Personal Care,S0354,750,0.5
+P002759,Phones item 002759,Phones & Accessories,S0355,7950,0.39
+P002760,Phones item 002760,Phones & Accessories,S0355,4450,0.37
+P002761,Phones item 002761,Phones & Accessories,S0355,6040,0.44
+P002762,Phones item 002762,Phones & Accessories,S0355,17600,0.19
+P002763,Phones item 002763,Phones & Accessories,S0355,5540,0.2
+P002764,Home item 002764,Home & Kitchen,S0356,4430,3.77
+P002765,Groceries item 002765,Groceries,S0356,1250,1.98
+P002766,Home item 002766,Home & Kitchen,S0356,2480,2.31
+P002767,Home item 002767,Home & Kitchen,S0356,3290,2.85
+P002768,Groceries item 002768,Groceries,S0356,1290,1.44
+P002769,Home item 002769,Home & Kitchen,S0356,4810,2.39
+P002770,Home item 002770,Home & Kitchen,S0356,2300,1.58
+P002771,Home item 002771,Home & Kitchen,S0356,440,3.3
+P002772,Groceries item 002772,Groceries,S0356,1530,1.77
+P002773,Groceries item 002773,Groceries,S0356,1600,3.88
+P002774,Home item 002774,Home & Kitchen,S0356,6470,1.66
+P002775,Home item 002775,Home & Kitchen,S0356,2780,6.08
+P002776,Electronics item 002776,Electronics,S0357,27290,3.24
+P002777,Electronics item 002777,Electronics,S0357,6410,2.29
+P002778,Electronics item 002778,Electronics,S0357,17170,3.39
+P002779,Electronics item 002779,Electronics,S0357,3040,2.77
+P002780,Electronics item 002780,Electronics,S0357,11090,4.01
+P002781,Electronics item 002781,Electronics,S0357,22910,2.22
+P002782,Electronics item 002782,Electronics,S0357,23460,3.77
+P002783,Electronics item 002783,Electronics,S0357,20850,7.0
+P002784,Electronics item 002784,Electronics,S0357,9270,4.6
+P002785,Electronics item 002785,Electronics,S0357,5050,4.13
+P002786,Electronics item 002786,Electronics,S0358,6800,5.4
+P002787,Electronics item 002787,Electronics,S0358,6540,1.87
+P002788,Electronics item 002788,Electronics,S0358,7930,5.69
+P002789,Electronics item 002789,Electronics,S0358,17100,5.91
+P002790,Electronics item 002790,Electronics,S0358,9840,2.86
+P002791,Electronics item 002791,Electronics,S0358,55960,6.99
+P002792,Electronics item 002792,Electronics,S0358,5540,3.8
+P002793,Electronics item 002793,Electronics,S0358,31940,2.71
+P002794,Electronics item 002794,Electronics,S0358,4980,2.1
+P002795,Phones item 002795,Phones & Accessories,S0359,8410,0.43
+P002796,Phones item 002796,Phones & Accessories,S0359,43550,0.12
+P002797,Phones item 002797,Phones & Accessories,S0359,6190,0.31
+P002798,Phones item 002798,Phones & Accessories,S0359,10530,0.23
+P002799,Phones item 002799,Phones & Accessories,S0359,3790,0.25
+P002800,Phones item 002800,Phones & Accessories,S0359,6970,0.14
+P002801,Groceries item 002801,Groceries,S0359,1580,1.16
+P002802,Fashion item 002802,Fashion,S0360,3610,0.46
+P002803,Fashion item 002803,Fashion,S0360,5290,0.6
+P002804,Fashion item 002804,Fashion,S0360,5310,0.34
+P002805,Fashion item 002805,Fashion,S0360,1530,0.33
+P002806,Fashion item 002806,Fashion,S0360,2290,1.82
+P002807,Fashion item 002807,Fashion,S0360,5090,0.62
+P002808,Fashion item 002808,Fashion,S0360,990,0.82
+P002809,Fashion item 002809,Fashion,S0360,3960,0.29
+P002810,Fashion item 002810,Fashion,S0360,2580,0.71
+P002811,Fashion item 002811,Fashion,S0360,2870,0.4
+P002812,Fashion item 002812,Fashion,S0360,2370,0.59
+P002813,Fashion item 002813,Fashion,S0360,890,0.24
+P002814,Home item 002814,Home & Kitchen,S0361,2900,1.92
+P002815,Home item 002815,Home & Kitchen,S0361,5730,1.18
+P002816,Home item 002816,Home & Kitchen,S0361,14610,1.99
+P002817,Home item 002817,Home & Kitchen,S0361,1860,2.87
+P002818,Home item 002818,Home & Kitchen,S0361,3420,5.04
+P002819,Home item 002819,Home & Kitchen,S0361,4210,3.95
+P002820,Home item 002820,Home & Kitchen,S0361,1160,2.39
+P002821,Home item 002821,Home & Kitchen,S0361,2230,2.33
+P002822,Home item 002822,Home & Kitchen,S0361,3020,4.23
+P002823,Home item 002823,Home & Kitchen,S0361,1720,2.21
+P002824,Beauty item 002824,Beauty & Personal Care,S0362,2350,0.17
+P002825,Beauty item 002825,Beauty & Personal Care,S0362,4180,0.28
+P002826,Beauty item 002826,Beauty & Personal Care,S0362,860,0.18
+P002827,Beauty item 002827,Beauty & Personal Care,S0362,3160,0.33
+P002828,Beauty item 002828,Beauty & Personal Care,S0362,3130,0.59
+P002829,Beauty item 002829,Beauty & Personal Care,S0362,2490,0.61
+P002830,Beauty item 002830,Beauty & Personal Care,S0362,2720,0.52
+P002831,Beauty item 002831,Beauty & Personal Care,S0362,940,0.51
+P002832,Beauty item 002832,Beauty & Personal Care,S0362,2630,0.53
+P002833,Beauty item 002833,Beauty & Personal Care,S0362,1370,0.49
+P002834,Beauty item 002834,Beauty & Personal Care,S0362,2180,0.46
+P002835,Phones item 002835,Phones & Accessories,S0363,5620,0.22
+P002836,Phones item 002836,Phones & Accessories,S0363,6160,0.56
+P002837,Phones item 002837,Phones & Accessories,S0363,48560,0.12
+P002838,Phones item 002838,Phones & Accessories,S0363,9660,0.45
+P002839,Phones item 002839,Phones & Accessories,S0363,12830,0.07
+P002840,Phones item 002840,Phones & Accessories,S0363,7230,0.17
+P002841,Phones item 002841,Phones & Accessories,S0363,5730,0.44
+P002842,Phones item 002842,Phones & Accessories,S0363,4040,0.09
+P002843,Phones item 002843,Phones & Accessories,S0363,9440,0.32
+P002844,Phones item 002844,Phones & Accessories,S0363,11020,0.27
+P002845,Electronics item 002845,Electronics,S0364,27710,2.1
+P002846,Electronics item 002846,Electronics,S0364,12470,3.38
+P002847,Electronics item 002847,Electronics,S0364,14570,3.08
+P002848,Electronics item 002848,Electronics,S0364,39110,1.6
+P002849,Groceries item 002849,Groceries,S0365,2710,3.87
+P002850,Groceries item 002850,Groceries,S0365,1960,1.52
+P002851,Groceries item 002851,Groceries,S0365,1670,1.15
+P002852,Groceries item 002852,Groceries,S0365,1240,2.85
+P002853,Groceries item 002853,Groceries,S0365,1170,2.19
+P002854,Groceries item 002854,Groceries,S0365,1550,1.14
+P002855,Groceries item 002855,Groceries,S0365,1460,3.19
+P002856,Groceries item 002856,Groceries,S0365,1120,2.7
+P002857,Groceries item 002857,Groceries,S0365,1670,1.4
+P002858,Groceries item 002858,Groceries,S0365,1590,1.78
+P002859,Fashion item 002859,Fashion,S0366,3700,0.39
+P002860,Fashion item 002860,Fashion,S0366,1490,0.57
+P002861,Fashion item 002861,Fashion,S0366,2540,0.85
+P002862,Fashion item 002862,Fashion,S0366,2640,1.03
+P002863,Fashion item 002863,Fashion,S0366,2960,0.31
+P002864,Fashion item 002864,Fashion,S0366,400,0.56
+P002865,Fashion item 002865,Fashion,S0366,3550,0.89
+P002866,Fashion item 002866,Fashion,S0366,3410,0.26
+P002867,Fashion item 002867,Fashion,S0366,2570,0.55
+P002868,Phones item 002868,Phones & Accessories,S0367,6020,0.22
+P002869,Phones item 002869,Phones & Accessories,S0367,14760,0.53
+P002870,Phones item 002870,Phones & Accessories,S0367,39350,0.14
+P002871,Beauty item 002871,Beauty & Personal Care,S0367,830,0.8
+P002872,Beauty item 002872,Beauty & Personal Care,S0367,1110,0.69
+P002873,Beauty item 002873,Beauty & Personal Care,S0367,1950,0.36
+P002874,Beauty item 002874,Beauty & Personal Care,S0367,1260,0.33
+P002875,Phones item 002875,Phones & Accessories,S0367,6390,0.26
+P002876,Beauty item 002876,Beauty & Personal Care,S0367,2370,0.31
+P002877,Beauty item 002877,Beauty & Personal Care,S0367,1730,0.22
+P002878,Beauty item 002878,Beauty & Personal Care,S0368,2430,0.42
+P002879,Beauty item 002879,Beauty & Personal Care,S0368,620,0.23
+P002880,Beauty item 002880,Beauty & Personal Care,S0368,3250,1.08
+P002881,Beauty item 002881,Beauty & Personal Care,S0368,2040,0.24
+P002882,Beauty item 002882,Beauty & Personal Care,S0368,1020,0.62
+P002883,Beauty item 002883,Beauty & Personal Care,S0368,3470,0.27
+P002884,Beauty item 002884,Beauty & Personal Care,S0368,1000,0.31
+P002885,Beauty item 002885,Beauty & Personal Care,S0368,1380,0.99
+P002886,Beauty item 002886,Beauty & Personal Care,S0368,1650,0.29
+P002887,Beauty item 002887,Beauty & Personal Care,S0368,3830,1.11
+P002888,Phones item 002888,Phones & Accessories,S0369,5870,0.25
+P002889,Beauty item 002889,Beauty & Personal Care,S0369,370,0.21
+P002890,Phones item 002890,Phones & Accessories,S0369,12240,0.25
+P002891,Phones item 002891,Phones & Accessories,S0369,9530,0.21
+P002892,Phones item 002892,Phones & Accessories,S0369,14940,0.33
+P002893,Beauty item 002893,Beauty & Personal Care,S0369,1150,0.14
+P002894,Phones item 002894,Phones & Accessories,S0369,10900,0.28
+P002895,Phones item 002895,Phones & Accessories,S0369,2700,0.17
+P002896,Phones item 002896,Phones & Accessories,S0369,5330,0.22
+P002897,Beauty item 002897,Beauty & Personal Care,S0369,280,0.67
+P002898,Beauty item 002898,Beauty & Personal Care,S0369,5370,0.7
+P002899,Phones item 002899,Phones & Accessories,S0369,18630,0.3
+P002900,Beauty item 002900,Beauty & Personal Care,S0370,1440,0.33
+P002901,Beauty item 002901,Beauty & Personal Care,S0370,3770,0.36
+P002902,Beauty item 002902,Beauty & Personal Care,S0370,2150,0.38
+P002903,Electronics item 002903,Electronics,S0370,22000,2.41
+P002904,Beauty item 002904,Beauty & Personal Care,S0370,1590,0.3
+P002905,Electronics item 002905,Electronics,S0370,34730,3.11
+P002906,Beauty item 002906,Beauty & Personal Care,S0370,1200,0.32
+P002907,Beauty item 002907,Beauty & Personal Care,S0370,1450,0.31
+P002908,Beauty item 002908,Beauty & Personal Care,S0371,1600,0.54
+P002909,Fashion item 002909,Fashion,S0371,2540,0.71
+P002910,Beauty item 002910,Beauty & Personal Care,S0371,530,0.35
+P002911,Fashion item 002911,Fashion,S0371,2860,0.6
+P002912,Fashion item 002912,Fashion,S0371,2210,0.72
+P002913,Beauty item 002913,Beauty & Personal Care,S0372,2920,0.53
+P002914,Electronics item 002914,Electronics,S0372,24890,4.58
+P002915,Electronics item 002915,Electronics,S0372,20560,3.06
+P002916,Beauty item 002916,Beauty & Personal Care,S0372,1990,0.22
+P002917,Beauty item 002917,Beauty & Personal Care,S0372,1680,0.28
+P002918,Electronics item 002918,Electronics,S0372,15330,6.27
+P002919,Beauty item 002919,Beauty & Personal Care,S0372,1600,0.22
+P002920,Beauty item 002920,Beauty & Personal Care,S0372,2880,0.31
+P002921,Beauty item 002921,Beauty & Personal Care,S0372,1030,0.6
+P002922,Electronics item 002922,Electronics,S0372,5020,4.46
+P002923,Electronics item 002923,Electronics,S0372,10450,1.76
+P002924,Electronics item 002924,Electronics,S0372,5430,3.01
+P002925,Beauty item 002925,Beauty & Personal Care,S0373,1210,0.42
+P002926,Beauty item 002926,Beauty & Personal Care,S0373,2680,0.53
+P002927,Beauty item 002927,Beauty & Personal Care,S0373,1880,0.14
+P002928,Beauty item 002928,Beauty & Personal Care,S0373,2130,0.68
+P002929,Beauty item 002929,Beauty & Personal Care,S0373,2160,0.29
+P002930,Beauty item 002930,Beauty & Personal Care,S0373,1250,0.12
+P002931,Beauty item 002931,Beauty & Personal Care,S0373,4580,0.47
+P002932,Beauty item 002932,Beauty & Personal Care,S0373,970,0.5
+P002933,Beauty item 002933,Beauty & Personal Care,S0373,2720,0.34
+P002934,Beauty item 002934,Beauty & Personal Care,S0373,4010,0.52
+P002935,Groceries item 002935,Groceries,S0374,860,2.38
+P002936,Groceries item 002936,Groceries,S0374,870,2.94
+P002937,Groceries item 002937,Groceries,S0374,310,2.81
+P002938,Groceries item 002938,Groceries,S0374,960,1.41
+P002939,Groceries item 002939,Groceries,S0374,1310,2.66
+P002940,Groceries item 002940,Groceries,S0374,570,1.52
+P002941,Groceries item 002941,Groceries,S0374,3180,1.85
+P002942,Groceries item 002942,Groceries,S0374,920,3.04
+P002943,Groceries item 002943,Groceries,S0374,540,1.52
+P002944,Fashion item 002944,Fashion,S0375,2690,1.0
+P002945,Fashion item 002945,Fashion,S0375,2150,0.27
+P002946,Fashion item 002946,Fashion,S0375,2550,0.56
+P002947,Fashion item 002947,Fashion,S0375,880,0.35
+P002948,Fashion item 002948,Fashion,S0375,1420,0.42
+P002949,Fashion item 002949,Fashion,S0375,2430,0.22
+P002950,Fashion item 002950,Fashion,S0375,1690,0.75
+P002951,Fashion item 002951,Fashion,S0375,3570,0.58
+P002952,Fashion item 002952,Fashion,S0375,1240,0.99
+P002953,Fashion item 002953,Fashion,S0375,4090,0.39
+P002954,Fashion item 002954,Fashion,S0375,1740,1.03
+P002955,Fashion item 002955,Fashion,S0375,4030,0.86
+P002956,Beauty item 002956,Beauty & Personal Care,S0376,2200,0.48
+P002957,Beauty item 002957,Beauty & Personal Care,S0376,1490,0.31
+P002958,Groceries item 002958,Groceries,S0376,690,3.61
+P002959,Groceries item 002959,Groceries,S0376,1720,1.08
+P002960,Beauty item 002960,Beauty & Personal Care,S0376,2410,0.38
+P002961,Groceries item 002961,Groceries,S0376,1220,0.98
+P002962,Phones item 002962,Phones & Accessories,S0377,3070,0.44
+P002963,Phones item 002963,Phones & Accessories,S0377,6920,0.29
+P002964,Phones item 002964,Phones & Accessories,S0377,13750,0.65
+P002965,Phones item 002965,Phones & Accessories,S0377,6010,0.39
+P002966,Phones item 002966,Phones & Accessories,S0378,10940,0.11
+P002967,Electronics item 002967,Electronics,S0378,18260,3.08
+P002968,Phones item 002968,Phones & Accessories,S0378,5760,0.37
+P002969,Phones item 002969,Phones & Accessories,S0378,57170,0.16
+P002970,Electronics item 002970,Electronics,S0378,45740,1.65
+P002971,Phones item 002971,Phones & Accessories,S0378,3840,0.31
+P002972,Phones item 002972,Phones & Accessories,S0378,12450,0.24
+P002973,Electronics item 002973,Electronics,S0379,8110,6.6
+P002974,Electronics item 002974,Electronics,S0379,19310,8.01
+P002975,Electronics item 002975,Electronics,S0379,4340,3.93
+P002976,Electronics item 002976,Electronics,S0379,24900,2.82
+P002977,Electronics item 002977,Electronics,S0379,11820,0.9
+P002978,Electronics item 002978,Electronics,S0379,11460,3.96
+P002979,Electronics item 002979,Electronics,S0379,4890,2.21
+P002980,Electronics item 002980,Electronics,S0379,17040,4.78
+P002981,Electronics item 002981,Electronics,S0379,18970,1.73
+P002982,Groceries item 002982,Groceries,S0380,1320,4.04
+P002983,Groceries item 002983,Groceries,S0380,1630,4.68
+P002984,Groceries item 002984,Groceries,S0380,830,1.88
+P002985,Groceries item 002985,Groceries,S0380,1630,3.73
+P002986,Groceries item 002986,Groceries,S0380,2290,1.62
+P002987,Groceries item 002987,Groceries,S0380,480,1.15
+P002988,Phones item 002988,Phones & Accessories,S0381,11770,0.32
+P002989,Electronics item 002989,Electronics,S0381,11510,4.37
+P002990,Electronics item 002990,Electronics,S0381,19180,1.48
+P002991,Phones item 002991,Phones & Accessories,S0381,1630,0.23
+P002992,Electronics item 002992,Electronics,S0381,3160,1.64
+P002993,Phones item 002993,Phones & Accessories,S0381,12260,0.15
+P002994,Electronics item 002994,Electronics,S0381,8790,1.18
+P002995,Electronics item 002995,Electronics,S0381,6040,1.88
+P002996,Phones item 002996,Phones & Accessories,S0381,25430,0.15
+P002997,Electronics item 002997,Electronics,S0381,11980,5.08
+P002998,Electronics item 002998,Electronics,S0381,75980,4.48
+P002999,Home item 002999,Home & Kitchen,S0382,2610,1.58
+P003000,Home item 003000,Home & Kitchen,S0382,1030,1.59
+P003001,Home item 003001,Home & Kitchen,S0382,8460,1.91
+P003002,Home item 003002,Home & Kitchen,S0382,3150,1.28
+P003003,Beauty item 003003,Beauty & Personal Care,S0383,4210,0.68
+P003004,Beauty item 003004,Beauty & Personal Care,S0383,830,0.18
+P003005,Beauty item 003005,Beauty & Personal Care,S0383,580,0.39
+P003006,Beauty item 003006,Beauty & Personal Care,S0383,2180,0.2
+P003007,Beauty item 003007,Beauty & Personal Care,S0383,1070,0.22
+P003008,Beauty item 003008,Beauty & Personal Care,S0383,2070,0.43
+P003009,Beauty item 003009,Beauty & Personal Care,S0383,510,0.27
+P003010,Beauty item 003010,Beauty & Personal Care,S0383,1370,0.11
+P003011,Beauty item 003011,Beauty & Personal Care,S0383,1560,0.36
+P003012,Groceries item 003012,Groceries,S0384,870,1.92
+P003013,Groceries item 003013,Groceries,S0384,830,1.72
+P003014,Groceries item 003014,Groceries,S0384,1220,1.74
+P003015,Groceries item 003015,Groceries,S0384,1980,1.1
+P003016,Home item 003016,Home & Kitchen,S0385,2790,2.08
+P003017,Home item 003017,Home & Kitchen,S0385,1570,2.03
+P003018,Home item 003018,Home & Kitchen,S0385,1960,2.13
+P003019,Home item 003019,Home & Kitchen,S0385,710,2.72
+P003020,Beauty item 003020,Beauty & Personal Care,S0386,900,0.79
+P003021,Beauty item 003021,Beauty & Personal Care,S0386,1420,1.09
+P003022,Phones item 003022,Phones & Accessories,S0386,450,0.24
+P003023,Phones item 003023,Phones & Accessories,S0386,13500,0.36
+P003024,Phones item 003024,Phones & Accessories,S0386,11230,0.48
+P003025,Phones item 003025,Phones & Accessories,S0386,3190,0.6
+P003026,Beauty item 003026,Beauty & Personal Care,S0386,3500,0.09
+P003027,Beauty item 003027,Beauty & Personal Care,S0386,1150,0.71
+P003028,Beauty item 003028,Beauty & Personal Care,S0386,720,0.18
+P003029,Beauty item 003029,Beauty & Personal Care,S0387,2300,0.49
+P003030,Beauty item 003030,Beauty & Personal Care,S0387,1050,0.41
+P003031,Beauty item 003031,Beauty & Personal Care,S0387,7310,0.26
+P003032,Beauty item 003032,Beauty & Personal Care,S0387,2550,0.21
+P003033,Beauty item 003033,Beauty & Personal Care,S0387,1400,0.29
+P003034,Beauty item 003034,Beauty & Personal Care,S0387,530,0.66
+P003035,Phones item 003035,Phones & Accessories,S0388,12550,0.15
+P003036,Beauty item 003036,Beauty & Personal Care,S0388,2910,0.59
+P003037,Phones item 003037,Phones & Accessories,S0388,8010,0.25
+P003038,Phones item 003038,Phones & Accessories,S0388,8130,0.19
+P003039,Phones item 003039,Phones & Accessories,S0388,7790,0.26
+P003040,Phones item 003040,Phones & Accessories,S0388,12640,0.32
+P003041,Phones item 003041,Phones & Accessories,S0388,20340,0.17
+P003042,Phones item 003042,Phones & Accessories,S0388,22340,0.2
+P003043,Beauty item 003043,Beauty & Personal Care,S0388,640,0.6
+P003044,Phones item 003044,Phones & Accessories,S0388,17930,0.24
+P003045,Phones item 003045,Phones & Accessories,S0389,4060,0.2
+P003046,Phones item 003046,Phones & Accessories,S0389,3720,0.19
+P003047,Phones item 003047,Phones & Accessories,S0389,19360,0.38
+P003048,Phones item 003048,Phones & Accessories,S0389,27260,0.27
+P003049,Phones item 003049,Phones & Accessories,S0389,4930,0.32
+P003050,Phones item 003050,Phones & Accessories,S0389,8100,0.3
+P003051,Phones item 003051,Phones & Accessories,S0389,13620,0.48
+P003052,Phones item 003052,Phones & Accessories,S0389,3140,0.24
+P003053,Phones item 003053,Phones & Accessories,S0389,8860,0.35
+P003054,Phones item 003054,Phones & Accessories,S0389,5860,0.76
+P003055,Phones item 003055,Phones & Accessories,S0389,15390,0.32
+P003056,Phones item 003056,Phones & Accessories,S0389,18540,0.34
+P003057,Home item 003057,Home & Kitchen,S0390,3220,3.65
+P003058,Fashion item 003058,Fashion,S0390,2140,0.31
+P003059,Home item 003059,Home & Kitchen,S0390,1090,2.45
+P003060,Home item 003060,Home & Kitchen,S0390,3060,1.74
+P003061,Home item 003061,Home & Kitchen,S0390,1220,1.54
+P003062,Home item 003062,Home & Kitchen,S0391,3530,1.54
+P003063,Home item 003063,Home & Kitchen,S0391,4070,1.27
+P003064,Home item 003064,Home & Kitchen,S0391,9550,3.74
+P003065,Home item 003065,Home & Kitchen,S0391,5530,3.56
+P003066,Home item 003066,Home & Kitchen,S0391,5380,2.48
+P003067,Home item 003067,Home & Kitchen,S0392,1210,2.14
+P003068,Home item 003068,Home & Kitchen,S0392,2260,3.37
+P003069,Home item 003069,Home & Kitchen,S0392,1050,2.46
+P003070,Home item 003070,Home & Kitchen,S0392,2440,3.47
+P003071,Home item 003071,Home & Kitchen,S0392,1610,1.95
+P003072,Electronics item 003072,Electronics,S0393,11770,8.72
+P003073,Electronics item 003073,Electronics,S0393,12310,5.62
+P003074,Electronics item 003074,Electronics,S0393,11050,4.87
+P003075,Electronics item 003075,Electronics,S0393,10540,3.53
+P003076,Phones item 003076,Phones & Accessories,S0393,29150,0.88
+P003077,Electronics item 003077,Electronics,S0393,8430,2.16
+P003078,Phones item 003078,Phones & Accessories,S0393,28260,0.56
+P003079,Phones item 003079,Phones & Accessories,S0394,7370,0.25
+P003080,Phones item 003080,Phones & Accessories,S0394,8490,0.43
+P003081,Phones item 003081,Phones & Accessories,S0394,10040,0.93
+P003082,Phones item 003082,Phones & Accessories,S0394,61990,0.14
+P003083,Phones item 003083,Phones & Accessories,S0394,1620,0.16
+P003084,Phones item 003084,Phones & Accessories,S0394,26010,0.55
+P003085,Phones item 003085,Phones & Accessories,S0394,10040,0.18
+P003086,Phones item 003086,Phones & Accessories,S0394,16470,0.36
+P003087,Phones item 003087,Phones & Accessories,S0394,41310,0.25
+P003088,Phones item 003088,Phones & Accessories,S0394,4740,0.35
+P003089,Phones item 003089,Phones & Accessories,S0394,1770,0.25
+P003090,Phones item 003090,Phones & Accessories,S0394,2570,0.15
+P003091,Home item 003091,Home & Kitchen,S0395,1110,1.09
+P003092,Home item 003092,Home & Kitchen,S0395,4380,2.93
+P003093,Home item 003093,Home & Kitchen,S0395,12630,3.49
+P003094,Home item 003094,Home & Kitchen,S0395,5990,2.65
+P003095,Home item 003095,Home & Kitchen,S0396,2990,1.99
+P003096,Home item 003096,Home & Kitchen,S0396,920,1.79
+P003097,Fashion item 003097,Fashion,S0396,2030,0.9
+P003098,Fashion item 003098,Fashion,S0396,8090,0.47
+P003099,Home item 003099,Home & Kitchen,S0396,1480,2.03
+P003100,Fashion item 003100,Fashion,S0396,510,1.04
+P003101,Fashion item 003101,Fashion,S0396,3990,0.6
+P003102,Home item 003102,Home & Kitchen,S0396,1530,2.45
+P003103,Home item 003103,Home & Kitchen,S0396,3780,4.3
+P003104,Fashion item 003104,Fashion,S0396,2820,0.41
+P003105,Fashion item 003105,Fashion,S0396,3860,0.29
+P003106,Groceries item 003106,Groceries,S0397,1170,3.22
+P003107,Groceries item 003107,Groceries,S0397,1470,2.12
+P003108,Groceries item 003108,Groceries,S0397,970,1.76
+P003109,Groceries item 003109,Groceries,S0397,1040,3.17
+P003110,Groceries item 003110,Groceries,S0397,1020,2.54
+P003111,Groceries item 003111,Groceries,S0397,870,4.06
+P003112,Groceries item 003112,Groceries,S0397,1640,3.49
+P003113,Groceries item 003113,Groceries,S0397,1340,2.24
+P003114,Groceries item 003114,Groceries,S0397,1260,1.63
+P003115,Groceries item 003115,Groceries,S0397,280,1.43
+P003116,Fashion item 003116,Fashion,S0398,2260,0.33
+P003117,Fashion item 003117,Fashion,S0398,1480,0.4
+P003118,Groceries item 003118,Groceries,S0398,390,1.05
+P003119,Fashion item 003119,Fashion,S0398,840,0.93
+P003120,Groceries item 003120,Groceries,S0398,1960,1.79
+P003121,Fashion item 003121,Fashion,S0399,1490,0.84
+P003122,Fashion item 003122,Fashion,S0399,2090,0.37
+P003123,Fashion item 003123,Fashion,S0399,2860,0.5
+P003124,Fashion item 003124,Fashion,S0399,2150,0.67
+P003125,Fashion item 003125,Fashion,S0399,13200,0.32
+P003126,Fashion item 003126,Fashion,S0399,1320,0.63
+P003127,Fashion item 003127,Fashion,S0399,2070,0.56
+P003128,Fashion item 003128,Fashion,S0399,1700,0.65
+P003129,Fashion item 003129,Fashion,S0399,3430,0.18
+P003130,Fashion item 003130,Fashion,S0399,3160,0.2
+P003131,Fashion item 003131,Fashion,S0399,1290,0.6
+P003132,Fashion item 003132,Fashion,S0399,1450,0.34
+P003133,Beauty item 003133,Beauty & Personal Care,S0400,2310,0.47
+P003134,Phones item 003134,Phones & Accessories,S0400,5070,0.29
+P003135,Phones item 003135,Phones & Accessories,S0400,71780,0.12
+P003136,Phones item 003136,Phones & Accessories,S0400,5780,0.22
+P003137,Beauty item 003137,Beauty & Personal Care,S0400,860,0.39
+P003138,Beauty item 003138,Beauty & Personal Care,S0400,4840,0.43
+P003139,Phones item 003139,Phones & Accessories,S0400,19430,0.63
+P003140,Beauty item 003140,Beauty & Personal Care,S0400,990,0.56
+P003141,Beauty item 003141,Beauty & Personal Care,S0400,2610,0.76
+P003142,Phones item 003142,Phones & Accessories,S0400,19660,0.37
+P003143,Phones item 003143,Phones & Accessories,S0400,29110,0.12
